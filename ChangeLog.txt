@@ -1,0 +1,31 @@
+# ChangeLog of ApkInfoViewer
+
+## v1.0 2026-11-
+
+v1.0 发布，
+
+软件基于 NET Framework 4.8 框架，同时支持32位和64位（AnyCPU），可用于 Windows7 以上的系统。
+
+Windows 10 1903 以上的操作系统可直接双击运行。
+
+软件自身比较小，就是加上核心组件 aapt2 也不算大，而这正是我想要的。且支持扩展名关联。
+
+其他，建议你查看 README_zh-CN.md 以获取更多的说明。
+
+感谢你的使用。
+
+The first version v1.0 is released.
+
+The software is based on the NET Framework 4.8 framework and supports both 32-bit and 64 bit (AnyCPU),
+
+making it suitable for systems above Windows 7.
+
+Windows 10 1903 and above operating systems can be run directly by double clicking.
+
+The software itself is relatively small, and even with the addition of the core component aapt2,
+
+it's not too big, which is exactly what I want. And it supports extension association.
+
+For more information, please refer to README.MD.
+
+Thank you for using.

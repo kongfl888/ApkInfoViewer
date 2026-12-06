@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,전체 다운로드 기록 데이터 읽기·시스템 서명 권한
+android.permission.ACCESS_BACKGROUND_LOCATION,앱이 백그라운드에서 위치 정보를 지속적으로 가져오도록 허용·Android 10+ 런타임 권한
+android.permission.ACCESS_CACHE_FILESYSTEM,캐시 파일 시스템 접근·시스템 서명 권한
+android.permission.ACCESS_CHECKIN_PROPERTIES,체크인(check-in) 데이터베이스 속성 테이블 읽기 또는 쓰기 권한
+android.permission.ACCESS_COARSE_LOCATION,앱이 WiFi 또는 이동통신 기지국을 통해 대략적인 위치를 가져오도록 허용
+android.permission.ACCESS_DOWNLOAD_MANAGER,시스템 다운로드 관리자 접근
+android.permission.ACCESS_FINE_LOCATION,앱이 GPS를 통해 정확한 위치를 가져오도록 허용
+android.permission.ACCESS_GPS,GPS 위치 모듈 접근·구버전 API로 폐기됨
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,앱이 추가 위치 제공 명령에 접근하도록 허용
+android.permission.ACCESS_MEDIA_LOCATION,사진에 포함된 지리적 위치 정보 읽기 허용·Android 10+
+android.permission.ACCESS_MOCK_LOCATION,앱이 테스트용 모의 위치를 생성하도록 허용
+android.permission.ACCESS_MTK_MMHW,MediaTek 멀티미디어 하드웨어 접근 권한
+android.permission.ACCESS_NETWORK_STATE,앱이 네트워크 정보 상태를 가져오도록 허용
+android.permission.ACCESS_NOTIFICATION_POLICY,알림 방해 금지 모드 정책 설정 접근
+android.permission.ACCESS_SUPERUSER,root 슈퍼유저 접근 권한 획득
+android.permission.ACCESS_SURFACE_FLINGER,저수준 그래픽 디스플레이 지원·게임·카메라 미리보기·저수준 스크린샷에 사용되며 시스템 서명 앱만 사용 가능
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,날씨 시계 콘텐츠 프로바이더 접근
+android.permission.ACCESS_WIFI_STATE,앱이 WiFi 네트워크 상태 정보에 접근하도록 허용
+android.permission.ACCOUNT_MANAGER,계정 인증 정보 획득·주로 Gmail 계정 정보이며 시스템 수준 프로세스만 사용 가능
+android.permission.ACTIVITY_RECOGNITION,사용자의 신체 활동·걸음 수 등 운동 데이터 인식 허용·Android 10+ 런타임 권한
+android.permission.ALARM_LOCK,알람 잠금·알람 서비스를 계속 실행 상태로 유지·폐기됨
+android.permission.ANSWER_PHONE_CALLS,앱이 전화를 받도록 허용·Android 8.0+ 런타임 권한
+android.permission.AUTHENTICATE_ACCOUNTS,앱이 계정 인증 방식으로 계정 관리 관련 정보에 접근하도록 허용
+android.permission.BATTERY_STATS,배터리 잔량 통계 정보 획득·시스템 서명 앱만 사용 가능
+android.permission.BIND_ACCESSIBILITY_SERVICE,접근성 서비스 권한·클릭 시뮬레이션과 화면 내용 읽기가 가능한 고위험 특수 권한
+android.permission.BIND_APPWIDGET,앱이 appWidget 서비스에 위젯 데이터베이스 접근을 지시하도록 허용·시스템 전용
+android.permission.BIND_DEVICE_ADMIN,시스템 관리자 리시버(receiver) 요청·시스템 전용
+android.permission.BIND_INPUT_METHOD,InputMethodService 입력기 서비스 요청·시스템 전용
+android.permission.BIND_NFC_SERVICE,NFC 카드 에뮬레이션 서비스 바인딩·시스템 전용
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,시스템 알림 내용 청취·읽기·특수 권한
+android.permission.BIND_PRINT_SERVICE,인쇄 서비스 바인딩·시스템 전용
+android.permission.BIND_QUICK_SETTINGS_TILE,빠른 설정 타일 서비스 바인딩·시스템 전용
+android.permission.BIND_REMOTEVIEWS,RemoteViewsService 서비스를 통한 요청·시스템 전용
+android.permission.BIND_SCREENING_SERVICE,착신 전화 차단·필터링 서비스 바인딩·시스템 전용
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,통신 통화 연결 서비스 바인딩·시스템 전용
+android.permission.BIND_VOICE_INTERACTION,음성 상호작용 서비스 바인딩·시스템 전용
+android.permission.BIND_WALLPAPER,WallpaperService 배경 화면 서비스를 통한 요청·시스템 전용
+android.permission.BLUETOOTH,앱이 페어링된 블루투스 기기에 연결하도록 허용
+android.permission.BLUETOOTH_ADMIN,앱이 블루투스 기기를 검색하고 페어링하도록 허용
+android.permission.BLUETOOTH_ADVERTISE,블루투스 브로드캐스트를 켜서 주변에 검색되도록 함·Android 12+
+android.permission.BLUETOOTH_CONNECT,페어링된 기기에 블루투스 연결·Android 12+
+android.permission.BLUETOOTH_SCAN,블루투스 기기 스캔 권한·Android 12+에서 기존 BLUETOOTH_ADMIN 대체
+android.permission.BODY_SENSORS,신체 센서 데이터(심박수·혈중 산소 등) 접근 허용
+android.permission.boot_tvshop_service,부팅 시 TV 쇼핑 서비스 시작·사용자 정의 권한
+android.permission.BRICK,휴대폰 비활성화 가능·고위험 권한으로 기기를 벽돌(brick)로 만들 수 있음·시스템 서명 전용
+android.permission.BROADCAST_PACKAGE_REMOVED,앱이 삭제될 때 브로드캐스트 발생
+android.permission.BROADCAST_SMS,문자 메시지 수신 시 브로드캐스트 발생
+android.permission.BROADCAST_STICKY,앱이 스티키 브로드캐스트를 보내도록 허용
+android.permission.BROADCAST_WAP_PUSH,WAP PUSH 서비스가 메시지를 수신한 후 브로드캐스트 발생
+android.permission.CALL_PHONE,앱이 다이얼러 사용자 인터페이스를 거치지 않고 전화 발신을 시작하도록 허용
+android.permission.CALL_PRIVILEGED,앱이 전화를 걸고 시스템 다이얼러 인터페이스를 대체하도록 허용·시스템 서명 권한
+android.permission.CAMERA,앱이 카메라에 접근하여 사진을 촬영하도록 허용
+android.permission.CELL_PHONE_MASTER_EX,휴대폰 최적화 마스터 확장 권한
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,앱 컴포넌트의 활성화 상태 변경·시스템 서명 권한
+android.permission.CHANGE_CONFIGURATION,현재 앱이 위치 모드 등 시스템 구성을 변경하도록 허용
+android.permission.CHANGE_NETWORK_STATE,앱이 네트워크 연결 상태를 변경하도록 허용
+android.permission.CHANGE_WIFI_MULTICAST_STATE,WiFi 멀티캐스트 상태 변경
+android.permission.CHANGE_WIFI_STATE,앱이 WiFi 연결 상태를 변경하도록 허용
+android.permission.CLEAR_APP_CACHE,앱 캐시 삭제
+android.permission.CLEAR_APP_USER_DATA,앱 사용자 데이터 삭제
+android.permission.CONNECTIVITY_INTERNAL,네트워크 연결 내부 저수준 인터페이스 접근·시스템 서명 권한
+android.permission.CONTROL_LOCATION_UPDATES,이동통신 네트워크 위치 정보 업데이트 상태 수정 허용
+android.permission.CWJ_GROUP,CWJ 계정 그룹의 저수준 정보 접근 허용
+android.permission.DELETE_CACHE_FILES,앱이 캐시 파일을 삭제하도록 허용
+android.permission.DELETE_PACKAGES,앱이 애플리케이션을 삭제하도록 허용
+android.permission.DEVICE_POWER,저수준 전원 관리 접근·시스템 서명 권한
+android.permission.DIAGNOSTIC,앱이 진단 리소스를 읽고 쓰도록 허용
+android.permission.DISABLE_KEYGUARD,앱이 키 잠금을 비활성화하도록 허용
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,백그라운드에서 알림 없이 파일 다운로드·시스템 서명 권한
+android.permission.DUMP,시스템 dump 디버그 정보 획득·시스템 서명 권한
+android.permission.EXPAND_STATUS_BAR,앱이 상태 표시줄을 펼치거나 접도록 허용
+android.permission.FACTORY_TEST,공장 테스트 모드 실행 허용·시스템 서명 권한
+android.permission.FILTER_EVENTS,시스템 입력 이벤트 필터링·시스템 서명 권한
+android.permission.FLASHLIGHT,앱이 플래시에 접근하도록 허용
+android.permission.FORCE_BACK,Activity가 최상위에 있는지 여부와 관계없이 뒤로 가기 키를 강제로 발생시킴
+android.permission.FORCE_STOP_PACKAGES,다른 앱 패키지를 강제로 중지·시스템 서명 권한
+android.permission.FORCESTOPPACKAGES,앱 패키지 강제 중지·시스템 서명 권한(별칭 FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,앱이 포그라운드 서비스를 시작하도록 허용
+android.permission.FOREGROUND_SERVICE_CAMERA,카메라 유형 포그라운드 서비스·Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,위치 유형 포그라운드 서비스·Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,미디어 재생 유형 포그라운드 서비스·Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,마이크 유형 포그라운드 서비스·Android 12+
+android.permission.GET_ACCOUNTS,앱이 계정 목록에 접근하도록 허용
+android.permission.GET_PACKAGE_SIZE,앱이 차지하는 저장 공간 크기 획득
+android.permission.GET_TASKS,앱이 현재 또는 최근 실행 중인 작업 정보를 가져오도록 허용(폐기됨)
+android.permission.GLOBAL_SEARCH,앱이 전역 검색 기능을 사용하도록 허용
+android.permission.HARDWARE_TEST,하드웨어 보조 기기 접근·하드웨어 테스트에 사용
+android.permission.INJECT_EVENTS,키·트랙볼 등 저수준 입력 이벤트 주입·시스템 서명 권한
+android.permission.INSTALL_LOCATION_PROVIDER,위치 제공자 설치·시스템 서명 권한
+android.permission.INSTALL_PACKAGES,앱이 애플리케이션을 설치하도록 허용
+android.permission.INTERACT_ACROSS_USERS,사용자 공간 간 상호작용·제한된 시스템 권한
+android.permission.INTERACT_ACROSS_USERS_FULL,완전한 사용자 간 상호작용 권한·시스템 서명 권한
+android.permission.INTERNAL_SYSTEM_WINDOW,시스템 내부 창 열기·서드파티 앱에 공개되지 않음
+android.permission.INTERNET,앱이 네트워크 연결에 접근하도록 허용
+android.permission.KILL_BACKGROUND_PROCESSES,앱이 백그라운드 프로세스를 종료하도록 허용
+android.permission.MANAGE_ACCOUNTS,앱이 계정 목록을 관리하도록 허용
+android.permission.MANAGE_APP_TOKENS,창 생성·소멸·Z축 계층 관리·시스템 전용
+android.permission.MANAGE_DOCUMENTS,문서 프로바이더 접근·문서 파일 관리
+android.permission.MANAGE_EXTERNAL_STORAGE,모든 파일 접근 권한 관리·Android 11+ 특수 권한
+android.permission.MANAGE_MEDIA,미디어 파일 관리·Android 12+
+android.permission.MANAGE_USERS,다중 사용자 모드 관리·시스템 서명 권한
+android.permission.MASTER_CLEAR,소프트 포맷 수행·시스템 구성 정보 삭제·시스템 서명 권한
+android.permission.MIPUSH_RECEIVE,Xiaomi 푸시 서비스 클라이언트 SDK 수신 권한
+android.permission.MODIFY_AUDIO_SETTINGS,시스템 사운드 설정 정보 수정
+android.permission.MODIFY_NETWORK_ACCOUNTING,네트워크 트래픽 통계 계정 정보 수정·시스템 서명 권한
+android.permission.MODIFY_PHONE_STATE,비행기 모드 등 전화 상태 수정·시스템 서명 권한
+android.permission.MOUNT_FORMAT_FILESYSTEMS,이동식 파일 시스템 포맷·예: SD 카드 포맷
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,앱이 외부 파일 시스템을 마운트 및 마운트 해제하도록 허용
+android.permission.MTWEAK_FORUM,mTweak 커뮤니티 권한 사용 허용
+android.permission.MTWEAK_USER,mTweak 사용자가 고급 시스템 권한에 접근하도록 허용
+android.permission.NEARBY_WIFI_DEVICES,주변 WiFi 기기 스캔·Android 13+·위치 권한 불필요
+android.permission.NFC,앱이 NFC 근거리 통신 작업을 수행하도록 허용
+android.permission.PACKAGE_USAGE_STATS,앱 사용 통계·포그라운드 실행 기록 읽기 허용·특수 권한
+android.permission.PERSISTENT_ACTIVITY,영구 상주 Activity 생성·해당 API는 폐기로 표시됨
+android.permission.POST_NOTIFICATIONS,앱이 알림을 보내도록 허용·Android 13+ 런타임 권한
+android.permission.PROCESS_OUTGOING_CALLS,발신 전화 감시·수정 또는 가로채기
+android.permission.QUERY_ALL_PACKAGES,기기에 설치된 모든 앱 패키지 이름 조회 허용·Android 11+
+android.permission.READ_APP_BADGE,앱 배지 정보 읽기
+android.permission.READ_BASIC_PHONE_STATE,기본 전화 상태 정보 읽기·경량 전화 상태 권한
+android.permission.READ_CALENDAR,앱이 사용자 캘린더 데이터를 읽도록 허용
+android.permission.READ_CALL_LOG,앱이 통화 기록을 읽도록 허용
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,백그라운드에서 클립보드 내용 읽기·상위 버전 시스템에서는 제한됨
+android.permission.READ_CONTACTS,앱이 사용자 연락처 데이터를 읽도록 허용
+android.permission.READ_EXTERNAL_STORAGE,앱이 외부 저장소를 읽도록 허용
+android.permission.READ_FRAME_BUFFER,저수준 화면 캡처를 위해 프레임 버퍼 읽기·시스템 서명 권한
+android.permission.READ_INPUT_STATE,키 입력 상태 읽기·시스템 전용
+android.permission.READ_LOGS,시스템 저수준 로그 읽기·시스템 서명 권한
+android.permission.READ_MEDIA_AUDIO,오디오 미디어 파일 접근 허용·Android 13+ 런타임 권한
+android.permission.READ_MEDIA_IMAGES,이미지·사진 미디어 파일 접근 허용·Android 13+ 런타임 권한
+android.permission.READ_MEDIA_VIDEO,동영상 미디어 파일 접근 허용·Android 13+ 런타임 권한
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,사용자가 일부 선택한 이미지·동영상 접근·Android 14+ 사진 선택기 권한
+android.permission.READ_NETWORK_USAGE_HISTORY,네트워크 트래픽 사용 이력 읽기·시스템 서명 권한
+android.permission.READ_OWNER_DATA,기기 소유자 계정 데이터 읽기·시스템 서명 권한
+android.permission.READ_PHONE_NUMBERS,기기 전화번호 읽기 허용·Android 11+ 런타임 권한
+android.permission.READ_PHONE_STATE,앱이 전화 상태에 접근하도록 허용
+android.permission.READ_PROFILE,앱이 사용자 개인 프로필 데이터를 읽도록 허용
+android.permission.READ_SECURE_SETTINGS,시스템 보안 설정 항목 읽기·시스템 서명 권한
+android.permission.READ_SETTINGS,일반 시스템 설정 읽기·폐기됨
+android.permission.READ_SMS,앱이 문자 메시지 내용을 읽도록 허용
+android.permission.READ_SYNC_SETTINGS,Google 온라인 동기화 설정 읽기
+android.permission.READ_SYNC_STATS,Google 온라인 동기화 상태 통계 읽기
+android.permission.REAL_GET_TASKS,모든 실제 실행 중 작업 정보 획득·시스템 서명 권한
+android.permission.REBOOT,앱이 기기를 재부팅하도록 허용·시스템 서명 권한
+android.permission.RECEIVE_BOOT_COMPLETED,앱이 시스템 부팅 완료 브로드캐스트를 수신하도록 허용
+android.permission.RECEIVE_MMS,앱이 MMS 멀티미디어 메시지를 수신하도록 허용
+android.permission.RECEIVE_SMS,앱이 문자 메시지를 수신하도록 허용
+android.permission.RECEIVE_USER_PRESENT,사용자 화면 잠금 해제 브로드캐스트 수신
+android.permission.RECEIVE_WAP_PUSH,WAP PUSH 푸시 메시지 수신
+android.permission.RECORD_AUDIO,앱이 오디오를 녹음하도록 허용
+android.permission.REORDER_TASKS,시스템 작업의 Z축 순서 재정렬
+android.permission.REQUEST_DELETE_PACKAGES,앱 패키지 삭제 요청
+android.permission.REQUEST_INSTALL_PACKAGES,앱이 패키지 설치 권한을 요청하도록 허용
+android.permission.RESTART_PACKAGES,앱이 다른 애플리케이션을 다시 시작하도록 허용(폐기됨)
+android.permission.RUN_INSTRUMENTATION,Instrumentation 테스트 컴포넌트 실행·시스템 서명 권한
+android.permission.SCHEDULE_EXACT_ALARM,앱이 정확한 알람 사용·사용자 승인 필요
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,다운로드 완료 브로드캐스트 인텐트 수신
+android.permission.SEND_RESPOND_VIA_MESSAGE,착신 시 문자로 회신 허용
+android.permission.SEND_SMS,앱이 문자 메시지를 보내도록 허용
+android.permission.SET_ACTIVITY_WATCHER,Activity 관찰자 설정·주로 monkey 테스트에 사용
+android.permission.SET_ALWAYS_FINISH,앱의 백그라운드 즉시 종료 여부 설정
+android.permission.SET_ANIMATION_SCALE,전역 애니메이션 배율 설정
+android.permission.SET_DEBUG_APP,디버그 앱 표시·주로 개발 디버깅에 사용
+android.permission.SET_ORIENTATION,화면 방향 강제 설정·일반 서드파티 앱은 사용 불가
+android.permission.SET_PREFERRED_APPLICATIONS,기본 앱 매개변수 설정·해당 API는 더 이상 동작하지 않음
+android.permission.SET_PROCESS_LIMIT,시스템 최대 프로세스 수 제한 설정
+android.permission.SET_TIME,시스템 시간 수정·시스템 서명 권한
+android.permission.SET_TIME_ZONE,시스템 시간대 수정
+android.permission.SET_WALLPAPER,앱이 배경 화면을 설정하도록 허용
+android.permission.SET_WALLPAPER_HINTS,배경 화면 표시 권장 매개변수 설정
+android.permission.SIGNAL_PERSISTENT_PROCESSES,상주 프로세스에 시스템 신호 전송
+android.permission.STATUS_BAR,상태 표시줄 열기·닫기·비활성화 제어·시스템 서명 권한
+android.permission.SUBSCRIBED_FEEDS_READ,구독 정보 데이터베이스 접근
+android.permission.SUBSCRIBED_FEEDS_WRITE,구독 정보 데이터베이스 쓰기 또는 수정
+android.permission.SYSTEM_ALERT_WINDOW,앱이 시스템 창을 표시하도록 허용
+android.permission.SYSTEM_OVERLAY_WINDOW,시스템 수준 오버레이 창 표시 권한·시스템 서명 권한
+android.permission.UPDATE_APP_OPS_STATS,앱 작업 통계 데이터 업데이트·시스템 서명 권한
+android.permission.UPDATE_DEVICE_STATS,기기 상태 통계 데이터 업데이트
+android.permission.USE_BIOMETRIC,생체 인식 하드웨어 호출·지문·얼굴 인식 지원
+android.permission.USE_CREDENTIALS,앱이 인증 토큰을 요청하도록 허용
+android.permission.USE_EXACT_ALARM,정확한 알람 사용·사용자 팝업 확인 불필요·타깃 SDK 31+
+android.permission.USE_FINGERPRINT,지문 하드웨어 사용(폐기됨·USE_BIOMETRIC 권장)
+android.permission.USE_SIP,앱이 SIP 영상 통화 서비스를 사용하도록 허용
+android.permission.VIBRATE,앱이 진동기에 접근하도록 허용
+android.permission.WAKE_LOCK,앱이 PowerManager의 WakeLock을 사용해 절전 상태에서도 프로세스를 실행 상태로 유지하도록 허용
+android.permission.WRITE_APN_SETTINGS,GPRS 액세스 포인트(APN) 설정 쓰기·시스템 서명 권한
+android.permission.WRITE_CALENDAR,앱이 캘린더 데이터를 쓰도록 허용
+android.permission.WRITE_CALL_LOG,앱이 통화 기록을 쓰도록 허용
+android.permission.WRITE_CONTACTS,앱이 사용자 연락처 데이터를 쓰도록 허용
+android.permission.WRITE_EXTERNAL_STORAGE,앱이 외부 저장소에 쓰도록 허용
+android.permission.WRITE_GSERVICES,Google Map 서비스 구성 데이터 쓰기
+android.permission.WRITE_MEDIA_STORAGE,미디어 저장소 데이터 수정·시스템 서명 권한
+android.permission.WRITE_OWNER_DATA,기기 소유자 계정 데이터 쓰기·시스템 서명 권한
+android.permission.WRITE_SECURE_SETTINGS,앱이 보안 시스템 설정을 읽거나 쓰도록 허용
+android.permission.WRITE_SETTINGS,앱이 시스템 설정을 읽거나 쓰도록 허용
+android.permission.WRITE_SMS,앱이 문자 메시지를 작성하도록 허용
+android.permission.WRITE_SYNC_SETTINGS,Google 온라인 동기화 설정 수정 허용
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,ZTE 기기 HeartService 서비스 관리 권한·ZTE 제조사 사용자 정의 권한
+cn.nubia.launcher.permission.READ_SETTINGS,nubia 런처의 런처 구성 읽기
+cn.nubia.launcher.permission.WRITE_SETTINGS,nubia 런처의 런처 구성 수정
+com.actionlauncher.playstore.permission.READ_SETTINGS,ActionLauncher 런처 구성 읽기 권한
+com.aliyun.permission.PCM_ACCESS,Alibaba Cloud PCM 모듈 접근 권한
+com.aliyun.permission.TYID_MGR_SERVICE,Alibaba Cloud TYID 관리 서비스 접근 권한
+com.aliyun.permission.TYID_SERVICE,Alibaba Cloud TYID 서비스 접근 권한
+com.anddoes.launcher.permission.READ_SETTINGS,AndDoes 런처의 런처 구성 읽기 권한
+com.anddoes.launcher.permission.UPDATE_COUNT,AndDoes 런처 배지 카운트 업데이트
+com.anddoes.launcher.permission.WRITE_SETTINGS,AndDoes 런처의 런처 구성 수정
+com.android.alarm.permission.SET_ALARM,알람 알림 설정
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,브라우저 즐겨찾기 및 방문 기록 읽기
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,브라우저 방문 기록 또는 즐겨찾기 쓰기
+com.android.launcher.permission.INSTALL_SHORTCUT,런처에 앱 바로가기 생성
+com.android.launcher.permission.READ_SETTINGS,시스템 런처의 런처 구성 설정 읽기
+com.android.launcher.permission.UNINSTALL_SHORTCUT,런처에 생성된 바로가기 삭제
+com.android.launcher.permission.WRITE_SETTINGS,시스템 런처의 런처 구성 설정 수정
+com.android.launcher2.permission.READ_SETTINGS,Launcher2 런처 구성 설정 읽기
+com.android.launcher2.permission.WRITE_SETTINGS,Launcher2 런처 구성 설정 수정
+com.android.launcher3.permission.READ_SETTINGS,Launcher3 런처 구성 설정 읽기
+com.android.launcher3.permission.WRITE_SETTINGS,Launcher3 런처 구성 설정 수정
+com.android.permission.GET_INSTALLED_APPS,설치된 앱 목록 정보 획득
+com.android.providers.tv.permission.READ_EPG_DATA,TV EPG 프로그램 가이드 데이터 읽기
+com.android.providers.tv.permission.WRITE_EPG_DATA,TV EPG 프로그램 가이드 데이터 쓰기
+com.android.vending.BILLING,앱이 Google Play 결제 서비스를 사용하도록 허용
+com.android.vending.CHECK_LICENSE,Google Play 앱 라이선스 검증 권한
+com.android.voicemail.permission.ADD_VOICEMAIL,앱이 시스템에 음성 사서함을 추가하도록 허용
+com.audiocn.karaoke.micmanager.provider,Changba 마이크 관리 서비스 콘텐츠 프로바이더 접근 권한
+com.bbk.launcher2.permission.READ_SETTINGS,BBK vivo 구버전 런처 구성 읽기
+com.bbk.launcher2.permission.WRITE_SETTINGS,BBK vivo 구버전 런처 구성 수정
+com.chaozh.iReader.permission.C2D_MESSAGE,iReader C2D 푸시 메시지 권한
+com.chinamobile.middleware.auth.contentprovider.READ,China Mobile 미들웨어 인증 데이터 읽기 권한
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,CIBN 인터넷 TV 계정 관리 서비스 접근 권한
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,CyanogenMod Trebuchet 런처 구성 읽기 권한
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,ddm.iptools 동적 미공개 브로드캐스트 리시버 보호 권한
+com.fede.launcher.permission.READ_SETTINGS,Fede 런처의 런처 구성 읽기
+com.fede.launcher.permission.WRITE_SETTINGS,Fede 런처의 런처 구성 수정
+com.gau.go.launcherex.permission.READ_SETTINGS,GO 런처 EX의 런처 구성 읽기
+com.gau.go.launcherex.permission.WRITE_SETTINGS,GO 런처 EX의 런처 구성 수정
+com.google.android.c2dm.permission.RECEIVE,Google C2DM 클라우드 푸시 메시지 수신 권한
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Google Play 설치 리퍼러 추적 서비스 바인딩
+com.google.android.gms.permission.AD_ID,광고 식별자 획득·Android 13+
+com.google.android.gms.permission.CAR_FUEL,차량 연료 정보 획득
+com.google.android.gms.permission.CAR_SPEED,차량 속도 정보 획득
+com.google.android.launcher.permission.READ_SETTINGS,Google 기본 런처 구성 읽기 권한
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,OPPO HeyTap 푸시 메시지 전송 권한
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Honor 푸시 알림 정보 읽기 권한
+com.htc.launcher.permission.READ_SETTINGS,HTC 런처의 런처 구성 읽기
+com.htc.launcher.permission.UPDATE_SHORTCUT,HTC 런처 바로가기 업데이트
+com.htc.launcher.permission.WRITE_SETTINGS,HTC 런처의 런처 구성 수정
+com.huawei.android.launcher.permission.CHANGE_BADGE,Huawei 런처 앱 배지 수정 권한
+com.huawei.android.launcher.permission.READ_SETTINGS,Huawei 런처의 런처 구성 읽기
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Huawei 런처의 런처 구성 수정
+com.huawei.appmarket.provider.readPermission,Huawei 앱 마켓 콘텐츠 프로바이더 읽기 권한
+com.huawei.hwid.permission.ACCESS,Huawei HMS 계정 서비스 접근 권한
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,KTCP AI 에이전트 비즈니스 상호작용 접근 권한
+com.ktcp.launcher.PREF_PROVIDER,KTCP 런처 구성 콘텐츠 프로바이더 접근 권한
+com.ktcp.svideo.provider,KTCP 숏폼 동영상 콘텐츠 프로바이더 접근 권한
+com.ktcp.svideo.WebView,KTCP 숏폼 동영상 WebView 컴포넌트 접근 권한
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,LBE 프라이빗 스페이스 콘텐츠 프로바이더 접근 권한
+com.lbe.security.permission.LBESEC_PROVIDER,LBE 보안 마스터 보안 콘텐츠 프로바이더 접근 권한
+com.lenovo.launcher.permission.READ_SETTINGS,Lenovo 런처의 런처 구성 읽기
+com.lenovo.launcher.permission.WRITE_SETTINGS,Lenovo 런처의 런처 구성 수정
+com.majeur.launcher.permission.UPDATE_BADGE,Majeur 런처 배지 업데이트
+com.meizu.safe.permission.OPERATE_PUSH,Meizu 푸시 권한
+com.mitv.permission.QUERY_DEVICE_INFO,Xiaomi TV 기기 정보 조회 권한
+com.mitv.tvhome.permission.MANAGE_MEDIA,Xiaomi TV 런처 미디어 리소스 관리 권한
+com.mstar.android.permissionn.ACCESS_TV_DATA,MStar 칩 플랫폼 TV 데이터 읽기 권한
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,tvbox0.osdX 동적 미공개 브로드캐스트 리시버 보호 권한
+com.nd.android.launcher.permission.READ_SETTINGS,ND 런처의 런처 구성 읽기
+com.nd.android.launcher.permission.WRITE_SETTINGS,ND 런처의 런처 구성 수정
+com.oppo.launcher.permission.READ_SETTINGS,OPPO 런처의 런처 구성 읽기
+com.oppo.launcher.permission.WRITE_SETTINGS,OPPO 런처의 런처 구성 수정
+com.qihoo.browser.permission.CLOUD_SERVICE,360 브라우저 클라우드 서비스 접근 권한
+com.qihoo360.home.permission.READ_SETTINGS,360 모바일 런처의 런처 구성 읽기
+com.qihoo360.home.permission.WRITE_SETTINGS,360 모바일 런처의 런처 구성 수정
+com.qihoo360.launcher.permission.READ_SETTINGS,360 런처의 런처 구성 읽기
+com.qihoo360.launcher.permission.WRITE_SETTINGS,360 런처의 런처 구성 수정
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,QQ 외부 공개 캐시 데이터 읽기 권한
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,QQ 외부 공개 캐시 데이터 쓰기 권한
+com.qq.AppService.permission.out.IPC_SERVICE,QQ AppService 프로세스 간 IPC 외부 통신 권한
+com.qq.superuser.READ_PERMISSION,QQ 슈퍼유저 읽기 권한
+com.sec.android.app.twlauncher.READ_SETTINGS,Samsung TouchWiz 런처의 런처 구성 읽기
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Samsung TouchWiz 런처의 런처 구성 수정
+com.sec.android.provider.badge.permission.READ,Samsung 앱 배지 데이터 읽기
+com.sec.android.provider.badge.permission.WRITE,Samsung 앱 배지 데이터 수정
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Sony TV 기기 모델 변형 정보 읽기 권한
+com.sonyericsson.home.permission.BROADCAST_BADGE,Sony Ericsson 배지 업데이트 브로드캐스트
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Sony 스마트폰 배지 데이터 쓰기
+com.stv.permission.SETTING_ADAPTER,STV 셋톱박스 설정 어댑터 접근 권한
+com.taobao.statistic.permission.DEVICE_STATE,Taobao 통계 모듈 기기 상태 읽기 권한
+com.tencent.android.qqdownloader.component_security,Yingyongbao 컴포넌트 보안 권한
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Yingyongbao 푸시 메시지 처리 권한
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Yingyongbao 푸시 콘텐츠 프로바이더 접근 권한
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Yingyongbao TDOS 진단 브로드캐스트 권한
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Yingyongbao TMF 통계 수집 권한
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Yingyongbao XG 푸시 메시지 수신 권한
+com.tencent.android.qqdownloader.theme.permission,Yingyongbao 테마 관련 접근 권한
+com.tencent.android.qqdownloader.vfs.broadcast,Yingyongbao 가상 파일 시스템 브로드캐스트 권한
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Yingyongbao 어시스턴트 이벤트 브로드캐스트 권한
+com.tencent.permission.VIRUS_SCAN,Tencent 보안 바이러스 검사 권한
+com.tencent.qqmusictv.playerservice,QQ 뮤직 TV 버전 재생 서비스 접근 권한
+com.ut.permission.DEVICE_STATE,UT 컴포넌트 기기 상태 읽기 권한
+com.vivo.notification.permission.BADGE,vivo 앱 배지 수정 권한
+com.vivo.notification.permission.BADGE_ICON,vivo 앱 배지 아이콘 수정
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Xiaomi 푸시 내부 접근 권한
+com.xiaomi.permission.AUTH_THIRDPAY,Xiaomi 서드파티 결제 인증 권한
+com.youku.passport.SHARE_ACCOUNT,Youku 계정 공유 접근 권한
+com.yunos.cloudapp.permission.SERVER_RECEIVER,YunOS 클라우드 앱 서버 브로드캐스트 수신 권한
+com.yunos.datacenter.permission.READ,YunOS 데이터 센터 데이터 읽기 권한
+com.yunos.datacenter.permission.SYSTEM,YunOS 데이터 센터 시스템 수준 접근 권한
+com.yunos.datacenter.permission.WRITE,YunOS 데이터 센터 데이터 쓰기 권한
+com.yunos.tv.permission.homeshell.provider,YunOS TV 런처 셸 콘텐츠 프로바이더 접근 권한
+com.yunos.tv.permission.InterDeviceCommunicatorService,YunOS TV 기기 간 통신 서비스 권한
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,YunOS TV 영상 멀티스크린 시작 서비스 권한
+com.yunos.tvtaobao.yunosuuid.getuuid,YunOS Taobao TV 기기 UUID 식별자 획득 권한
+disabled_android.permission.READ_PHONE_STATE,비활성화로 표시된 READ_PHONE_STATE 전화 상태 읽기 권한·시스템 기본 권한이 아니며 APK 파싱 표시용
+droidlogic.permission.SYSTEM_CONTROL,Amlogic DroidLogic 칩 플랫폼 시스템 제어 권한
+home.solo.launcher.free.permission.READ_SETTINGS,Solo 런처의 런처 구성 읽기 권한
+oicq.wlogin_sdk.permission.WloginProvider.READ,QQ 로그인 SDK 계정 데이터 읽기 권한
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,QQ 로그인 SDK 계정 데이터 쓰기 권한
+org.adw.launcher.permission.READ_SETTINGS,ADW 런처의 런처 구성 읽기 권한
+org.adw.launcher.permission.WRITE_SETTINGS,ADW 런처의 런처 구성 수정 권한
+org.adwfreak.launcher.permission.READ_SETTINGS,ADW Freak 런처의 런처 구성 읽기 권한
+org.adwfreak.launcher.permission.WRITE_SETTINGS,ADW Freak 런처의 런처 구성 수정 권한

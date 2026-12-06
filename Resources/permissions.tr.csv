@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,Tüm indirme kayıt verilerini okuma; sistem imzası izni
+android.permission.ACCESS_BACKGROUND_LOCATION,Uygulamanın arka planda sürekli konum bilgisi almasına izin verir; Android 10+ çalışma zamanı izni
+android.permission.ACCESS_CACHE_FILESYSTEM,Önbellek dosya sistemine erişim; sistem imzası izni
+android.permission.ACCESS_CHECKIN_PROPERTIES,Check-in kayıt veritabanı özellik tablosunu okuma veya yazma izni
+android.permission.ACCESS_COARSE_LOCATION,Uygulamanın WiFi veya mobil baz istasyonu üzerinden yaklaşık konum almasına izin verir
+android.permission.ACCESS_DOWNLOAD_MANAGER,Sistem indirme yöneticisine erişim
+android.permission.ACCESS_FINE_LOCATION,Uygulamanın GPS üzerinden hassas konum almasına izin verir
+android.permission.ACCESS_GPS,GPS konum modülüne erişim; eski API kullanımdan kaldırıldı
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,Uygulamanın ek konum sağlama komutlarına erişmesine izin verir
+android.permission.ACCESS_MEDIA_LOCATION,Fotoğraflara gömülü coğrafi konum bilgisini okumaya izin verir; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,Uygulamanın test için sahte konum oluşturmasına izin verir
+android.permission.ACCESS_MTK_MMHW,MediaTek multimedya donanımına erişim izni
+android.permission.ACCESS_NETWORK_STATE,Uygulamanın ağ bilgisi durumunu almasına izin verir
+android.permission.ACCESS_NOTIFICATION_POLICY,Bildirim Rahatsız Etme modu ilke ayarlarına erişim
+android.permission.ACCESS_SUPERUSER,Root süper kullanıcı erişim izni alma
+android.permission.ACCESS_SURFACE_FLINGER,Alt seviye grafik görüntüleme desteği; oyunlar; kamera önizlemesi ve alt seviye ekran görüntüsü için kullanılır; yalnızca sistem imzalı uygulamalar kullanabilir
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,Hava durumu saati içerik sağlayıcısına erişim
+android.permission.ACCESS_WIFI_STATE,Uygulamanın WiFi ağ durumu bilgisine erişmesine izin verir
+android.permission.ACCOUNT_MANAGER,Hesap doğrulama bilgilerini alma; çoğunlukla GMail hesap bilgileri; yalnızca sistem düzeyi süreçler kullanabilir
+android.permission.ACTIVITY_RECOGNITION,Kullanıcının fiziksel aktivitesini ve adım sayımı gibi hareket verilerini tanımaya izin verir; Android 10+ çalışma zamanı izni
+android.permission.ALARM_LOCK,Alarm kilidi; alarm hizmetini çalışır durumda tutar; kullanımdan kaldırıldı
+android.permission.ANSWER_PHONE_CALLS,Uygulamanın gelen aramaları yanıtlamasına izin verir; Android 8.0+ çalışma zamanı izni
+android.permission.AUTHENTICATE_ACCOUNTS,Programın hesap doğrulama yoluyla hesap yönetimiyle ilgili bilgilere erişmesine izin verir
+android.permission.BATTERY_STATS,Pil gücü istatistik bilgilerini alma; yalnızca sistem imzalı uygulamalar kullanabilir
+android.permission.BIND_ACCESSIBILITY_SERVICE,Erişilebilirlik hizmeti izni; tıklamayı taklit edebilir ve ekran içeriğini okuyabilir; yüksek riskli özel izin
+android.permission.BIND_APPWIDGET,Programın appWidget hizmetine widget veritabanına erişmesini söylemesine izin verir; yalnızca sistem kullanır
+android.permission.BIND_DEVICE_ADMIN,Sistem yöneticisi alıcısı (receiver) talep eder; yalnızca sistem kullanır
+android.permission.BIND_INPUT_METHOD,InputMethodService giriş yöntemi hizmeti talep eder; yalnızca sistem kullanır
+android.permission.BIND_NFC_SERVICE,NFC kart emülasyonu hizmetine bağlanır; yalnızca sistem kullanabilir
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,Sistem bildirim içeriğini dinleyip okur; özel izin
+android.permission.BIND_PRINT_SERVICE,Yazdırma hizmetine bağlanır; yalnızca sistem kullanabilir
+android.permission.BIND_QUICK_SETTINGS_TILE,Hızlı ayarlar kutucuğu hizmetine bağlanır; yalnızca sistem kullanabilir
+android.permission.BIND_REMOTEVIEWS,RemoteViewsService hizmeti üzerinden talep eder; yalnızca sistem kullanır
+android.permission.BIND_SCREENING_SERVICE,Gelen arama engelleme ve filtreleme hizmetine bağlanır; yalnızca sistem kullanabilir
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,Telekom arama bağlantısı hizmetine bağlanır; yalnızca sistem kullanabilir
+android.permission.BIND_VOICE_INTERACTION,Sesli etkileşim hizmetine bağlanır; yalnızca sistem kullanabilir
+android.permission.BIND_WALLPAPER,WallpaperService duvar kağıdı hizmeti üzerinden talep eder; yalnızca sistem kullanır
+android.permission.BLUETOOTH,Uygulamanın eşleştirilmiş Bluetooth cihazlarına bağlanmasına izin verir
+android.permission.BLUETOOTH_ADMIN,Uygulamanın Bluetooth cihazlarını keşfetmesine ve eşleştirmesine izin verir
+android.permission.BLUETOOTH_ADVERTISE,Bluetooth yayınını açarak başkaları tarafından keşfedilmeyi sağlar; Android 12+
+android.permission.BLUETOOTH_CONNECT,Bluetooth ile eşleştirilmiş cihazlara bağlanma; Android 12+
+android.permission.BLUETOOTH_SCAN,Bluetooth cihaz tarama izni; Android 12+ ile eski BLUETOOTH_ADMIN yerine geçer
+android.permission.BODY_SENSORS,Vücut sensörü verilerine (kalp atış hızı; kan oksijeni vb.) erişime izin verir
+android.permission.boot_tvshop_service,Açılışta TV alışveriş hizmetini başlatır; özel izin
+android.permission.BRICK,Telefonu devre dışı bırakabilir; yüksek riskli izin; cihazı tuğlaya çevirebilir; yalnızca sistem imzalı kullanabilir
+android.permission.BROADCAST_PACKAGE_REMOVED,Uygulama silindiğinde yayın tetikler
+android.permission.BROADCAST_SMS,SMS alındığında yayın tetikler
+android.permission.BROADCAST_STICKY,Uygulamanın yapışkan yayın göndermesine izin verir
+android.permission.BROADCAST_WAP_PUSH,WAP PUSH hizmeti mesaj aldığında yayın tetikler
+android.permission.CALL_PHONE,Uygulamanın arama kullanıcı arayüzü üzerinden geçmeden telefon araması başlatmasına izin verir
+android.permission.CALL_PRIVILEGED,Programın telefon araması yapmasına ve sistem çevirici arayüzünün yerini almasına izin verir; sistem imzası izni
+android.permission.CAMERA,Uygulamanın fotoğraf çekmek için kameraya erişmesine izin verir
+android.permission.CELL_PHONE_MASTER_EX,Telefon optimizasyon ustası genişletilmiş izni
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,Uygulama bileşeni etkinleştirme durumunu değiştirir; sistem imzası izni
+android.permission.CHANGE_CONFIGURATION,Geçerli uygulamanın konum modu gibi sistem yapılandırmasını değiştirmesine izin verir
+android.permission.CHANGE_NETWORK_STATE,Uygulamanın ağ bağlantısı durumunu değiştirmesine izin verir
+android.permission.CHANGE_WIFI_MULTICAST_STATE,WiFi çok noktaya yayın durumunu değiştirir
+android.permission.CHANGE_WIFI_STATE,Uygulamanın WiFi bağlantı durumunu değiştirmesine izin verir
+android.permission.CLEAR_APP_CACHE,Uygulama önbelleğini temizler
+android.permission.CLEAR_APP_USER_DATA,Uygulamanın kullanıcı verilerini temizler
+android.permission.CONNECTIVITY_INTERNAL,Ağ bağlantısı dahili alt seviye arayüzüne erişir; sistem imzası izni
+android.permission.CONTROL_LOCATION_UPDATES,Mobil ağ konum bilgisi güncelleme durumunu değiştirmeye izin verir
+android.permission.CWJ_GROUP,CWJ hesap grubunun alt seviye bilgilere erişmesine izin verir
+android.permission.DELETE_CACHE_FILES,Uygulamanın önbellek dosyalarını silmesine izin verir
+android.permission.DELETE_PACKAGES,Uygulamanın uygulama silmesine izin verir
+android.permission.DEVICE_POWER,Alt seviye güç yönetimine erişir; sistem imzası izni
+android.permission.DIAGNOSTIC,Programın tanılama kaynaklarını okumasına ve yazmasına izin verir
+android.permission.DISABLE_KEYGUARD,Uygulamanın klavye kilidini devre dışı bırakmasına izin verir
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,Arka planda bildirim göstermeden dosya indirir; sistem imzası izni
+android.permission.DUMP,Sistem dump hata ayıklama bilgilerini alır; sistem imzası izni
+android.permission.EXPAND_STATUS_BAR,Programın durum çubuğunu açmasına veya kapatmasına izin verir
+android.permission.FACTORY_TEST,Fabrika test modunu çalıştırmaya izin verir; sistem imzası izni
+android.permission.FILTER_EVENTS,Sistem giriş olaylarını filtreler; sistem imzası izni
+android.permission.FLASHLIGHT,Uygulamanın flaşa erişmesine izin verir
+android.permission.FORCE_BACK,Activity en üstte olsun olmasın geri tuşunu zorla tetikler
+android.permission.FORCE_STOP_PACKAGES,Diğer uygulama paketlerini zorla durdurur; sistem imzası izni
+android.permission.FORCESTOPPACKAGES,Uygulama paketlerini zorla durdurur; sistem imzası izni (FORCE_STOP_PACKAGES takma adı)
+android.permission.FOREGROUND_SERVICE,Uygulamanın ön plan hizmeti başlatmasına izin verir
+android.permission.FOREGROUND_SERVICE_CAMERA,Kamera türü ön plan hizmeti; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,Konum türü ön plan hizmeti; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Medya oynatma türü ön plan hizmeti; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,Mikrofon türü ön plan hizmeti; Android 12+
+android.permission.GET_ACCOUNTS,Uygulamanın hesap listesine erişmesine izin verir
+android.permission.GET_PACKAGE_SIZE,Uygulamanın kapladığı depolama boyutunu alır
+android.permission.GET_TASKS,Uygulamanın geçerli veya son çalışan görev bilgilerini almasına izin verir (kullanımdan kaldırıldı)
+android.permission.GLOBAL_SEARCH,Programın genel arama işlevini kullanmasına izin verir
+android.permission.HARDWARE_TEST,Donanım testi için donanım yardımcı cihazlarına erişir
+android.permission.INJECT_EVENTS,Tuş ve iztopu gibi alt seviye giriş olaylarını enjekte eder; sistem imzası izni
+android.permission.INSTALL_LOCATION_PROVIDER,Konum sağlayıcı yükler; sistem imzası izni
+android.permission.INSTALL_PACKAGES,Uygulamanın uygulama yüklemesine izin verir
+android.permission.INTERACT_ACROSS_USERS,Kullanıcı alanları arası etkileşim; kısıtlı sistem izni
+android.permission.INTERACT_ACROSS_USERS_FULL,Tam kullanıcılar arası etkileşim izni; sistem imzası izni
+android.permission.INTERNAL_SYSTEM_WINDOW,Sistem iç penceresi açar; üçüncü taraf uygulamalara açık değildir
+android.permission.INTERNET,Uygulamanın ağ bağlantısına erişmesine izin verir
+android.permission.KILL_BACKGROUND_PROCESSES,Uygulamanın arka plan süreçlerini sonlandırmasına izin verir
+android.permission.MANAGE_ACCOUNTS,Uygulamanın hesap listesini yönetmesine izin verir
+android.permission.MANAGE_APP_TOKENS,Pencere oluşturma; yok etme ve Z ekseni katmanını yönetir; yalnızca sistem kullanır
+android.permission.MANAGE_DOCUMENTS,Belge sağlayıcısına erişir; belge dosyalarını yönetir
+android.permission.MANAGE_EXTERNAL_STORAGE,Tüm dosya erişimini yönetir; Android 11+ özel izni
+android.permission.MANAGE_MEDIA,Medya dosyalarını yönetir; Android 12+
+android.permission.MANAGE_USERS,Çok kullanıcılı modu yönetir; sistem imzası izni
+android.permission.MASTER_CLEAR,Yazılımsal biçimlendirme yapar ve sistem yapılandırma bilgilerini siler; sistem imzası izni
+android.permission.MIPUSH_RECEIVE,Xiaomi push hizmeti istemci SDK alma izni
+android.permission.MODIFY_AUDIO_SETTINGS,Sistem ses ayarı bilgilerini değiştirir
+android.permission.MODIFY_NETWORK_ACCOUNTING,Ağ trafiği istatistik muhasebe bilgilerini değiştirir; sistem imzası izni
+android.permission.MODIFY_PHONE_STATE,Uçak modu gibi telefon durumunu değiştirir; sistem imzası izni
+android.permission.MOUNT_FORMAT_FILESYSTEMS,SD kart biçimlendirme gibi çıkarılabilir dosya sistemlerini biçimlendirir
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,Uygulamanın harici dosya sistemlerini bağlamasına ve çıkarmasına izin verir
+android.permission.MTWEAK_FORUM,mTweak topluluk iznini kullanmaya izin verir
+android.permission.MTWEAK_USER,mTweak kullanıcısının gelişmiş sistem izinlerine erişmesine izin verir
+android.permission.NEARBY_WIFI_DEVICES,Yakındaki WiFi cihazlarını tarar; Android 13+; konum izni gerektirmez
+android.permission.NFC,Uygulamanın NFC yakın alan iletişimi işlemleri yapmasına izin verir
+android.permission.PACKAGE_USAGE_STATS,Uygulama kullanım istatistiklerini ve ön plan çalışma kayıtlarını okumaya izin verir; özel izin
+android.permission.PERSISTENT_ACTIVITY,Kalıcı olarak yerleşik Activity oluşturur; bu API kullanımdan kaldırılmış olarak işaretlenmiştir
+android.permission.POST_NOTIFICATIONS,Uygulamanın bildirim göndermesine izin verir; Android 13+ çalışma zamanı izni
+android.permission.PROCESS_OUTGOING_CALLS,Giden aramaları izler; değiştirir veya engeller
+android.permission.QUERY_ALL_PACKAGES,Cihazda yüklü tüm uygulama paket adlarını sorgulamaya izin verir; Android 11+
+android.permission.READ_APP_BADGE,Uygulama rozet bilgilerini okur
+android.permission.READ_BASIC_PHONE_STATE,Temel telefon durumu bilgilerini okur; hafif telefon durumu izni
+android.permission.READ_CALENDAR,Uygulamanın kullanıcı takvim verilerini okumasına izin verir
+android.permission.READ_CALL_LOG,Uygulamanın arama kayıtlarını okumasına izin verir
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,Arka planda pano içeriğini okur; yüksek sürüm sistemlerde kısıtlama vardır
+android.permission.READ_CONTACTS,Uygulamanın kullanıcı kişi verilerini okumasına izin verir
+android.permission.READ_EXTERNAL_STORAGE,Uygulamanın harici depolamayı okumasına izin verir
+android.permission.READ_FRAME_BUFFER,Alt seviye ekran görüntüsü için çerçeve önbelleğini okur; sistem imzası izni
+android.permission.READ_INPUT_STATE,Tuş giriş durumunu okur; yalnızca sistem kullanır
+android.permission.READ_LOGS,Sistem alt seviye günlüklerini okur; sistem imzası izni
+android.permission.READ_MEDIA_AUDIO,Ses medya dosyalarına erişime izin verir; Android 13+ çalışma zamanı izni
+android.permission.READ_MEDIA_IMAGES,Resim ve fotoğraf medya dosyalarına erişime izin verir; Android 13+ çalışma zamanı izni
+android.permission.READ_MEDIA_VIDEO,Video medya dosyalarına erişime izin verir; Android 13+ çalışma zamanı izni
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,Kullanıcının kısmen seçtiği resim ve videolara erişir; Android 14+ fotoğraf seçici izni
+android.permission.READ_NETWORK_USAGE_HISTORY,Ağ trafiği kullanım geçmişi kayıtlarını okur; sistem imzası izni
+android.permission.READ_OWNER_DATA,Cihaz sahibi hesap verilerini okur; sistem imzası izni
+android.permission.READ_PHONE_NUMBERS,Bu cihazın telefon numarasını okumaya izin verir; Android 11+ çalışma zamanı izni
+android.permission.READ_PHONE_STATE,Uygulamanın telefon durumuna erişmesine izin verir
+android.permission.READ_PROFILE,Uygulamanın kullanıcı profil verilerini okumasına izin verir
+android.permission.READ_SECURE_SETTINGS,Sistem güvenlik ayarlarını okur; sistem imzası izni
+android.permission.READ_SETTINGS,Normal sistem ayarlarını okur; kullanımdan kaldırıldı
+android.permission.READ_SMS,Uygulamanın SMS içeriğini okumasına izin verir
+android.permission.READ_SYNC_SETTINGS,Google çevrimiçi eşitleme ayarlarını okur
+android.permission.READ_SYNC_STATS,Google çevrimiçi eşitleme durumu istatistiklerini okur
+android.permission.REAL_GET_TASKS,Tüm gerçek çalışan görev bilgilerini alır; sistem imzası izni
+android.permission.REBOOT,Programın cihazı yeniden başlatmasına izin verir; sistem imzası izni
+android.permission.RECEIVE_BOOT_COMPLETED,Uygulamanın sistem başlatma tamamlandı yayınını almasına izin verir
+android.permission.RECEIVE_MMS,Uygulamanın MMS multimedya mesajı almasına izin verir
+android.permission.RECEIVE_SMS,Uygulamanın SMS almasına izin verir
+android.permission.RECEIVE_USER_PRESENT,Kullanıcının ekran kilidini açma yayınını alır
+android.permission.RECEIVE_WAP_PUSH,WAP PUSH anlık mesajlarını alır
+android.permission.RECORD_AUDIO,Uygulamanın ses kaydetmesine izin verir
+android.permission.REORDER_TASKS,Sistem görevlerinin Z ekseni sırasını yeniden düzenler
+android.permission.REQUEST_DELETE_PACKAGES,Uygulama paketini kaldırma talebi gönderir
+android.permission.REQUEST_INSTALL_PACKAGES,Uygulamanın paket yükleme izni talep etmesine izin verir
+android.permission.RESTART_PACKAGES,Uygulamanın diğer uygulamaları yeniden başlatmasına izin verir (kullanımdan kaldırıldı)
+android.permission.RUN_INSTRUMENTATION,Instrumentation test bileşenini çalıştırır; sistem imzası izni
+android.permission.SCHEDULE_EXACT_ALARM,Uygulamanın hassas alarm kullanması; kullanıcı yetkilendirmesi gerektirir
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,İndirme tamamlandı yayın amacını alır
+android.permission.SEND_RESPOND_VIA_MESSAGE,Gelen aramada SMS ile aramayı yanıtlamaya izin verir
+android.permission.SEND_SMS,Uygulamanın SMS göndermesine izin verir
+android.permission.SET_ACTIVITY_WATCHER,Activity gözlemcisini ayarlar; çoğunlukla monkey testinde kullanılır
+android.permission.SET_ALWAYS_FINISH,Programın arka plana geçince doğrudan çıkıp çıkmayacağını ayarlar
+android.permission.SET_ANIMATION_SCALE,Genel animasyon ölçek oranını ayarlar
+android.permission.SET_DEBUG_APP,Hata ayıklama uygulamasını işaretler; çoğunlukla geliştirme hata ayıklamasında kullanılır
+android.permission.SET_ORIENTATION,Ekran yönünü zorla ayarlar; normal üçüncü taraf uygulamalar kullanamaz
+android.permission.SET_PREFERRED_APPLICATIONS,Varsayılan uygulama parametrelerini ayarlar; bu API geçersiz olmuştur
+android.permission.SET_PROCESS_LIMIT,Sistemin maksimum süreç sayısı sınırını ayarlar
+android.permission.SET_TIME,Sistem saatini değiştirir; sistem imzası izni
+android.permission.SET_TIME_ZONE,Sistem saat dilimini değiştirir
+android.permission.SET_WALLPAPER,Uygulamanın duvar kağıdı ayarlamasına izin verir
+android.permission.SET_WALLPAPER_HINTS,Duvar kağıdı görüntüleme öneri parametrelerini ayarlar
+android.permission.SIGNAL_PERSISTENT_PROCESSES,Yerleşik süreçlere sistem sinyali gönderir
+android.permission.STATUS_BAR,Durum çubuğunu açma; kapatma ve devre dışı bırakmayı kontrol eder; sistem imzası izni
+android.permission.SUBSCRIBED_FEEDS_READ,Abonelik bilgisi veritabanına erişir
+android.permission.SUBSCRIBED_FEEDS_WRITE,Abonelik bilgisi veritabanına yazar veya değiştirir
+android.permission.SYSTEM_ALERT_WINDOW,Uygulamanın sistem penceresi göstermesine izin verir
+android.permission.SYSTEM_OVERLAY_WINDOW,Sistem düzeyinde yüzen pencere gösterme izni; sistem imzası izni
+android.permission.UPDATE_APP_OPS_STATS,Uygulama işlem istatistik verilerini günceller; sistem imzası izni
+android.permission.UPDATE_DEVICE_STATS,Cihaz durumu istatistik verilerini günceller
+android.permission.USE_BIOMETRIC,Biyometrik donanımı çağırır; parmak izi ve yüz tanımayı destekler
+android.permission.USE_CREDENTIALS,Uygulamanın doğrulama belirteci talep etmesine izin verir
+android.permission.USE_EXACT_ALARM,Hassas alarm kullanır; kullanıcı açılır pencere onayı gerekmez; hedef SDK 31+
+android.permission.USE_FINGERPRINT,Parmak izi donanımını kullanır (kullanımdan kaldırıldı; USE_BIOMETRIC önerilir)
+android.permission.USE_SIP,Programın SIP görüntülü arama hizmetini kullanmasına izin verir
+android.permission.VIBRATE,Uygulamanın titreşime erişmesine izin verir
+android.permission.WAKE_LOCK,Uygulamanın PowerManager WakeLocks kullanarak süreci uyku sırasında çalışır tutmasına izin verir
+android.permission.WRITE_APN_SETTINGS,GPRS erişim noktası (APN) ayarlarını yazar; sistem imzası izni
+android.permission.WRITE_CALENDAR,Uygulamanın takvim verilerini yazmasına izin verir
+android.permission.WRITE_CALL_LOG,Uygulamanın arama kayıtlarını yazmasına izin verir
+android.permission.WRITE_CONTACTS,Uygulamanın kullanıcı kişi verilerini yazmasına izin verir
+android.permission.WRITE_EXTERNAL_STORAGE,Uygulamanın harici depolamaya yazmasına izin verir
+android.permission.WRITE_GSERVICES,Google Map hizmeti yapılandırma verilerini yazar
+android.permission.WRITE_MEDIA_STORAGE,Medya depolama kitaplığı verilerini değiştirir; sistem imzası izni
+android.permission.WRITE_OWNER_DATA,Cihaz sahibi hesap verilerini yazar; sistem imzası izni
+android.permission.WRITE_SECURE_SETTINGS,Uygulamanın güvenli sistem ayarlarını okumasına veya yazmasına izin verir
+android.permission.WRITE_SETTINGS,Uygulamanın sistem ayarlarını okumasına veya yazmasına izin verir
+android.permission.WRITE_SMS,Uygulamanın SMS yazmasına izin verir
+android.permission.WRITE_SYNC_SETTINGS,Google çevrimiçi eşitleme ayarlarını değiştirmeye izin verir
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,ZTE cihaz HeartService hizmet yönetimi izni; ZTE üretici özel izni
+cn.nubia.launcher.permission.READ_SETTINGS,Nubia başlatıcı masaüstü yapılandırmasını okur
+cn.nubia.launcher.permission.WRITE_SETTINGS,Nubia başlatıcı masaüstü yapılandırmasını değiştirir
+com.actionlauncher.playstore.permission.READ_SETTINGS,ActionLauncher masaüstü yapılandırma okuma izni
+com.aliyun.permission.PCM_ACCESS,Alibaba Cloud PCM modülü erişim izni
+com.aliyun.permission.TYID_MGR_SERVICE,Alibaba Cloud TYID yönetim hizmeti erişim izni
+com.aliyun.permission.TYID_SERVICE,Alibaba Cloud TYID hizmeti erişim izni
+com.anddoes.launcher.permission.READ_SETTINGS,AndDoes masaüstü yapılandırma okuma izni
+com.anddoes.launcher.permission.UPDATE_COUNT,AndDoes masaüstü rozet sayacını günceller
+com.anddoes.launcher.permission.WRITE_SETTINGS,AndDoes masaüstü yapılandırmasını değiştirir
+com.android.alarm.permission.SET_ALARM,Alarm hatırlatıcısı ayarlar
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,Tarayıcı yer imlerini ve geçmiş kayıtlarını okur
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,Tarayıcı geçmiş kayıtlarını veya yer imlerini yazar
+com.android.launcher.permission.INSTALL_SHORTCUT,Masaüstünde uygulama kısayolu oluşturur
+com.android.launcher.permission.READ_SETTINGS,Sistem başlatıcı masaüstü yapılandırma ayarlarını okur
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Masaüstünde oluşturulmuş kısayolu siler
+com.android.launcher.permission.WRITE_SETTINGS,Sistem başlatıcı masaüstü yapılandırma ayarlarını değiştirir
+com.android.launcher2.permission.READ_SETTINGS,Launcher2 masaüstü yapılandırma ayarlarını okur
+com.android.launcher2.permission.WRITE_SETTINGS,Launcher2 masaüstü yapılandırma ayarlarını değiştirir
+com.android.launcher3.permission.READ_SETTINGS,Launcher3 masaüstü yapılandırma ayarlarını okur
+com.android.launcher3.permission.WRITE_SETTINGS,Launcher3 masaüstü yapılandırma ayarlarını değiştirir
+com.android.permission.GET_INSTALLED_APPS,Yüklü uygulama listesi bilgilerini alır
+com.android.providers.tv.permission.READ_EPG_DATA,TV EPG program rehberi verilerini okur
+com.android.providers.tv.permission.WRITE_EPG_DATA,TV EPG program rehberi verilerini yazar
+com.android.vending.BILLING,Uygulamanın Google Play faturalandırma hizmetini kullanmasına izin verir
+com.android.vending.CHECK_LICENSE,Google Play uygulama lisansı doğrulama izni
+com.android.voicemail.permission.ADD_VOICEMAIL,Uygulamanın sisteme sesli mesaj eklemesine izin verir
+com.audiocn.karaoke.micmanager.provider,Changba mikrofon yönetim hizmeti içerik sağlayıcısı erişim izni
+com.bbk.launcher2.permission.READ_SETTINGS,BBK vivo eski başlatıcı yapılandırmasını okur
+com.bbk.launcher2.permission.WRITE_SETTINGS,BBK vivo eski başlatıcı yapılandırmasını değiştirir
+com.chaozh.iReader.permission.C2D_MESSAGE,iReader C2D push mesaj izni
+com.chinamobile.middleware.auth.contentprovider.READ,China Mobile ara katman kimlik doğrulama verisi okuma izni
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,CIBN internet TV hesap yönetim hizmeti erişim izni
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,CyanogenMod Trebuchet masaüstü yapılandırma okuma izni
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,ddm.iptools dinamik dışa aktarılmayan yayın alıcısı koruma izni
+com.fede.launcher.permission.READ_SETTINGS,Fede masaüstü yapılandırmasını okur
+com.fede.launcher.permission.WRITE_SETTINGS,Fede masaüstü yapılandırmasını değiştirir
+com.gau.go.launcherex.permission.READ_SETTINGS,GO Launcher EX masaüstü yapılandırmasını okur
+com.gau.go.launcherex.permission.WRITE_SETTINGS,GO Launcher EX masaüstü yapılandırmasını değiştirir
+com.google.android.c2dm.permission.RECEIVE,Google C2DM bulut push mesaj alma izni
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Google Play yükleme kaynağı izleme hizmetine bağlanır
+com.google.android.gms.permission.AD_ID,Reklam tanımlayıcısını alır; Android 13+
+com.google.android.gms.permission.CAR_FUEL,Araç yakıt bilgilerini alır
+com.google.android.gms.permission.CAR_SPEED,Araç hız bilgilerini alır
+com.google.android.launcher.permission.READ_SETTINGS,Google yerel başlatıcı yapılandırma okuma izni
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,OPPO HeyTap push mesaj gönderme izni
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Honor push bildirim bilgisi okuma izni
+com.htc.launcher.permission.READ_SETTINGS,HTC masaüstü yapılandırmasını okur
+com.htc.launcher.permission.UPDATE_SHORTCUT,HTC masaüstü kısayolunu günceller
+com.htc.launcher.permission.WRITE_SETTINGS,HTC masaüstü yapılandırmasını değiştirir
+com.huawei.android.launcher.permission.CHANGE_BADGE,Huawei masaüstü uygulama rozeti değiştirme izni
+com.huawei.android.launcher.permission.READ_SETTINGS,Huawei masaüstü yapılandırmasını okur
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Huawei masaüstü yapılandırmasını değiştirir
+com.huawei.appmarket.provider.readPermission,Huawei Uygulama Pazarı içerik sağlayıcısı okuma izni
+com.huawei.hwid.permission.ACCESS,Huawei HMS hesap hizmeti erişim izni
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,KTCP AI ajanı iş etkileşimi erişim izni
+com.ktcp.launcher.PREF_PROVIDER,KTCP başlatıcı yapılandırma içerik sağlayıcısı erişim izni
+com.ktcp.svideo.provider,KTCP kısa video içerik sağlayıcısı erişim izni
+com.ktcp.svideo.WebView,KTCP kısa video WebView bileşeni erişim izni
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,LBE gizli alan içerik sağlayıcısı erişim izni
+com.lbe.security.permission.LBESEC_PROVIDER,LBE Security Master güvenlik içerik sağlayıcısı erişim izni
+com.lenovo.launcher.permission.READ_SETTINGS,Lenovo masaüstü yapılandırmasını okur
+com.lenovo.launcher.permission.WRITE_SETTINGS,Lenovo masaüstü yapılandırmasını değiştirir
+com.majeur.launcher.permission.UPDATE_BADGE,Majeur masaüstü rozetini günceller
+com.meizu.safe.permission.OPERATE_PUSH,Meizu push izni
+com.mitv.permission.QUERY_DEVICE_INFO,Xiaomi TV cihaz bilgisi sorgulama izni
+com.mitv.tvhome.permission.MANAGE_MEDIA,Xiaomi TV masaüstü medya kaynağı yönetme izni
+com.mstar.android.permissionn.ACCESS_TV_DATA,MStar çip platformu TV verisi okuma izni
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,tvbox0.osdX dinamik dışa aktarılmayan yayın alıcısı koruma izni
+com.nd.android.launcher.permission.READ_SETTINGS,ND masaüstü yapılandırmasını okur
+com.nd.android.launcher.permission.WRITE_SETTINGS,ND masaüstü yapılandırmasını değiştirir
+com.oppo.launcher.permission.READ_SETTINGS,OPPO masaüstü yapılandırmasını okur
+com.oppo.launcher.permission.WRITE_SETTINGS,OPPO masaüstü yapılandırmasını değiştirir
+com.qihoo.browser.permission.CLOUD_SERVICE,360 Tarayıcı bulut hizmeti erişim izni
+com.qihoo360.home.permission.READ_SETTINGS,360 Telefon masaüstü yapılandırmasını okur
+com.qihoo360.home.permission.WRITE_SETTINGS,360 Telefon masaüstü yapılandırmasını değiştirir
+com.qihoo360.launcher.permission.READ_SETTINGS,360 masaüstü yapılandırma ayarlarını okur
+com.qihoo360.launcher.permission.WRITE_SETTINGS,360 masaüstü yapılandırma ayarlarını değiştirir
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,QQ dışa dönük önbellek verisi okuma izni
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,QQ dışa dönük önbellek verisi yazma izni
+com.qq.AppService.permission.out.IPC_SERVICE,QQ AppService süreçler arası IPC dışa dönük iletişim izni
+com.qq.superuser.READ_PERMISSION,QQ süper kullanıcı okuma izni
+com.sec.android.app.twlauncher.READ_SETTINGS,Samsung TouchWiz masaüstü yapılandırmasını okur
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Samsung TouchWiz masaüstü yapılandırmasını değiştirir
+com.sec.android.provider.badge.permission.READ,Samsung uygulama rozet verilerini okur
+com.sec.android.provider.badge.permission.WRITE,Samsung uygulama rozet verilerini değiştirir
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Sony TV cihaz model varyantı bilgisi okuma izni
+com.sonyericsson.home.permission.BROADCAST_BADGE,Sony Ericsson rozet güncelleme yayını
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Sony mobil rozet verisi yazma
+com.stv.permission.SETTING_ADAPTER,STV set üstü kutusu ayar bağdaştırıcısı erişim izni
+com.taobao.statistic.permission.DEVICE_STATE,Taobao istatistik modülü cihaz durumu okuma izni
+com.tencent.android.qqdownloader.component_security,Yingyongbao bileşen güvenlik izni
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Yingyongbao push mesajı işleme izni
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Yingyongbao push içerik sağlayıcısı erişim izni
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Yingyongbao TDOS tanılama yayın izni
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Yingyongbao TMF istatistik toplama izni
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Yingyongbao XG Push mesaj alma izni
+com.tencent.android.qqdownloader.theme.permission,Yingyongbao tema ile ilgili erişim izni
+com.tencent.android.qqdownloader.vfs.broadcast,Yingyongbao sanal dosya sistemi yayın izni
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Yingyongbao Asistan olay yayın izni
+com.tencent.permission.VIRUS_SCAN,Tencent güvenlik virüs tarama izni
+com.tencent.qqmusictv.playerservice,QQ Müzik TV sürümü oynatma hizmeti erişim izni
+com.ut.permission.DEVICE_STATE,UT bileşeni cihaz durumu okuma izni
+com.vivo.notification.permission.BADGE,vivo uygulama rozeti değiştirme izni
+com.vivo.notification.permission.BADGE_ICON,vivo uygulama rozeti simgesini değiştirir
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Xiaomi push dahili erişim izni
+com.xiaomi.permission.AUTH_THIRDPAY,Xiaomi üçüncü taraf ödeme kimlik doğrulama izni
+com.youku.passport.SHARE_ACCOUNT,Youku hesap paylaşımı erişim izni
+com.yunos.cloudapp.permission.SERVER_RECEIVER,YunOS bulut uygulaması sunucu tarafı yayın alma izni
+com.yunos.datacenter.permission.READ,YunOS veri merkezi veri okuma izni
+com.yunos.datacenter.permission.SYSTEM,YunOS veri merkezi sistem düzeyi erişim izni
+com.yunos.datacenter.permission.WRITE,YunOS veri merkezi veri yazma izni
+com.yunos.tv.permission.homeshell.provider,YunOS TV masaüstü kabuğu içerik sağlayıcısı erişim izni
+com.yunos.tv.permission.InterDeviceCommunicatorService,YunOS TV cihazlar arası iletişim hizmeti izni
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,YunOS TV film ve dizi çok ekranlı başlatma hizmeti izni
+com.yunos.tvtaobao.yunosuuid.getuuid,YunOS Taobao TV cihaz UUID tanımlayıcısı alma izni
+disabled_android.permission.READ_PHONE_STATE,Devre dışı bırakılmış READ_PHONE_STATE telefon durumu okuma iznini işaretler; sistemin yerel izni değildir; APK ayrıştırma işareti için kullanılır
+droidlogic.permission.SYSTEM_CONTROL,Amlogic DroidLogic çip platformu sistem kontrol izni
+home.solo.launcher.free.permission.READ_SETTINGS,Solo masaüstü yapılandırma okuma izni
+oicq.wlogin_sdk.permission.WloginProvider.READ,QQ giriş SDK hesap verisi okuma izni
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,QQ giriş SDK hesap verisi yazma izni
+org.adw.launcher.permission.READ_SETTINGS,ADW masaüstü yapılandırma okuma izni
+org.adw.launcher.permission.WRITE_SETTINGS,ADW masaüstü yapılandırma değiştirme izni
+org.adwfreak.launcher.permission.READ_SETTINGS,ADW Freak masaüstü yapılandırma okuma izni
+org.adwfreak.launcher.permission.WRITE_SETTINGS,ADW Freak masaüstü yapılandırma değiştirme izni

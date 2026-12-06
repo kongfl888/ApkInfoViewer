@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,قراءة بيانات سجل التنزيلات كاملًا، إذن توقيع النظام
+android.permission.ACCESS_BACKGROUND_LOCATION,يسمح للتطبيق بالحصول على معلومات الموقع الجغرافي بشكل مستمر في الخلفية، إذن وقت التشغيل في Android 10+
+android.permission.ACCESS_CACHE_FILESYSTEM,الوصول إلى نظام ملفات التخزين المؤقت، إذن توقيع النظام
+android.permission.ACCESS_CHECKIN_PROPERTIES,إذن قراءة أو كتابة جدول خصائص قاعدة بيانات تسجيل الوصول check-in
+android.permission.ACCESS_COARSE_LOCATION,يسمح للتطبيق بالحصول على الموقع التقريبي عبر WiFi أو محطات الشبكة الخلوية
+android.permission.ACCESS_DOWNLOAD_MANAGER,الوصول إلى مدير التنزيلات في النظام
+android.permission.ACCESS_FINE_LOCATION,يسمح للتطبيق بالحصول على الموقع الدقيق عبر GPS
+android.permission.ACCESS_GPS,الوصول إلى وحدة تحديد المواقع GPS، واجهة API القديمة مهجورة
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,يسمح للتطبيق بالوصول إلى أوامر موفّر الموقع الإضافية
+android.permission.ACCESS_MEDIA_LOCATION,يسمح بقراءة معلومات الموقع الجغرافي المضمّنة في الصور، Android 10+
+android.permission.ACCESS_MOCK_LOCATION,يسمح للتطبيق بإنشاء موقع محاكى لاستخدامه في الاختبار
+android.permission.ACCESS_MTK_MMHW,إذن الوصول إلى عتاد الوسائط المتعددة من MediaTek
+android.permission.ACCESS_NETWORK_STATE,يسمح للتطبيق بالحصول على حالة معلومات الشبكة
+android.permission.ACCESS_NOTIFICATION_POLICY,الوصول إلى إعدادات سياسة وضع عدم الإزعاج للإشعارات
+android.permission.ACCESS_SUPERUSER,الحصول على إذن الوصول إلى المستخدم الخارق root
+android.permission.ACCESS_SURFACE_FLINGER,دعم عرض الرسومات منخفض المستوى، يُستخدم في الألعاب ومعاينة الكاميرا ولقطات الشاشة منخفضة المستوى، متاح فقط لتطبيقات موقّعة من النظام
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,الوصول إلى موفّر محتوى ساعة الطقس
+android.permission.ACCESS_WIFI_STATE,يسمح للتطبيق بالوصول إلى معلومات حالة شبكة WiFi
+android.permission.ACCOUNT_MANAGER,الحصول على معلومات التحقق من الحساب، وأساسًا معلومات حساب GMail، متاح فقط لعمليات على مستوى النظام
+android.permission.ACTIVITY_RECOGNITION,يسمح بالتعرّف على النشاط البدني للمستخدم وعدّ الخطوات وبيانات الحركة، إذن وقت التشغيل في Android 10+
+android.permission.ALARM_LOCK,قفل المنبّه، يحافظ على تشغيل خدمة المنبّه، مهجور
+android.permission.ANSWER_PHONE_CALLS,يسمح للتطبيق بالرد على المكالمات الواردة، إذن وقت التشغيل في Android 8.0+
+android.permission.AUTHENTICATE_ACCOUNTS,يسمح للتطبيق بالوصول إلى المعلومات المتعلقة بإدارة الحسابات عبر طريقة التحقق من الحساب
+android.permission.BATTERY_STATS,الحصول على معلومات إحصاءات طاقة البطارية، متاح فقط لتطبيقات موقّعة من النظام
+android.permission.BIND_ACCESSIBILITY_SERVICE,إذن خدمة إمكانية الوصول، يمكنه محاكاة النقر وقراءة محتوى الشاشة، إذن خاص عالي الخطورة
+android.permission.BIND_APPWIDGET,يسمح للتطبيق بإبلاغ خدمة appWidget للوصول إلى قاعدة بيانات الودجات، للنظام فقط
+android.permission.BIND_DEVICE_ADMIN,طلب مستقبِل receiver مسؤول النظام، للنظام فقط
+android.permission.BIND_INPUT_METHOD,طلب خدمة InputMethodService لأسلوب الإدخال، للنظام فقط
+android.permission.BIND_NFC_SERVICE,ربط خدمة محاكاة بطاقة NFC، متاح للنظام فقط
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,الاستماع وقراءة محتوى إشعارات النظام، إذن خاص
+android.permission.BIND_PRINT_SERVICE,ربط خدمة الطباعة، متاح للنظام فقط
+android.permission.BIND_QUICK_SETTINGS_TILE,ربط خدمة بلاطات الإعدادات السريعة، متاح للنظام فقط
+android.permission.BIND_REMOTEVIEWS,طلب عبر خدمة RemoteViewsService، للنظام فقط
+android.permission.BIND_SCREENING_SERVICE,ربط خدمة اعتراض وتصفية المكالمات الواردة، متاح للنظام فقط
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,ربط خدمة اتصال المكالمات للاتصالات، متاح للنظام فقط
+android.permission.BIND_VOICE_INTERACTION,ربط خدمة التفاعل الصوتي، متاح للنظام فقط
+android.permission.BIND_WALLPAPER,طلب عبر خدمة الخلفيات WallpaperService، للنظام فقط
+android.permission.BLUETOOTH,يسمح للتطبيق بالاتصال بأجهزة Bluetooth المقترنة
+android.permission.BLUETOOTH_ADMIN,يسمح للتطبيق باكتشاف أجهزة Bluetooth واقترانها
+android.permission.BLUETOOTH_ADVERTISE,تفعيل بث Bluetooth ليُكتشف من الخارج، Android 12+
+android.permission.BLUETOOTH_CONNECT,اتصال Bluetooth بالأجهزة المقترنة، Android 12+
+android.permission.BLUETOOTH_SCAN,إذن فحص أجهزة Bluetooth، يحل محل BLUETOOTH_ADMIN القديم في Android 12+
+android.permission.BODY_SENSORS,يسمح بالوصول إلى بيانات مستشعرات الجسم (معدل ضربات القلب، الأكسجين في الدم، إلخ)
+android.permission.boot_tvshop_service,تشغيل خدمة تسوّق التلفاز عند بدء التشغيل، إذن مخصّص
+android.permission.BRICK,القدرة على تعطيل الهاتف، إذن عالي الخطورة، قد يجعل الجهاز غير قابل للاستخدام، متاح فقط لتوقيع النظام
+android.permission.BROADCAST_PACKAGE_REMOVED,إرسال بث عند إزالة التطبيق
+android.permission.BROADCAST_SMS,إرسال بث عند استلام رسالة نصية
+android.permission.BROADCAST_STICKY,يسمح للتطبيق بإرسال بث لاصق
+android.permission.BROADCAST_WAP_PUSH,إرسال بث بعد استلام خدمة WAP PUSH رسالة
+android.permission.CALL_PHONE,يسمح للتطبيق ببدء مكالمة هاتفية دون المرور بواجهة الاتصال
+android.permission.CALL_PRIVILEGED,يسمح للتطبيق بإجراء مكالمات هاتفية واستبدال واجهة الاتصال بالنظام، إذن توقيع النظام
+android.permission.CAMERA,يسمح للتطبيق بالوصول إلى الكاميرا لالتقاط الصور
+android.permission.CELL_PHONE_MASTER_EX,إذن موسّع لتطبيق Cell Phone Master
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,تغيير حالة تمكين مكوّنات التطبيق، إذن توقيع النظام
+android.permission.CHANGE_CONFIGURATION,يسمح للتطبيق الحالي بتغيير إعدادات النظام، مثل وضع تحديد الموقع
+android.permission.CHANGE_NETWORK_STATE,يسمح للتطبيق بتغيير حالة اتصال الشبكة
+android.permission.CHANGE_WIFI_MULTICAST_STATE,تغيير حالة البث المتعدد WiFi
+android.permission.CHANGE_WIFI_STATE,يسمح للتطبيق بتغيير حالة اتصال WiFi
+android.permission.CLEAR_APP_CACHE,مسح ذاكرة التخزين المؤقت للتطبيق
+android.permission.CLEAR_APP_USER_DATA,مسح بيانات مستخدم التطبيق
+android.permission.CONNECTIVITY_INTERNAL,الوصول إلى الواجهات الداخلية منخفضة المستوى لاتصال الشبكة، إذن توقيع النظام
+android.permission.CONTROL_LOCATION_UPDATES,يسمح بتعديل حالة تحديث معلومات تحديد الموقع لشبكة الهاتف المحمول
+android.permission.CWJ_GROUP,يسمح لمجموعة حسابات CWJ بالوصول إلى المعلومات منخفضة المستوى
+android.permission.DELETE_CACHE_FILES,يسمح للتطبيق بحذف ملفات ذاكرة التخزين المؤقت
+android.permission.DELETE_PACKAGES,يسمح للتطبيق بحذف التطبيقات
+android.permission.DEVICE_POWER,الوصول إلى إدارة الطاقة منخفضة المستوى، إذن توقيع النظام
+android.permission.DIAGNOSTIC,يسمح للتطبيق بقراءة وكتابة موارد التشخيص
+android.permission.DISABLE_KEYGUARD,يسمح للتطبيق بتعطيل قفل لوحة المفاتيح
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,تنزيل الملفات في الخلفية دون عرض إشعار، إذن توقيع النظام
+android.permission.DUMP,الحصول على معلومات تصحيح أخطاء النظام dump، إذن توقيع النظام
+android.permission.EXPAND_STATUS_BAR,يسمح للتطبيق بفتح شريط الحالة أو طيّه
+android.permission.FACTORY_TEST,يسمح بتشغيل وضع اختبار المصنع، إذن توقيع النظام
+android.permission.FILTER_EVENTS,تصفية أحداث إدخال النظام، إذن توقيع النظام
+android.permission.FLASHLIGHT,يسمح للتطبيق بالوصول إلى الفلاش
+android.permission.FORCE_BACK,فرض إطلاق مفتاح الرجوع، بغض النظر عمّا إذا كان Activity في الطبقة العلوية أم لا
+android.permission.FORCE_STOP_PACKAGES,إيقاف حزم التطبيقات الأخرى إجباريًا، إذن توقيع النظام
+android.permission.FORCESTOPPACKAGES,إيقاف حزم التطبيقات إجباريًا، إذن توقيع النظام (اسم بديل FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,يسمح للتطبيق بتشغيل خدمة في المقدمة
+android.permission.FOREGROUND_SERVICE_CAMERA,خدمة في المقدمة من نوع الكاميرا، Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,خدمة في المقدمة من نوع الموقع، Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,خدمة في المقدمة من نوع تشغيل الوسائط، Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,خدمة في المقدمة من نوع الميكروفون، Android 12+
+android.permission.GET_ACCOUNTS,يسمح للتطبيق بالوصول إلى قائمة الحسابات
+android.permission.GET_PACKAGE_SIZE,الحصول على حجم التخزين الذي يشغله التطبيق
+android.permission.GET_TASKS,يسمح للتطبيق بالحصول على معلومات المهام الحالية أو المنفَّذة مؤخرًا (مهجور)
+android.permission.GLOBAL_SEARCH,يسمح للتطبيق باستخدام وظيفة البحث الشامل
+android.permission.HARDWARE_TEST,الوصول إلى الأجهزة المساعدة للعتاد، لاستخدامه في اختبار العتاد
+android.permission.INJECT_EVENTS,حقن أحداث الإدخال منخفضة المستوى مثل المفاتيح وكرات التتبع، إذن توقيع النظام
+android.permission.INSTALL_LOCATION_PROVIDER,تثبيت موفّر تحديد الموقع، إذن توقيع النظام
+android.permission.INSTALL_PACKAGES,يسمح للتطبيق بتثبيت التطبيقات
+android.permission.INTERACT_ACROSS_USERS,التفاعل بين مساحات المستخدمين، إذن نظام مقيّد
+android.permission.INTERACT_ACROSS_USERS_FULL,إذن التفاعل الكامل بين المستخدمين، إذن توقيع النظام
+android.permission.INTERNAL_SYSTEM_WINDOW,فتح نوافذ النظام الداخلية، غير متاح لتطبيقات الطرف الثالث
+android.permission.INTERNET,يسمح للتطبيق بالوصول إلى اتصال الشبكة
+android.permission.KILL_BACKGROUND_PROCESSES,يسمح للتطبيق بإنهاء العمليات في الخلفية
+android.permission.MANAGE_ACCOUNTS,يسمح للتطبيق بإدارة قائمة الحسابات
+android.permission.MANAGE_APP_TOKENS,إدارة إنشاء النوافذ وتدميرها وترتيبها على المحور Z، للنظام فقط
+android.permission.MANAGE_DOCUMENTS,الوصول إلى موفّر المستندات وإدارة ملفات المستندات
+android.permission.MANAGE_EXTERNAL_STORAGE,إذن الوصول إلى جميع الملفات وإدارتها، إذن خاص في Android 11+
+android.permission.MANAGE_MEDIA,إدارة ملفات الوسائط، Android 12+
+android.permission.MANAGE_USERS,إدارة وضع المستخدمين المتعددين، إذن توقيع النظام
+android.permission.MASTER_CLEAR,تنفيذ مسح برمجي وحذف معلومات إعدادات النظام، إذن توقيع النظام
+android.permission.MIPUSH_RECEIVE,إذن الاستقبال لواجهة SDK لجهة العميل لخدمة دفع Xiaomi
+android.permission.MODIFY_AUDIO_SETTINGS,تعديل معلومات إعدادات صوت النظام
+android.permission.MODIFY_NETWORK_ACCOUNTING,تعديل معلومات محاسبة إحصاءات حركة الشبكة، إذن توقيع النظام
+android.permission.MODIFY_PHONE_STATE,تعديل حالة الهاتف، مثل وضع الطيران، إذن توقيع النظام
+android.permission.MOUNT_FORMAT_FILESYSTEMS,تنسيق أنظمة الملفات القابلة للإزالة، مثل تنسيق بطاقة SD
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,يسمح للتطبيق بتركيب أنظمة الملفات الخارجية وإلغاء تركيبها
+android.permission.MTWEAK_FORUM,يسمح باستخدام إذن مجتمع mTweak
+android.permission.MTWEAK_USER,يسمح لمستخدم mTweak بالوصول إلى أذونات النظام المتقدمة
+android.permission.NEARBY_WIFI_DEVICES,فحص أجهزة WiFi القريبة، Android 13+، دون الحاجة إلى إذن الموقع
+android.permission.NFC,يسمح للتطبيق بتنفيذ عمليات الاتصال قريب المدى NFC
+android.permission.PACKAGE_USAGE_STATS,يسمح بقراءة إحصاءات استخدام التطبيقات وسجل تشغيلها في المقدمة، إذن خاص
+android.permission.PERSISTENT_ACTIVITY,إنشاء Activity مقيم بشكل دائم، وقد تم وسم واجهة API هذه كمهجورة
+android.permission.POST_NOTIFICATIONS,يسمح للتطبيق بإرسال الإشعارات، إذن وقت التشغيل في Android 13+
+android.permission.PROCESS_OUTGOING_CALLS,مراقبة المكالمات الصادرة أو تعديلها أو اعتراضها
+android.permission.QUERY_ALL_PACKAGES,يسمح بالاستعلام عن أسماء حزم جميع التطبيقات المثبّتة على الجهاز، Android 11+
+android.permission.READ_APP_BADGE,قراءة معلومات شارة التطبيق
+android.permission.READ_BASIC_PHONE_STATE,قراءة معلومات حالة الهاتف الأساسية، إذن خفيف لحالة الهاتف
+android.permission.READ_CALENDAR,يسمح للتطبيق بقراءة بيانات تقويم المستخدم
+android.permission.READ_CALL_LOG,يسمح للتطبيق بقراءة سجل المكالمات
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,قراءة محتوى الحافظة في الخلفية، توجد قيود في الإصدارات الأعلى من النظام
+android.permission.READ_CONTACTS,يسمح للتطبيق بقراءة بيانات جهات اتصال المستخدم
+android.permission.READ_EXTERNAL_STORAGE,يسمح للتطبيق بقراءة وحدة التخزين الخارجية
+android.permission.READ_FRAME_BUFFER,قراءة مخزن الإطارات المؤقت منخفض المستوى لالتقاط لقطات الشاشة، إذن توقيع النظام
+android.permission.READ_INPUT_STATE,قراءة حالة إدخال المفاتيح، للنظام فقط
+android.permission.READ_LOGS,قراءة سجلات النظام منخفضة المستوى، إذن توقيع النظام
+android.permission.READ_MEDIA_AUDIO,يسمح بالوصول إلى ملفات الوسائط الصوتية، إذن وقت التشغيل في Android 13+
+android.permission.READ_MEDIA_IMAGES,يسمح بالوصول إلى ملفات الوسائط من الصور والصور الفوتوغرافية، إذن وقت التشغيل في Android 13+
+android.permission.READ_MEDIA_VIDEO,يسمح بالوصول إلى ملفات الوسائط من الفيديو، إذن وقت التشغيل في Android 13+
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,الوصول إلى الصور ومقاطع الفيديو التي يختارها المستخدم جزئيًا، إذن منتقي الصور في Android 14+
+android.permission.READ_NETWORK_USAGE_HISTORY,قراءة سجل استخدام حركة الشبكة، إذن توقيع النظام
+android.permission.READ_OWNER_DATA,قراءة بيانات حساب مالك الجهاز، إذن توقيع النظام
+android.permission.READ_PHONE_NUMBERS,يسمح بقراءة أرقام الهاتف الخاصة بالجهاز، إذن وقت التشغيل في Android 11+
+android.permission.READ_PHONE_STATE,يسمح للتطبيق بالوصول إلى حالة الهاتف
+android.permission.READ_PROFILE,يسمح للتطبيق بقراءة بيانات الملف الشخصي للمستخدم
+android.permission.READ_SECURE_SETTINGS,قراءة عناصر إعدادات النظام الأمنية، إذن توقيع النظام
+android.permission.READ_SETTINGS,قراءة إعدادات النظام العادية، مهجور
+android.permission.READ_SMS,يسمح للتطبيق بقراءة محتوى الرسائل النصية
+android.permission.READ_SYNC_SETTINGS,قراءة إعدادات المزامنة عبر الإنترنت من Google
+android.permission.READ_SYNC_STATS,قراءة إحصاءات حالة المزامنة عبر الإنترنت من Google
+android.permission.REAL_GET_TASKS,الحصول على معلومات جميع مهام التشغيل الحقيقية، إذن توقيع النظام
+android.permission.REBOOT,يسمح للتطبيق بإعادة تشغيل الجهاز، إذن توقيع النظام
+android.permission.RECEIVE_BOOT_COMPLETED,يسمح للتطبيق باستقبال بث اكتمال بدء تشغيل النظام
+android.permission.RECEIVE_MMS,يسمح للتطبيق باستقبال رسائل MMS
+android.permission.RECEIVE_SMS,يسمح للتطبيق باستقبال الرسائل النصية
+android.permission.RECEIVE_USER_PRESENT,استقبال بث قيام المستخدم بفتح الشاشة
+android.permission.RECEIVE_WAP_PUSH,استقبال رسائل دفع WAP PUSH
+android.permission.RECORD_AUDIO,يسمح للتطبيق بتسجيل الصوت
+android.permission.REORDER_TASKS,إعادة ترتيب مهام النظام على المحور Z
+android.permission.REQUEST_DELETE_PACKAGES,طلب إلغاء تثبيت حزمة التطبيق
+android.permission.REQUEST_INSTALL_PACKAGES,يسمح للتطبيق بطلب إذن تثبيت الحزم
+android.permission.RESTART_PACKAGES,يسمح للتطبيق بإعادة تشغيل تطبيقات أخرى (مهجور)
+android.permission.RUN_INSTRUMENTATION,تشغيل مكوّن اختبار Instrumentation، إذن توقيع النظام
+android.permission.SCHEDULE_EXACT_ALARM,استخدام التطبيق للمنبّه الدقيق، يتطلب تفويض المستخدم
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,استقبال نوايا البث عند اكتمال التنزيل
+android.permission.SEND_RESPOND_VIA_MESSAGE,يسمح بالرد على المكالمة الواردة عبر رسالة نصية عند ورودها
+android.permission.SEND_SMS,يسمح للتطبيق بإرسال الرسائل النصية
+android.permission.SET_ACTIVITY_WATCHER,إعداد مراقب Activity، يُستخدم غالبًا في اختبار monkey
+android.permission.SET_ALWAYS_FINISH,إعداد ما إذا كان التطبيق يخرج مباشرة عند انتقاله إلى الخلفية
+android.permission.SET_ANIMATION_SCALE,إعداد مقياس تكبير الرسوم المتحركة العام
+android.permission.SET_DEBUG_APP,وسم التطبيق بتصحيح الأخطاء، يُستخدم غالبًا في تطوير التطبيقات وتصحيح أخطائها
+android.permission.SET_ORIENTATION,فرض إعداد اتجاه الشاشة، غير متاح لتطبيقات الطرف الثالث العادية
+android.permission.SET_PREFERRED_APPLICATIONS,إعداد معاملات التطبيق الافتراضي، لم تعد واجهة API هذه صالحة
+android.permission.SET_PROCESS_LIMIT,إعداد الحد الأقصى لعدد العمليات في النظام
+android.permission.SET_TIME,تعديل وقت النظام، إذن توقيع النظام
+android.permission.SET_TIME_ZONE,تعديل المنطقة الزمنية للنظام
+android.permission.SET_WALLPAPER,يسمح للتطبيق بتعيين الخلفية
+android.permission.SET_WALLPAPER_HINTS,إعداد معاملات الاقتراح لعرض الخلفية
+android.permission.SIGNAL_PERSISTENT_PROCESSES,إرسال إشارة نظام إلى العمليات المقيمة بشكل دائم
+android.permission.STATUS_BAR,التحكم في فتح شريط الحالة وإغلاقه وتعطيله، إذن توقيع النظام
+android.permission.SUBSCRIBED_FEEDS_READ,الوصول إلى قاعدة بيانات معلومات الاشتراكات
+android.permission.SUBSCRIBED_FEEDS_WRITE,الكتابة في قاعدة بيانات معلومات الاشتراكات أو تعديلها
+android.permission.SYSTEM_ALERT_WINDOW,يسمح للتطبيق بعرض نوافذ النظام
+android.permission.SYSTEM_OVERLAY_WINDOW,إذن عرض نافذة عائمة على مستوى النظام، إذن توقيع النظام
+android.permission.UPDATE_APP_OPS_STATS,تحديث بيانات إحصاءات عمليات التطبيق، إذن توقيع النظام
+android.permission.UPDATE_DEVICE_STATS,تحديث بيانات إحصاءات حالة الجهاز
+android.permission.USE_BIOMETRIC,استدعاء عتاد التعرف الحيوي، يدعم بصمة الإصبع والتعرف على الوجه
+android.permission.USE_CREDENTIALS,يسمح للتطبيق بطلب رموز التحقق
+android.permission.USE_EXACT_ALARM,استخدام المنبّه الدقيق دون الحاجة إلى تأكيد من المستخدم عبر نافذة منبثقة، الهدف SDK 31+
+android.permission.USE_FINGERPRINT,استخدام عتاد بصمة الإصبع (مهجور، يُنصح باستخدام USE_BIOMETRIC)
+android.permission.USE_SIP,يسمح للتطبيق باستخدام خدمة المكالمات المرئية SIP
+android.permission.VIBRATE,يسمح للتطبيق بالوصول إلى الهزّاز
+android.permission.WAKE_LOCK,يسمح للتطبيق باستخدام WakeLocks من PowerManager لإبقاء العملية قيد التشغيل أثناء السكون
+android.permission.WRITE_APN_SETTINGS,كتابة إعدادات نقطة الوصول GPRS (APN)، إذن توقيع النظام
+android.permission.WRITE_CALENDAR,يسمح للتطبيق بالكتابة في بيانات التقويم
+android.permission.WRITE_CALL_LOG,يسمح للتطبيق بالكتابة في سجل المكالمات
+android.permission.WRITE_CONTACTS,يسمح للتطبيق بالكتابة في بيانات جهات اتصال المستخدم
+android.permission.WRITE_EXTERNAL_STORAGE,يسمح للتطبيق بالكتابة في وحدة التخزين الخارجية
+android.permission.WRITE_GSERVICES,الكتابة في بيانات إعدادات خدمة Google Map
+android.permission.WRITE_MEDIA_STORAGE,تعديل بيانات مستودع الوسائط، إذن توقيع النظام
+android.permission.WRITE_OWNER_DATA,الكتابة في بيانات حساب مالك الجهاز، إذن توقيع النظام
+android.permission.WRITE_SECURE_SETTINGS,يسمح للتطبيق بقراءة إعدادات النظام الأمنية أو الكتابة فيها
+android.permission.WRITE_SETTINGS,يسمح للتطبيق بقراءة إعدادات النظام أو الكتابة فيها
+android.permission.WRITE_SMS,يسمح للتطبيق بكتابة الرسائل النصية
+android.permission.WRITE_SYNC_SETTINGS,يسمح بتعديل إعدادات المزامنة عبر الإنترنت من Google
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,إذن إدارة خدمة HeartService لأجهزة ZTE، إذن مخصّص من الشركة المصنّعة ZTE
+cn.nubia.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب لواجهة Nubia
+cn.nubia.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب لواجهة Nubia
+com.actionlauncher.playstore.permission.READ_SETTINGS,إذن قراءة إعدادات سطح المكتب ActionLauncher
+com.aliyun.permission.PCM_ACCESS,إذن الوصول إلى وحدة PCM من Alibaba Cloud
+com.aliyun.permission.TYID_MGR_SERVICE,إذن الوصول إلى خدمة إدارة TYID من Alibaba Cloud
+com.aliyun.permission.TYID_SERVICE,إذن الوصول إلى خدمة TYID من Alibaba Cloud
+com.anddoes.launcher.permission.READ_SETTINGS,إذن قراءة إعدادات سطح المكتب AndDoes
+com.anddoes.launcher.permission.UPDATE_COUNT,تحديث عدد شارات سطح المكتب AndDoes
+com.anddoes.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب AndDoes
+com.android.alarm.permission.SET_ALARM,إعداد تنبيه المنبّه
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,قراءة المفضلة وسجل المتصفح
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,الكتابة في سجل المتصفح أو مفضلته
+com.android.launcher.permission.INSTALL_SHORTCUT,إنشاء اختصار للتطبيق على سطح المكتب
+com.android.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب لسطح مكتب النظام
+com.android.launcher.permission.UNINSTALL_SHORTCUT,حذف الاختصارات التي تم إنشاؤها على سطح المكتب
+com.android.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب لسطح مكتب النظام
+com.android.launcher2.permission.READ_SETTINGS,قراءة الإعدادات لسطح المكتب Launcher2
+com.android.launcher2.permission.WRITE_SETTINGS,تعديل الإعدادات لسطح المكتب Launcher2
+com.android.launcher3.permission.READ_SETTINGS,قراءة الإعدادات لسطح المكتب Launcher3
+com.android.launcher3.permission.WRITE_SETTINGS,تعديل الإعدادات لسطح المكتب Launcher3
+com.android.permission.GET_INSTALLED_APPS,الحصول على معلومات قائمة التطبيقات المثبّتة
+com.android.providers.tv.permission.READ_EPG_DATA,قراءة بيانات دليل برامج التلفاز EPG
+com.android.providers.tv.permission.WRITE_EPG_DATA,الكتابة في بيانات دليل برامج التلفاز EPG
+com.android.vending.BILLING,يسمح للتطبيق باستخدام خدمة الفوترة Google Play
+com.android.vending.CHECK_LICENSE,إذن التحقق من ترخيص تطبيقات Google Play
+com.android.voicemail.permission.ADD_VOICEMAIL,يسمح للتطبيق بإضافة بريد صوتي إلى النظام
+com.audiocn.karaoke.micmanager.provider,إذن الوصول إلى موفّر محتوى خدمة إدارة الميكروفون لتطبيق Changba
+com.bbk.launcher2.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب القديم لـ BBK vivo
+com.bbk.launcher2.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب القديم لـ BBK vivo
+com.chaozh.iReader.permission.C2D_MESSAGE,إذن رسائل دفع C2D لتطبيق iReader
+com.chinamobile.middleware.auth.contentprovider.READ,إذن قراءة بيانات المصادقة للبرمجيات الوسيطة من China Mobile
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,إذن الوصول إلى خدمة إدارة الحسابات لتلفاز CIBN عبر الإنترنت
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,إذن قراءة الإعدادات لسطح المكتب CyanogenMod Trebuchet
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,إذن حماية مستقبِل البث الديناميكي غير المُصدَّر ddm.iptools
+com.fede.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب Fede
+com.fede.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب Fede
+com.gau.go.launcherex.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب GO Launcher EX
+com.gau.go.launcherex.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب GO Launcher EX
+com.google.android.c2dm.permission.RECEIVE,إذن استقبال رسائل دفع C2DM السحابي من Google
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,ربط خدمة تتبع مصدر التثبيت في متجر Google
+com.google.android.gms.permission.AD_ID,الحصول على معرّف الإعلان، Android 13+
+com.google.android.gms.permission.CAR_FUEL,الحصول على معلومات وقود المركبة
+com.google.android.gms.permission.CAR_SPEED,الحصول على معلومات سرعة المركبة
+com.google.android.launcher.permission.READ_SETTINGS,إذن قراءة الإعدادات لسطح مكتب Google الأصلي
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,إذن إرسال رسائل الدفع لخدمة Heytap Push من OPPO
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,إذن قراءة معلومات الإشعارات لخدمة Honor Push
+com.htc.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب HTC
+com.htc.launcher.permission.UPDATE_SHORTCUT,تحديث الاختصارات لسطح المكتب HTC
+com.htc.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب HTC
+com.huawei.android.launcher.permission.CHANGE_BADGE,إذن تعديل شارة التطبيقات لسطح مكتب Huawei
+com.huawei.android.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب Huawei
+com.huawei.android.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب Huawei
+com.huawei.appmarket.provider.readPermission,إذن قراءة موفّر محتوى متجر تطبيقات Huawei
+com.huawei.hwid.permission.ACCESS,إذن الوصول إلى خدمة حساب HMS من Huawei
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,إذن الوصول إلى التفاعل التجاري لوكيل الذكاء الاصطناعي KTCP
+com.ktcp.launcher.PREF_PROVIDER,إذن الوصول إلى موفّر محتوى إعدادات سطح المكتب KTCP
+com.ktcp.svideo.provider,إذن الوصول إلى موفّر محتوى الفيديو القصير KTCP
+com.ktcp.svideo.WebView,إذن الوصول إلى مكوّن WebView للفيديو القصير KTCP
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,إذن الوصول إلى موفّر محتوى المساحة الخاصة LBE
+com.lbe.security.permission.LBESEC_PROVIDER,إذن الوصول إلى موفّر محتوى الأمان لتطبيق LBE Security Master
+com.lenovo.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب Lenovo
+com.lenovo.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب Lenovo
+com.majeur.launcher.permission.UPDATE_BADGE,تحديث الشارات لسطح المكتب Majeur
+com.meizu.safe.permission.OPERATE_PUSH,إذن الدفع من Meizu
+com.mitv.permission.QUERY_DEVICE_INFO,إذن الاستعلام عن معلومات الجهاز لتلفاز Xiaomi
+com.mitv.tvhome.permission.MANAGE_MEDIA,إذن إدارة موارد الوسائط لسطح مكتب تلفاز Xiaomi
+com.mstar.android.permissionn.ACCESS_TV_DATA,إذن قراءة بيانات التلفاز لمنصة شرائح MStar
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,إذن حماية مستقبِل البث الديناميكي غير المُصدَّر tvbox0.osdX
+com.nd.android.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب ND
+com.nd.android.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب ND
+com.oppo.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب OPPO
+com.oppo.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب OPPO
+com.qihoo.browser.permission.CLOUD_SERVICE,إذن الوصول إلى الخدمة السحابية لمتصفح 360
+com.qihoo360.home.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب لهاتف 360
+com.qihoo360.home.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب لهاتف 360
+com.qihoo360.launcher.permission.READ_SETTINGS,قراءة إعدادات سطح المكتب 360
+com.qihoo360.launcher.permission.WRITE_SETTINGS,تعديل إعدادات سطح المكتب 360
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,إذن قراءة بيانات ذاكرة التخزين المؤقت الخارجية لـ QQ
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,إذن كتابة بيانات ذاكرة التخزين المؤقت الخارجية لـ QQ
+com.qq.AppService.permission.out.IPC_SERVICE,إذن الاتصال الخارجي عبر IPC بين العمليات لخدمة QQ AppService
+com.qq.superuser.READ_PERMISSION,إذن القراءة للمستخدم الخارق QQ
+com.sec.android.app.twlauncher.READ_SETTINGS,قراءة إعدادات سطح المكتب Samsung TouchWiz
+com.sec.android.app.twlauncher.WRITE_SETTINGS,تعديل إعدادات سطح المكتب Samsung TouchWiz
+com.sec.android.provider.badge.permission.READ,قراءة بيانات شارات التطبيقات من Samsung
+com.sec.android.provider.badge.permission.WRITE,تعديل بيانات شارات التطبيقات من Samsung
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,إذن قراءة معلومات تنويعات طراز الجهاز لتلفاز Sony
+com.sonyericsson.home.permission.BROADCAST_BADGE,بث تحديث الشارات Sony Ericsson
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,كتابة بيانات الشارات لهواتف Sony
+com.stv.permission.SETTING_ADAPTER,إذن الوصول إلى محوّل إعدادات جهاز استقبال STV
+com.taobao.statistic.permission.DEVICE_STATE,إذن قراءة حالة الجهاز لوحدة إحصاءات Taobao
+com.tencent.android.qqdownloader.component_security,إذن أمان المكوّنات لتطبيق Yingyongbao
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,إذن معالجة رسائل الدفع لتطبيق Yingyongbao
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,إذن الوصول إلى موفّر محتوى الدفع لتطبيق Yingyongbao
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,إذن بث تشخيص TDOS لتطبيق Yingyongbao
+com.tencent.android.qqdownloader.permission.TMF_SHARK,إذن جمع إحصاءات TMF لتطبيق Yingyongbao
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,إذن استقبال رسائل دفع XG Push (XinGe) لتطبيق Yingyongbao
+com.tencent.android.qqdownloader.theme.permission,إذن الوصول المتعلق بالسمات لتطبيق Yingyongbao
+com.tencent.android.qqdownloader.vfs.broadcast,إذن بث نظام الملفات الافتراضي لتطبيق Yingyongbao
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,إذن بث أحداث مساعد Yingyongbao
+com.tencent.permission.VIRUS_SCAN,إذن فحص الفيروسات لأمان Tencent
+com.tencent.qqmusictv.playerservice,إذن الوصول إلى خدمة تشغيل نسخة التلفاز من QQ Music
+com.ut.permission.DEVICE_STATE,إذن قراءة حالة الجهاز لمكوّن UT
+com.vivo.notification.permission.BADGE,إذن تعديل شارات التطبيقات vivo
+com.vivo.notification.permission.BADGE_ICON,تعديل أيقونة شارات التطبيقات vivo
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,إذن الوصول الداخلي إلى خدمة الدفع Xiaomi
+com.xiaomi.permission.AUTH_THIRDPAY,إذن مصادقة الدفع من طرف ثالث Xiaomi
+com.youku.passport.SHARE_ACCOUNT,إذن الوصول لمشاركة الحساب Youku
+com.yunos.cloudapp.permission.SERVER_RECEIVER,إذن استقبال البث لجانب خادم التطبيقات السحابية YunOS
+com.yunos.datacenter.permission.READ,إذن قراءة البيانات لمركز البيانات YunOS
+com.yunos.datacenter.permission.SYSTEM,إذن الوصول على مستوى النظام لمركز البيانات YunOS
+com.yunos.datacenter.permission.WRITE,إذن كتابة البيانات لمركز البيانات YunOS
+com.yunos.tv.permission.homeshell.provider,إذن الوصول إلى موفّر محتوى غلاف سطح المكتب لتلفاز YunOS
+com.yunos.tv.permission.InterDeviceCommunicatorService,إذن خدمة الاتصال بين الأجهزة لتلفاز YunOS
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,إذن خدمة بدء التشغيل متعددة الشاشات للوسائط المرئية لتلفاز YunOS
+com.yunos.tvtaobao.yunosuuid.getuuid,إذن الحصول على معرّف UUID للجهاز لتلفاز YunOS Taobao
+disabled_android.permission.READ_PHONE_STATE,وسم إذن قراءة حالة الهاتف READ_PHONE_STATE المعطَّل، ليس إذنًا أصليًا في النظام، يُستخدم كوسم عند تحليل ملفات APK
+droidlogic.permission.SYSTEM_CONTROL,إذن التحكم في النظام لمنصة شرائح Amlogic DroidLogic
+home.solo.launcher.free.permission.READ_SETTINGS,إذن قراءة إعدادات سطح المكتب Solo
+oicq.wlogin_sdk.permission.WloginProvider.READ,إذن قراءة بيانات الحساب لواجهة SDK لتسجيل الدخول QQ
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,إذن كتابة بيانات الحساب لواجهة SDK لتسجيل الدخول QQ
+org.adw.launcher.permission.READ_SETTINGS,إذن قراءة إعدادات سطح المكتب ADW
+org.adw.launcher.permission.WRITE_SETTINGS,إذن تعديل إعدادات سطح المكتب ADW
+org.adwfreak.launcher.permission.READ_SETTINGS,إذن قراءة إعدادات سطح المكتب ADW Freak
+org.adwfreak.launcher.permission.WRITE_SETTINGS,إذن تعديل إعدادات سطح المكتب ADW Freak

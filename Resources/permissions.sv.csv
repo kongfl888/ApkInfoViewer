@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,Åtkomst till all nedladdningshistorik; systemsigneringsbehörighet
+android.permission.ACCESS_BACKGROUND_LOCATION,Tillåter appen att kontinuerligt hämta platsinformation i bakgrunden; körningsbehörighet från Android 10+
+android.permission.ACCESS_CACHE_FILESYSTEM,Åtkomst till cachens filsystem; systemsigneringsbehörighet
+android.permission.ACCESS_CHECKIN_PROPERTIES,Behörighet att läsa eller skriva i egenskapstabellen för check-in-databasen
+android.permission.ACCESS_COARSE_LOCATION,Tillåter appen att hämta grov position via WiFi eller mobilbasstation
+android.permission.ACCESS_DOWNLOAD_MANAGER,Åtkomst till systemets nedladdningshanterare
+android.permission.ACCESS_FINE_LOCATION,Tillåter appen att hämta exakt position via GPS
+android.permission.ACCESS_GPS,Åtkomst till GPS-positioneringsmodulen; äldre API har avvecklats
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,Tillåter appen att komma åt extra platsleverantörskommandon
+android.permission.ACCESS_MEDIA_LOCATION,Tillåter läsning av geografisk platsinformation inbäddad i foton; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,Tillåter appen att skapa simulerad position för teständamål
+android.permission.ACCESS_MTK_MMHW,Behörighet för åtkomst till MediaTeks multimediahårdvara
+android.permission.ACCESS_NETWORK_STATE,Tillåter appen att hämta nätverksinformation
+android.permission.ACCESS_NOTIFICATION_POLICY,Åtkomst till principinställningar för Stör ej för aviseringar
+android.permission.ACCESS_SUPERUSER,Behörighet för åtkomst som root-superanvändare
+android.permission.ACCESS_SURFACE_FLINGER,Lågnivåstöd för grafisk visning; används för spel och kameraförhandsvisning samt skärmdumpar på låg nivå; endast tillgängligt för systemsignerade appar
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,Åtkomst till innehållsleverantören för väderklockan
+android.permission.ACCESS_WIFI_STATE,Tillåter appen att komma åt statusinformation för WiFi-nätverket
+android.permission.ACCOUNT_MANAGER,Hämtar kontoverifieringsinformation; huvudsakligen GMail-kontoinformation; endast tillgängligt för processer på systemnivå
+android.permission.ACTIVITY_RECOGNITION,Tillåter identifiering av användarens kroppsaktivitet och stegräkning samt annan träningsdata; körningsbehörighet från Android 10+
+android.permission.ALARM_LOCK,Larmlås; håller larmtjänsten igång; avvecklad
+android.permission.ANSWER_PHONE_CALLS,Tillåter appen att svara på inkommande samtal; körningsbehörighet från Android 8.0+
+android.permission.AUTHENTICATE_ACCOUNTS,Tillåter programmet att komma åt kontohanteringsinformation via kontoverifiering
+android.permission.BATTERY_STATS,Hämtar statistik över batterinivå; endast tillgängligt för systemsignerade appar
+android.permission.BIND_ACCESSIBILITY_SERVICE,Behörighet för tillgänglighetstjänst; kan simulera tryckningar och läsa skärminnehåll; särskilt högriskbehörighet
+android.permission.BIND_APPWIDGET,Tillåter programmet att instruera appWidget-tjänsten att komma åt widgetdatabasen; används endast av systemet
+android.permission.BIND_DEVICE_ADMIN,Begär systemadministratörens receiver; används endast av systemet
+android.permission.BIND_INPUT_METHOD,Begär InputMethodService (inmatningsmetodstjänst); används endast av systemet
+android.permission.BIND_NFC_SERVICE,Binder NFC-tjänsten för kortemulering; endast tillgängligt för systemet
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,Lyssnar på och läser systemets aviseringsinnehåll; särskild behörighet
+android.permission.BIND_PRINT_SERVICE,Binder utskriftstjänsten; endast tillgängligt för systemet
+android.permission.BIND_QUICK_SETTINGS_TILE,Binder tjänsten för snabbinställningsplattor; endast tillgängligt för systemet
+android.permission.BIND_REMOTEVIEWS,Begär via RemoteViewsService-tjänsten; används endast av systemet
+android.permission.BIND_SCREENING_SERVICE,Binder tjänsten för samtalsfiltrering och blockerering; endast tillgängligt för systemet
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,Binder telekomtjänsten för samtalsanslutning; endast tillgängligt för systemet
+android.permission.BIND_VOICE_INTERACTION,Binder tjänsten för röstinteraktion; endast tillgängligt för systemet
+android.permission.BIND_WALLPAPER,Begär via WallpaperService (bakgrundsbildstjänst); används endast av systemet
+android.permission.BLUETOOTH,Tillåter appen att ansluta till parade Bluetooth-enheter
+android.permission.BLUETOOTH_ADMIN,Tillåter appen att upptäcka och para ihop Bluetooth-enheter
+android.permission.BLUETOOTH_ADVERTISE,Aktiverar Bluetooth-annonsering så att enheten kan upptäckas; Android 12+
+android.permission.BLUETOOTH_CONNECT,Ansluter Bluetooth till parade enheter; Android 12+
+android.permission.BLUETOOTH_SCAN,Behörighet för skanning av Bluetooth-enheter; ersätter äldre BLUETOOTH_ADMIN från Android 12+
+android.permission.BODY_SENSORS,Tillåter åtkomst till kroppssensordata (puls och syremättnad med mera)
+android.permission.boot_tvshop_service,Startar TV-shoppingtjänsten vid uppstart; anpassad behörighet
+android.permission.BRICK,Kan inaktivera telefonen; högriskbehörighet som kan göra enheten obrukbar; endast tillgängligt för systemsignerade appar
+android.permission.BROADCAST_PACKAGE_REMOVED,Utlöser en broadcast när en app avinstalleras
+android.permission.BROADCAST_SMS,Utlöser en broadcast när ett SMS tas emot
+android.permission.BROADCAST_STICKY,Tillåter appen att skicka sticky broadcasts
+android.permission.BROADCAST_WAP_PUSH,Utlöser en broadcast när WAP PUSH-tjänsten tar emot ett meddelande
+android.permission.CALL_PHONE,Tillåter appen att initiera ett telefonsamtal utan att gå via uppringningsgränssnittet
+android.permission.CALL_PRIVILEGED,Tillåter programmet att ringa samtal och ersätta systemets uppringningsgränssnitt; systemsigneringsbehörighet
+android.permission.CAMERA,Tillåter appen att komma åt kameran för att ta foton
+android.permission.CELL_PHONE_MASTER_EX,Utökad behörighet för mobiloptimeringsappen
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,Ändrar aktiveringsstatus för appkomponenter; systemsigneringsbehörighet
+android.permission.CHANGE_CONFIGURATION,Tillåter den aktuella appen att ändra systemkonfigurationen; till exempel platsläget
+android.permission.CHANGE_NETWORK_STATE,Tillåter appen att ändra nätverksanslutningens status
+android.permission.CHANGE_WIFI_MULTICAST_STATE,Ändrar WiFi-multicast-status
+android.permission.CHANGE_WIFI_STATE,Tillåter appen att ändra WiFi-anslutningens status
+android.permission.CLEAR_APP_CACHE,Rensar appcachen
+android.permission.CLEAR_APP_USER_DATA,Rensar appens användardata
+android.permission.CONNECTIVITY_INTERNAL,Åtkomst till interna gränssnitt på låg nivå för nätverksanslutning; systemsigneringsbehörighet
+android.permission.CONTROL_LOCATION_UPDATES,Tillåter ändring av uppdateringsstatus för mobilnätets positioneringsinformation
+android.permission.CWJ_GROUP,Tillåter CWJ-kontogruppen att komma åt information på låg nivå
+android.permission.DELETE_CACHE_FILES,Tillåter appen att ta bort cachefiler
+android.permission.DELETE_PACKAGES,Tillåter appen att avinstallera appar
+android.permission.DEVICE_POWER,Åtkomst till strömhantering på låg nivå; systemsigneringsbehörighet
+android.permission.DIAGNOSTIC,Tillåter programmet att läsa och skriva diagnostikresurser
+android.permission.DISABLE_KEYGUARD,Tillåter appen att inaktivera tangentlåset
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,Laddar ned filer i bakgrunden utan att visa en avisering; systemsigneringsbehörighet
+android.permission.DUMP,Hämtar systemets dump-information för felsökning; systemsigneringsbehörighet
+android.permission.EXPAND_STATUS_BAR,Tillåter programmet att fälla ut eller fälla in statusfältet
+android.permission.FACTORY_TEST,Tillåter körning i fabrikstestläge; systemsigneringsbehörighet
+android.permission.FILTER_EVENTS,Filtrerar systemets inmatningshändelser; systemsigneringsbehörighet
+android.permission.FLASHLIGHT,Tillåter appen att komma åt blixten
+android.permission.FORCE_BACK,Tvingar fram bakåtknappen oavsett om aktiviteten ligger överst
+android.permission.FORCE_STOP_PACKAGES,Tvingar stopp av andra appaket; systemsigneringsbehörighet
+android.permission.FORCESTOPPACKAGES,Tvingar stopp av appaket; systemsigneringsbehörighet (alias FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,Tillåter appen att starta en förgrundstjänst
+android.permission.FOREGROUND_SERVICE_CAMERA,Förgrundstjänst av kameratyp; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,Förgrundstjänst av platstyp; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Förgrundstjänst av typen medieuppspelning; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,Förgrundstjänst av mikrofontyp; Android 12+
+android.permission.GET_ACCOUNTS,Tillåter appen att komma åt kontolistan
+android.permission.GET_PACKAGE_SIZE,Hämtar appens använda lagringsstorlek
+android.permission.GET_TASKS,Tillåter appen att hämta information om aktuella eller senast körda aktiviteter (avvecklad)
+android.permission.GLOBAL_SEARCH,Tillåter programmet att använda global sökning
+android.permission.HARDWARE_TEST,Åtkomst till maskinvaruhjälpenheter för maskinvarutest
+android.permission.INJECT_EVENTS,Injicerar lågnivåinmatningshändelser som knapptryckningar och styrkulehändelser; systemsigneringsbehörighet
+android.permission.INSTALL_LOCATION_PROVIDER,Installerar en platsleverantör; systemsigneringsbehörighet
+android.permission.INSTALL_PACKAGES,Tillåter appen att installera appar
+android.permission.INTERACT_ACROSS_USERS,Interaktion mellan användarutrymmen; begränsad systembehörighet
+android.permission.INTERACT_ACROSS_USERS_FULL,Fullständig behörighet för interaktion mellan användare; systemsigneringsbehörighet
+android.permission.INTERNAL_SYSTEM_WINDOW,Öppnar interna systemfönster; inte tillgängligt för tredjepartsappar
+android.permission.INTERNET,Tillåter appen att komma åt nätverksanslutningar
+android.permission.KILL_BACKGROUND_PROCESSES,Tillåter appen att avsluta bakgrundsprocesser
+android.permission.MANAGE_ACCOUNTS,Tillåter appen att hantera kontolistan
+android.permission.MANAGE_APP_TOKENS,Hanterar skapande och förstöring av fönster samt Z-axelordning; används endast av systemet
+android.permission.MANAGE_DOCUMENTS,Åtkomst till dokumentleverantören; hanterar dokumentfiler
+android.permission.MANAGE_EXTERNAL_STORAGE,Behörighet för hantering av all filåtkomst; särskild behörighet från Android 11+
+android.permission.MANAGE_MEDIA,Hanterar mediefiler; Android 12+
+android.permission.MANAGE_USERS,Hanterar fleranvändarläget; systemsigneringsbehörighet
+android.permission.MASTER_CLEAR,Utför mjukformatering och tar bort systemets konfigurationsinformation; systemsigneringsbehörighet
+android.permission.MIPUSH_RECEIVE,Behörighet för mottagning i Xiomis push-tjänst (klientsidans SDK)
+android.permission.MODIFY_AUDIO_SETTINGS,Ändrar systemets ljudinställningar
+android.permission.MODIFY_NETWORK_ACCOUNTING,Ändrar redovisningsinformation för nätverkstrafikstatistik; systemsigneringsbehörighet
+android.permission.MODIFY_PHONE_STATE,Ändrar telefonens status (till exempel flygplansläge); systemsigneringsbehörighet
+android.permission.MOUNT_FORMAT_FILESYSTEMS,Formaterar flyttbara filsystem (till exempel SD-kort)
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,Tillåter appen att montera och avmontera externa filsystem
+android.permission.MTWEAK_FORUM,Behörighet för användning av mTweak-gemenskapen
+android.permission.MTWEAK_USER,Tillåter mTweak-användare att komma åt avancerade systembehörigheter
+android.permission.NEARBY_WIFI_DEVICES,Skannar närliggande WiFi-enheter; Android 13+; kräver ingen platsbehörighet
+android.permission.NFC,Tillåter appen att utföra NFC-närfältskommunikation
+android.permission.PACKAGE_USAGE_STATS,Tillåter läsning av appanvändningsstatistik och förgrundskörningshistorik; särskild behörighet
+android.permission.PERSISTENT_ACTIVITY,Skapar en permanent aktivitet; detta API har markerats som avvecklat
+android.permission.POST_NOTIFICATIONS,Tillåter appen att skicka aviseringar; körningsbehörighet från Android 13+
+android.permission.PROCESS_OUTGOING_CALLS,Övervakar och kan ändra eller blockera utgående samtal
+android.permission.QUERY_ALL_PACKAGES,Tillåter frågor om paketnamn för alla installerade appar på enheten; Android 11+
+android.permission.READ_APP_BADGE,Läser information om appmärken
+android.permission.READ_BASIC_PHONE_STATE,Läser grundläggande telefonstatusinformation; lättviktig behörighet för telefonstatus
+android.permission.READ_CALENDAR,Tillåter appen att läsa användarens kalenderdata
+android.permission.READ_CALL_LOG,Tillåter appen att läsa samtalshistorik
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,Läser urklippsinnehåll i bakgrunden; begränsas i nyare systemversioner
+android.permission.READ_CONTACTS,Tillåter appen att läsa användarens kontaktdata
+android.permission.READ_EXTERNAL_STORAGE,Tillåter appen att läsa extern lagring
+android.permission.READ_FRAME_BUFFER,Läser bildbufferten för skärmdumpar på låg nivå; systemsigneringsbehörighet
+android.permission.READ_INPUT_STATE,Läser status för tangentinmatning; används endast av systemet
+android.permission.READ_LOGS,Läser systemets loggar på låg nivå; systemsigneringsbehörighet
+android.permission.READ_MEDIA_AUDIO,Tillåter åtkomst till ljudmediefiler; körningsbehörighet från Android 13+
+android.permission.READ_MEDIA_IMAGES,Tillåter åtkomst till bild- och fotomediefiler; körningsbehörighet från Android 13+
+android.permission.READ_MEDIA_VIDEO,Tillåter åtkomst till videomediefiler; körningsbehörighet från Android 13+
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,Åtkomst till bilder och videor som användaren delvis har valt; behörighet för fotoväljaren från Android 14+
+android.permission.READ_NETWORK_USAGE_HISTORY,Läser historik över nätverkstrafikens användning; systemsigneringsbehörighet
+android.permission.READ_OWNER_DATA,Läser enhetens ägarkontodata; systemsigneringsbehörighet
+android.permission.READ_PHONE_NUMBERS,Tillåter läsning av enhetens telefonnummer; körningsbehörighet från Android 11+
+android.permission.READ_PHONE_STATE,Tillåter appen att komma åt telefonens status
+android.permission.READ_PROFILE,Tillåter appen att läsa användarens profildata
+android.permission.READ_SECURE_SETTINGS,Läser systemets säkerhetsinställningar; systemsigneringsbehörighet
+android.permission.READ_SETTINGS,Läser vanliga systeminställningar; avvecklad
+android.permission.READ_SMS,Tillåter appen att läsa SMS-innehåll
+android.permission.READ_SYNC_SETTINGS,Läser Googles inställningar för onlinesynkronisering
+android.permission.READ_SYNC_STATS,Läser statistik över Googles status för onlinesynkronisering
+android.permission.REAL_GET_TASKS,Hämtar information om alla verkligt körande aktiviteter; systemsigneringsbehörighet
+android.permission.REBOOT,Tillåter programmet att starta om enheten; systemsigneringsbehörighet
+android.permission.RECEIVE_BOOT_COMPLETED,Tillåter appen att ta emot broadcasten om att systemstarten är klar
+android.permission.RECEIVE_MMS,Tillåter appen att ta emot MMS
+android.permission.RECEIVE_SMS,Tillåter appen att ta emot SMS
+android.permission.RECEIVE_USER_PRESENT,Tar emot broadcasten om att användaren har låst upp skärmen
+android.permission.RECEIVE_WAP_PUSH,Tar emot WAP PUSH-meddelanden
+android.permission.RECORD_AUDIO,Tillåter appen att spela in ljud
+android.permission.REORDER_TASKS,Ändrar Z-axelordningen för systemuppgifter
+android.permission.REQUEST_DELETE_PACKAGES,Begär avinstallation av appaket
+android.permission.REQUEST_INSTALL_PACKAGES,Tillåter appen att begära behörighet för att installera paket
+android.permission.RESTART_PACKAGES,Tillåter appen att starta om andra appar (avvecklad)
+android.permission.RUN_INSTRUMENTATION,Kör Instrumentation-testkomponenter; systemsigneringsbehörighet
+android.permission.SCHEDULE_EXACT_ALARM,Låter appen använda exakta larm; kräver användarens godkännande
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,Tar emot broadcast-intents när nedladdningen är klar
+android.permission.SEND_RESPOND_VIA_MESSAGE,Tillåter att svara på inkommande samtal via SMS
+android.permission.SEND_SMS,Tillåter appen att skicka SMS
+android.permission.SET_ACTIVITY_WATCHER,Ställer in en aktivitetsbevakare; används främst för monkey-testning
+android.permission.SET_ALWAYS_FINISH,Anger om programmet ska avslutas direkt i bakgrunden
+android.permission.SET_ANIMATION_SCALE,Ställer in den globala skalan för animeringar
+android.permission.SET_DEBUG_APP,Markerar en app för felsökning; används främst vid utveckling och felsökning
+android.permission.SET_ORIENTATION,Tvingar fram skärmriktningen; inte tillgängligt för vanliga tredjepartsappar
+android.permission.SET_PREFERRED_APPLICATIONS,Anger standardappparametrar; detta API är inte längre giltigt
+android.permission.SET_PROCESS_LIMIT,Anger systemets maximala gräns för antalet processer
+android.permission.SET_TIME,Ändrar systemtiden; systemsigneringsbehörighet
+android.permission.SET_TIME_ZONE,Ändrar systemets tidszon
+android.permission.SET_WALLPAPER,Tillåter appen att ange bakgrundsbild
+android.permission.SET_WALLPAPER_HINTS,Anger föreslagna parametrar för bakgrundsbildens visning
+android.permission.SIGNAL_PERSISTENT_PROCESSES,Skickar systemsignaler till beständiga processer
+android.permission.STATUS_BAR,Styr statusfältets öppnande och stängning samt inaktivering; systemsigneringsbehörighet
+android.permission.SUBSCRIBED_FEEDS_READ,Åtkomst till databasen för prenumerationsinformation
+android.permission.SUBSCRIBED_FEEDS_WRITE,Skriver till eller ändrar databasen för prenumerationsinformation
+android.permission.SYSTEM_ALERT_WINDOW,Tillåter appen att visa systemfönster
+android.permission.SYSTEM_OVERLAY_WINDOW,Behörighet att visa överläggsfönster på systemnivå; systemsigneringsbehörighet
+android.permission.UPDATE_APP_OPS_STATS,Uppdaterar statistik över appoperationer; systemsigneringsbehörighet
+android.permission.UPDATE_DEVICE_STATS,Uppdaterar statistik över enhetens status
+android.permission.USE_BIOMETRIC,Använder biometrisk maskinvara; stöder fingeravtryck och ansiktsigenkänning
+android.permission.USE_CREDENTIALS,Tillåter appen att begära autentiseringstoken
+android.permission.USE_EXACT_ALARM,Använder exakta larm utan att en bekräftelsedialog visas för användaren; mål-SDK 31+
+android.permission.USE_FINGERPRINT,Använder fingeravtrycksmaskinvara (avvecklad; USE_BIOMETRIC rekommenderas)
+android.permission.USE_SIP,Tillåter programmet att använda SIP-tjänsten för videosamtal
+android.permission.VIBRATE,Tillåter appen att komma åt vibratorn
+android.permission.WAKE_LOCK,Tillåter appen att använda PowerManagers WakeLocks för att hålla en process igång vid viloläge
+android.permission.WRITE_APN_SETTINGS,Skriver inställningar för GPRS-åtkomstpunkt (APN); systemsigneringsbehörighet
+android.permission.WRITE_CALENDAR,Tillåter appen att skriva kalenderdata
+android.permission.WRITE_CALL_LOG,Tillåter appen att skriva samtalshistorik
+android.permission.WRITE_CONTACTS,Tillåter appen att skriva användarens kontaktdata
+android.permission.WRITE_EXTERNAL_STORAGE,Tillåter appen att skriva till extern lagring
+android.permission.WRITE_GSERVICES,Skriver konfigurationsdata för Google Map-tjänsten
+android.permission.WRITE_MEDIA_STORAGE,Ändrar data i mediebiblioteket; systemsigneringsbehörighet
+android.permission.WRITE_OWNER_DATA,Skriver enhetens ägarkontodata; systemsigneringsbehörighet
+android.permission.WRITE_SECURE_SETTINGS,Tillåter appen att läsa eller skriva säkra systeminställningar
+android.permission.WRITE_SETTINGS,Tillåter appen att läsa eller skriva systeminställningar
+android.permission.WRITE_SMS,Tillåter appen att skriva SMS
+android.permission.WRITE_SYNC_SETTINGS,Tillåter ändring av Googles inställningar för onlinesynkronisering
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,Behörighet för att hantera HeartService på ZTE-enheter; ZTE:s tillverkaranpassade behörighet
+cn.nubia.launcher.permission.READ_SETTINGS,Nubias launcher läser skrivbordskonfigurationen
+cn.nubia.launcher.permission.WRITE_SETTINGS,Nubias launcher ändrar skrivbordskonfigurationen
+com.actionlauncher.playstore.permission.READ_SETTINGS,Behörighet för ActionLauncher att läsa skrivbordskonfigurationen
+com.aliyun.permission.PCM_ACCESS,Behörighet för åtkomst till Aliyuns PCM-modul
+com.aliyun.permission.TYID_MGR_SERVICE,Behörighet för åtkomst till Aliyuns TYID-hanteringstjänst
+com.aliyun.permission.TYID_SERVICE,Behörighet för åtkomst till Aliyuns TYID-tjänst
+com.anddoes.launcher.permission.READ_SETTINGS,Behörighet för AndDoes launcher att läsa skrivbordskonfigurationen
+com.anddoes.launcher.permission.UPDATE_COUNT,AndDoes launcher uppdaterar antalet märken
+com.anddoes.launcher.permission.WRITE_SETTINGS,AndDoes launcher ändrar skrivbordskonfigurationen
+com.android.alarm.permission.SET_ALARM,Ställer in ett larm
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,Läser webbläsarens bokmärken och historik
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,Skriver webbläsarens historik eller bokmärken
+com.android.launcher.permission.INSTALL_SHORTCUT,Skapar en appgenväg på skrivbordet
+com.android.launcher.permission.READ_SETTINGS,Systemets launcher läser skrivbordskonfigurationen
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Tar bort en genväg som redan skapats på skrivbordet
+com.android.launcher.permission.WRITE_SETTINGS,Systemets launcher ändrar skrivbordskonfigurationen
+com.android.launcher2.permission.READ_SETTINGS,Launcher2 läser skrivbordskonfigurationen
+com.android.launcher2.permission.WRITE_SETTINGS,Launcher2 ändrar skrivbordskonfigurationen
+com.android.launcher3.permission.READ_SETTINGS,Launcher3 läser skrivbordskonfigurationen
+com.android.launcher3.permission.WRITE_SETTINGS,Launcher3 ändrar skrivbordskonfigurationen
+com.android.permission.GET_INSTALLED_APPS,Hämtar information om listan över installerade appar
+com.android.providers.tv.permission.READ_EPG_DATA,Läser TV:ns EPG-data för programguiden
+com.android.providers.tv.permission.WRITE_EPG_DATA,Skriver TV:ns EPG-data för programguiden
+com.android.vending.BILLING,Tillåter appen att använda Google Plays faktureringstjänst
+com.android.vending.CHECK_LICENSE,Behörighet för licensverifiering av Google Play-appar
+com.android.voicemail.permission.ADD_VOICEMAIL,Tillåter appen att lägga till röstmeddelanden i systemet
+com.audiocn.karaoke.micmanager.provider,Behörighet för åtkomst till innehållsleverantören för karaokeappens mikrofonhanteringstjänst
+com.bbk.launcher2.permission.READ_SETTINGS,BBK vivo:s äldre launcher läser konfigurationen
+com.bbk.launcher2.permission.WRITE_SETTINGS,BBK vivo:s äldre launcher ändrar konfigurationen
+com.chaozh.iReader.permission.C2D_MESSAGE,Behörighet för C2D-pushmeddelanden i iReader (Zhangyue)
+com.chinamobile.middleware.auth.contentprovider.READ,Behörighet för läsning av autentiseringsdata i China Mobiles mellanprogramvara
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,Behörighet för åtkomst till CIBN:s kontohanteringstjänst för internet-TV
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,Behörighet för CyanogenMod Trebuchet launcher att läsa konfigurationen
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Skyddsbehörighet för ddm.iptools dynamiska icke-exporterade broadcast-mottagare
+com.fede.launcher.permission.READ_SETTINGS,Fede launcher läser skrivbordskonfigurationen
+com.fede.launcher.permission.WRITE_SETTINGS,Fede launcher ändrar skrivbordskonfigurationen
+com.gau.go.launcherex.permission.READ_SETTINGS,GO Launcher EX läser skrivbordskonfigurationen
+com.gau.go.launcherex.permission.WRITE_SETTINGS,GO Launcher EX ändrar skrivbordskonfigurationen
+com.google.android.c2dm.permission.RECEIVE,Behörighet för Google C2DM-molntjänst att ta emot meddelanden
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Google Play binder tjänsten för spårning av installationskälla
+com.google.android.gms.permission.AD_ID,Hämtar annonsidentifieraren; Android 13+
+com.google.android.gms.permission.CAR_FUEL,Hämtar information om fordonets bränsle
+com.google.android.gms.permission.CAR_SPEED,Hämtar information om fordonets hastighet
+com.google.android.launcher.permission.READ_SETTINGS,Behörighet för Googles ursprungliga launcher att läsa konfigurationen
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,Behörighet för OPPO HeyTap-push att skicka meddelanden
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Behörighet för Honor-push att läsa aviseringsinformation
+com.htc.launcher.permission.READ_SETTINGS,HTC launcher läser konfigurationen
+com.htc.launcher.permission.UPDATE_SHORTCUT,HTC launcher uppdaterar genvägen
+com.htc.launcher.permission.WRITE_SETTINGS,HTC launcher ändrar skrivbordskonfigurationen
+com.huawei.android.launcher.permission.CHANGE_BADGE,Behörighet för Huaweis launcher att ändra appmärken
+com.huawei.android.launcher.permission.READ_SETTINGS,Huaweis launcher läser skrivbordskonfigurationen
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Huaweis launcher ändrar skrivbordskonfigurationen
+com.huawei.appmarket.provider.readPermission,Behörighet för läsning i innehållsleverantören för Huawei AppGallery
+com.huawei.hwid.permission.ACCESS,Behörighet för åtkomst till Huawei HMS-kontotjänst
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,Behörighet för åtkomst till affärsinteraktion med KTCP:s AI-agent
+com.ktcp.launcher.PREF_PROVIDER,Behörighet för åtkomst till innehållsleverantören för KTCP:s launcherkonfiguration
+com.ktcp.svideo.provider,Behörighet för åtkomst till KTCP:s innehållsleverantör för kortvideo
+com.ktcp.svideo.WebView,Behörighet för åtkomst till KTCP:s WebView-komponent för kortvideo
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,Behörighet för åtkomst till innehållsleverantören för LBE Private Space
+com.lbe.security.permission.LBESEC_PROVIDER,Behörighet för åtkomst till innehållsleverantören för LBE Security Master
+com.lenovo.launcher.permission.READ_SETTINGS,Lenovos launcher läser skrivbordskonfigurationen
+com.lenovo.launcher.permission.WRITE_SETTINGS,Lenovos launcher ändrar skrivbordskonfigurationen
+com.majeur.launcher.permission.UPDATE_BADGE,Majeur launcher uppdaterar märket
+com.meizu.safe.permission.OPERATE_PUSH,Behörighet för Meizu-push
+com.mitv.permission.QUERY_DEVICE_INFO,Behörighet för Xiaomi TV att fråga om enhetsinformation
+com.mitv.tvhome.permission.MANAGE_MEDIA,Behörighet för Xiaomi TV:s hemskärm att hantera medieresurser
+com.mstar.android.permissionn.ACCESS_TV_DATA,Behörighet för att läsa TV-data på Mstars (Morningstar) chipplattform
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Skyddsbehörighet för tvbox0.osdX dynamiska icke-exporterade broadcast-mottagare
+com.nd.android.launcher.permission.READ_SETTINGS,ND launcher läser skrivbordskonfigurationen
+com.nd.android.launcher.permission.WRITE_SETTINGS,ND launcher ändrar skrivbordskonfigurationen
+com.oppo.launcher.permission.READ_SETTINGS,OPPO launcher läser skrivbordskonfigurationen
+com.oppo.launcher.permission.WRITE_SETTINGS,OPPO launcher ändrar skrivbordskonfigurationen
+com.qihoo.browser.permission.CLOUD_SERVICE,Behörighet för åtkomst till 360-webbläsarens molntjänst
+com.qihoo360.home.permission.READ_SETTINGS,360 mobil-launcher läser skrivbordskonfigurationen
+com.qihoo360.home.permission.WRITE_SETTINGS,360 mobil-launcher ändrar skrivbordskonfigurationen
+com.qihoo360.launcher.permission.READ_SETTINGS,360 launcher läser skrivbordskonfigurationen
+com.qihoo360.launcher.permission.WRITE_SETTINGS,360 launcher ändrar skrivbordskonfigurationen
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,Behörighet för QQ att läsa cachelagrade data externt
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,Behörighet för QQ att skriva cachelagrade data externt
+com.qq.AppService.permission.out.IPC_SERVICE,Behörighet för QQ AppService att kommunicera externt via IPC mellan processer
+com.qq.superuser.READ_PERMISSION,Behörighet för QQ-superanvändare att läsa
+com.sec.android.app.twlauncher.READ_SETTINGS,Samsungs TouchWiz-launcher läser skrivbordskonfigurationen
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Samsungs TouchWiz-launcher ändrar skrivbordskonfigurationen
+com.sec.android.provider.badge.permission.READ,Samsung läser data om appmärken
+com.sec.android.provider.badge.permission.WRITE,Samsung ändrar data om appmärken
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Behörighet för Sony TV att läsa information om enhetsmodellens variant
+com.sonyericsson.home.permission.BROADCAST_BADGE,Sony Ericsson-broadcast för uppdatering av märket
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Sony mobil skriver märkesdata
+com.stv.permission.SETTING_ADAPTER,Behörighet för åtkomst till inställningsadaptern för STV-digitalboxen
+com.taobao.statistic.permission.DEVICE_STATE,Behörighet för Taobao-statistikmodulen att läsa enhetsstatus
+com.tencent.android.qqdownloader.component_security,Säkerhetsbehörighet för komponenter i Tencent App Store (Yingyongbao)
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Behörighet för Tencent App Store att hantera pushmeddelanden
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Behörighet för åtkomst till innehållsleverantören för Tencent App Store-push
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Behörighet för Tencent App Stores TDOS-diagnostikbroadcast
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Behörighet för Tencent App Stores TMF-statistikinsamling
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Behörighet för Tencent App Store att ta emot XG Push-meddelanden
+com.tencent.android.qqdownloader.theme.permission,Behörighet för åtkomst relaterad till Tencent App Stores teman
+com.tencent.android.qqdownloader.vfs.broadcast,Behörighet för Tencent App Stores broadcast för virtuellt filsystem
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Behörighet för händelsebroadcast i Tencent App Store-assistenten
+com.tencent.permission.VIRUS_SCAN,Behörighet för Tencent Safetys virusskanning
+com.tencent.qqmusictv.playerservice,Behörighet för åtkomst till uppspelningstjänsten i QQ Music TV
+com.ut.permission.DEVICE_STATE,Behörighet för UT-komponenten att läsa enhetsstatus
+com.vivo.notification.permission.BADGE,Behörighet för vivo att ändra appmärken
+com.vivo.notification.permission.BADGE_ICON,vivo ändrar appmärkenas ikon
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Behörighet för intern åtkomst till Xiaomi-push
+com.xiaomi.permission.AUTH_THIRDPAY,Behörighet för autentisering av Xiaomis tredjepartsbetalning
+com.youku.passport.SHARE_ACCOUNT,Behörighet för åtkomst till delning av Youku-konto
+com.yunos.cloudapp.permission.SERVER_RECEIVER,Behörighet för att ta emot broadcast på serversidan i Yunos molnapp
+com.yunos.datacenter.permission.READ,Behörighet för att läsa data i Yunos datacenter
+com.yunos.datacenter.permission.SYSTEM,Behörighet för åtkomst på systemnivå i Yunos datacenter
+com.yunos.datacenter.permission.WRITE,Behörighet för att skriva data i Yunos datacenter
+com.yunos.tv.permission.homeshell.provider,Behörighet för åtkomst till innehållsleverantören för Yunos TV:s hemskärms-skal
+com.yunos.tv.permission.InterDeviceCommunicatorService,Behörighet för Yunos TV:s tjänst för kommunikation mellan enheter
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,Behörighet för Yunos TV:s starttjänst för film och TV med flera skärmar
+com.yunos.tvtaobao.yunosuuid.getuuid,Behörighet för Yunos Taobao TV att hämta enhetens UUID-identifierare
+disabled_android.permission.READ_PHONE_STATE,Markerar den inaktiverade READ_PHONE_STATE-behörigheten för läsning av telefonstatus; inte en inbyggd systembehörighet; används som APK-tolkningsmarkering
+droidlogic.permission.SYSTEM_CONTROL,Behörighet för systemkontroll på Amlogics DroidLogic-chipplattform
+home.solo.launcher.free.permission.READ_SETTINGS,Behörighet för Solo launcher att läsa skrivbordskonfigurationen
+oicq.wlogin_sdk.permission.WloginProvider.READ,Behörighet för QQ:s inloggnings-SDK att läsa kontodata
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,Behörighet för QQ:s inloggnings-SDK att skriva kontodata
+org.adw.launcher.permission.READ_SETTINGS,Behörighet för ADW launcher att läsa skrivbordskonfigurationen
+org.adw.launcher.permission.WRITE_SETTINGS,Behörighet för ADW launcher att ändra skrivbordskonfigurationen
+org.adwfreak.launcher.permission.READ_SETTINGS,Behörighet för ADW Freak launcher att läsa skrivbordskonfigurationen
+org.adwfreak.launcher.permission.WRITE_SETTINGS,Behörighet för ADW Freak launcher att ändra skrivbordskonfigurationen

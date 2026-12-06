@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,Lettura dei dati di tutti i record di download; autorizzazione con firma di sistema
+android.permission.ACCESS_BACKGROUND_LOCATION,Consente all'app di ottenere continuamente la posizione in background; autorizzazione di runtime da Android 10+
+android.permission.ACCESS_CACHE_FILESYSTEM,Accesso al file system della cache; autorizzazione con firma di sistema
+android.permission.ACCESS_CHECKIN_PROPERTIES,Autorizzazione per leggere o scrivere nella tabella delle proprietà del database di check-in
+android.permission.ACCESS_COARSE_LOCATION,Consente all'applicazione di ottenere la posizione approssimativa tramite WiFi o celle di rete mobile
+android.permission.ACCESS_DOWNLOAD_MANAGER,Accesso al gestore dei download di sistema
+android.permission.ACCESS_FINE_LOCATION,Consente all'applicazione di ottenere la posizione precisa tramite GPS
+android.permission.ACCESS_GPS,Accesso al modulo di localizzazione GPS; vecchia API deprecata
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,Consente all'applicazione di accedere a comandi aggiuntivi del provider di posizione
+android.permission.ACCESS_MEDIA_LOCATION,Consente di leggere le informazioni di geolocalizzazione incorporate nelle foto; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,Consente all'applicazione di creare posizioni simulate a scopo di test
+android.permission.ACCESS_MTK_MMHW,Autorizzazione di accesso all'hardware multimediale MediaTek
+android.permission.ACCESS_NETWORK_STATE,Consente all'applicazione di ottenere lo stato delle informazioni di rete
+android.permission.ACCESS_NOTIFICATION_POLICY,Accesso alle impostazioni dei criteri della modalità Non disturbare per le notifiche
+android.permission.ACCESS_SUPERUSER,Autorizzazione di accesso come superuser root
+android.permission.ACCESS_SURFACE_FLINGER,Supporto grafico di visualizzazione di basso livello per giochi; anteprima della fotocamera; screenshot di basso livello; utilizzabile solo dalle app con firma di sistema
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,Accesso al content provider di meteo e orologio
+android.permission.ACCESS_WIFI_STATE,Consente all'applicazione di accedere alle informazioni sullo stato della rete WiFi
+android.permission.ACCOUNT_MANAGER,Ottenimento delle informazioni di verifica dell'account; principalmente dell'account GMail; utilizzabile solo dai processi a livello di sistema
+android.permission.ACTIVITY_RECOGNITION,Consente di riconoscere l'attività fisica dell'utente e i dati di movimento come il conteggio dei passi; autorizzazione di runtime da Android 10+
+android.permission.ALARM_LOCK,Blocco della sveglia per mantenere in esecuzione il servizio della sveglia; deprecata
+android.permission.ANSWER_PHONE_CALLS,Consente all'app di rispondere alle chiamate in arrivo; autorizzazione di runtime da Android 8.0+
+android.permission.AUTHENTICATE_ACCOUNTS,Consente al programma di accedere alle informazioni di gestione dell'account tramite l'autenticazione dell'account
+android.permission.BATTERY_STATS,Ottenimento delle statistiche sulla batteria; utilizzabile solo dalle app con firma di sistema
+android.permission.BIND_ACCESSIBILITY_SERVICE,Autorizzazione del servizio di accessibilità che consente di simulare clic e leggere il contenuto dello schermo; autorizzazione speciale ad alto rischio
+android.permission.BIND_APPWIDGET,Consente al programma di autorizzare il servizio appWidget ad accedere al database dei widget; solo per il sistema
+android.permission.BIND_DEVICE_ADMIN,Richiede un receiver di amministratore del sistema; solo per il sistema
+android.permission.BIND_INPUT_METHOD,Richiede il servizio InputMethodService per il metodo di input; solo per il sistema
+android.permission.BIND_NFC_SERVICE,Associazione al servizio di emulazione della carta NFC; solo per il sistema
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,Ascolto e lettura del contenuto delle notifiche di sistema; autorizzazione speciale
+android.permission.BIND_PRINT_SERVICE,Associazione al servizio di stampa; solo per il sistema
+android.permission.BIND_QUICK_SETTINGS_TILE,Associazione al servizio dei riquadri delle impostazioni rapide; solo per il sistema
+android.permission.BIND_REMOTEVIEWS,Richiesta tramite il servizio RemoteViewsService; solo per il sistema
+android.permission.BIND_SCREENING_SERVICE,Associazione al servizio di screening delle chiamate; solo per il sistema
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,Associazione al servizio di connessione telefonica telecom; solo per il sistema
+android.permission.BIND_VOICE_INTERACTION,Associazione al servizio di interazione vocale; solo per il sistema
+android.permission.BIND_WALLPAPER,Richiesta tramite il servizio WallpaperService per lo sfondo; solo per il sistema
+android.permission.BLUETOOTH,Consente all'applicazione di connettersi a dispositivi Bluetooth già associati
+android.permission.BLUETOOTH_ADMIN,Consente all'applicazione di rilevare e associare dispositivi Bluetooth
+android.permission.BLUETOOTH_ADVERTISE,Attiva la trasmissione Bluetooth per essere rilevati; Android 12+
+android.permission.BLUETOOTH_CONNECT,Connessione Bluetooth a dispositivi già associati; Android 12+
+android.permission.BLUETOOTH_SCAN,Autorizzazione per la scansione dei dispositivi Bluetooth; da Android 12+ sostituisce il vecchio BLUETOOTH_ADMIN
+android.permission.BODY_SENSORS,Consente di accedere ai dati dei sensori corporei (frequenza cardiaca; ossigeno nel sangue; ecc.)
+android.permission.boot_tvshop_service,Avvio del servizio di shopping TV all'accensione; autorizzazione personalizzata
+android.permission.BRICK,Può disabilitare il telefono; autorizzazione ad alto rischio in grado di rendere il dispositivo inutilizzabile (brick); solo con firma di sistema
+android.permission.BROADCAST_PACKAGE_REMOVED,Attiva una trasmissione quando un'app viene disinstallata
+android.permission.BROADCAST_SMS,Attiva una trasmissione alla ricezione di un SMS
+android.permission.BROADCAST_STICKY,Consente all'applicazione di inviare trasmissioni sticky
+android.permission.BROADCAST_WAP_PUSH,Attiva una trasmissione quando il servizio WAP PUSH riceve un messaggio
+android.permission.CALL_PHONE,Consente all'applicazione di avviare una chiamata senza passare dall'interfaccia utente di composizione
+android.permission.CALL_PRIVILEGED,Consente al programma di effettuare chiamate sostituendo l'interfaccia del compositore di sistema; autorizzazione con firma di sistema
+android.permission.CAMERA,Consente all'applicazione di accedere alla fotocamera per scattare foto
+android.permission.CELL_PHONE_MASTER_EX,Autorizzazione estesa dell'app di ottimizzazione del telefono
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,Modifica dello stato di attivazione dei componenti dell'app; autorizzazione con firma di sistema
+android.permission.CHANGE_CONFIGURATION,Consente all'app corrente di modificare la configurazione di sistema; ad esempio la modalità di localizzazione
+android.permission.CHANGE_NETWORK_STATE,Consente all'applicazione di modificare lo stato della connessione di rete
+android.permission.CHANGE_WIFI_MULTICAST_STATE,Modifica dello stato del multicast WiFi
+android.permission.CHANGE_WIFI_STATE,Consente all'applicazione di modificare lo stato della connessione WiFi
+android.permission.CLEAR_APP_CACHE,Cancellazione della cache dell'app
+android.permission.CLEAR_APP_USER_DATA,Cancellazione dei dati utente dell'app
+android.permission.CONNECTIVITY_INTERNAL,Accesso alle interfacce interne di basso livello della connettività di rete; autorizzazione con firma di sistema
+android.permission.CONTROL_LOCATION_UPDATES,Consente di modificare lo stato di aggiornamento delle informazioni di localizzazione della rete mobile
+android.permission.CWJ_GROUP,Consente al gruppo di account CWJ di accedere alle informazioni di basso livello
+android.permission.DELETE_CACHE_FILES,Consente all'app di eliminare i file della cache
+android.permission.DELETE_PACKAGES,Consente all'applicazione di disinstallare applicazioni
+android.permission.DEVICE_POWER,Accesso alla gestione dell'alimentazione di basso livello; autorizzazione con firma di sistema
+android.permission.DIAGNOSTIC,Consente al programma di leggere e scrivere risorse di diagnostica
+android.permission.DISABLE_KEYGUARD,Consente all'applicazione di disattivare il blocco della tastiera
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,Download di file in background senza mostrare notifiche; autorizzazione con firma di sistema
+android.permission.DUMP,Ottenimento delle informazioni di debug dump del sistema; autorizzazione con firma di sistema
+android.permission.EXPAND_STATUS_BAR,Consente al programma di espandere o comprimere la barra di stato
+android.permission.FACTORY_TEST,Consente di eseguire la modalità di test in fabbrica; autorizzazione con firma di sistema
+android.permission.FILTER_EVENTS,Filtro degli eventi di input del sistema; autorizzazione con firma di sistema
+android.permission.FLASHLIGHT,Consente all'applicazione di accedere al flash
+android.permission.FORCE_BACK,Forza l'attivazione del tasto Indietro indipendentemente dal fatto che l'Activity sia in primo piano
+android.permission.FORCE_STOP_PACKAGES,Arresto forzato di altri pacchetti applicazione; autorizzazione con firma di sistema
+android.permission.FORCESTOPPACKAGES,Arresto forzato dei pacchetti applicazione; autorizzazione con firma di sistema (alias FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,Consente all'app di avviare servizi in primo piano
+android.permission.FOREGROUND_SERVICE_CAMERA,Servizio in primo piano di tipo fotocamera; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,Servizio in primo piano di tipo posizione; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Servizio in primo piano di tipo riproduzione multimediale; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,Servizio in primo piano di tipo microfono; Android 12+
+android.permission.GET_ACCOUNTS,Consente all'applicazione di accedere all'elenco degli account
+android.permission.GET_PACKAGE_SIZE,Ottenimento della dimensione di archiviazione occupata dall'app
+android.permission.GET_TASKS,Consente all'applicazione di ottenere informazioni sulle attività correnti o recenti (deprecata)
+android.permission.GLOBAL_SEARCH,Consente al programma di utilizzare la funzione di ricerca globale
+android.permission.HARDWARE_TEST,Accesso ai dispositivi hardware ausiliari per i test hardware
+android.permission.INJECT_EVENTS,Iniezione di eventi di input di basso livello come tasti e trackball; autorizzazione con firma di sistema
+android.permission.INSTALL_LOCATION_PROVIDER,Installazione di provider di posizione; autorizzazione con firma di sistema
+android.permission.INSTALL_PACKAGES,Consente all'applicazione di installare applicazioni
+android.permission.INTERACT_ACROSS_USERS,Interazione tra spazi utente; autorizzazione di sistema con restrizioni
+android.permission.INTERACT_ACROSS_USERS_FULL,Autorizzazione completa di interazione tra utenti; autorizzazione con firma di sistema
+android.permission.INTERNAL_SYSTEM_WINDOW,Apertura di finestre interne del sistema; non disponibile per le app di terze parti
+android.permission.INTERNET,Consente all'applicazione di accedere alla connessione di rete
+android.permission.KILL_BACKGROUND_PROCESSES,Consente all'applicazione di terminare i processi in background
+android.permission.MANAGE_ACCOUNTS,Consente all'applicazione di gestire l'elenco degli account
+android.permission.MANAGE_APP_TOKENS,Gestione della creazione; della distruzione e del livello sull'asse Z delle finestre; solo per il sistema
+android.permission.MANAGE_DOCUMENTS,Accesso al provider di documenti per gestire i file dei documenti
+android.permission.MANAGE_EXTERNAL_STORAGE,Autorizzazione per gestire l'accesso a tutti i file; autorizzazione speciale da Android 11+
+android.permission.MANAGE_MEDIA,Gestione dei file multimediali; Android 12+
+android.permission.MANAGE_USERS,Gestione della modalità multiutente; autorizzazione con firma di sistema
+android.permission.MASTER_CLEAR,Esecuzione della formattazione software con eliminazione delle informazioni di configurazione del sistema; autorizzazione con firma di sistema
+android.permission.MIPUSH_RECEIVE,Autorizzazione di ricezione dell'SDK client del servizio push di Xiaomi
+android.permission.MODIFY_AUDIO_SETTINGS,Modifica delle impostazioni audio del sistema
+android.permission.MODIFY_NETWORK_ACCOUNTING,Modifica delle informazioni di accounting del traffico di rete; autorizzazione con firma di sistema
+android.permission.MODIFY_PHONE_STATE,Modifica dello stato del telefono; ad esempio la modalità aereo; autorizzazione con firma di sistema
+android.permission.MOUNT_FORMAT_FILESYSTEMS,Formattazione di file system rimovibili; ad esempio la formattazione della scheda SD
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,Consente all'applicazione di montare e smontare file system esterni
+android.permission.MTWEAK_FORUM,Autorizzazione per l'utilizzo della community mTweak
+android.permission.MTWEAK_USER,Consente agli utenti mTweak di accedere a privilegi di sistema avanzati
+android.permission.NEARBY_WIFI_DEVICES,Scansione dei dispositivi WiFi nelle vicinanze; Android 13+; non richiede l'autorizzazione alla posizione
+android.permission.NFC,Consente all'applicazione di eseguire operazioni di comunicazione in prossimità NFC
+android.permission.PACKAGE_USAGE_STATS,Consente di leggere le statistiche di utilizzo delle app e i record di esecuzione in primo piano; autorizzazione speciale
+android.permission.PERSISTENT_ACTIVITY,Crea un'Activity permanentemente residente; questa API è contrassegnata come deprecata
+android.permission.POST_NOTIFICATIONS,Consente all'app di inviare notifiche; autorizzazione di runtime da Android 13+
+android.permission.PROCESS_OUTGOING_CALLS,Monitoraggio; modifica o intercettazione delle chiamate in uscita
+android.permission.QUERY_ALL_PACKAGES,Consente di interrogare i nomi dei pacchetti di tutte le app installate sul dispositivo; Android 11+
+android.permission.READ_APP_BADGE,Lettura delle informazioni sul badge dell'app
+android.permission.READ_BASIC_PHONE_STATE,Lettura delle informazioni di base sullo stato del telefono; autorizzazione leggera per lo stato del telefono
+android.permission.READ_CALENDAR,Consente all'applicazione di leggere i dati del calendario dell'utente
+android.permission.READ_CALL_LOG,Consente all'applicazione di leggere il registro delle chiamate
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,Lettura del contenuto degli appunti in background; limitata nelle versioni più recenti del sistema
+android.permission.READ_CONTACTS,Consente all'applicazione di leggere i dati dei contatti dell'utente
+android.permission.READ_EXTERNAL_STORAGE,Consente all'applicazione di leggere la memoria esterna
+android.permission.READ_FRAME_BUFFER,Lettura del frame buffer per screenshot di basso livello; autorizzazione con firma di sistema
+android.permission.READ_INPUT_STATE,Lettura dello stato di input dei tasti; solo per il sistema
+android.permission.READ_LOGS,Lettura dei log di basso livello del sistema; autorizzazione con firma di sistema
+android.permission.READ_MEDIA_AUDIO,Consente di accedere ai file multimediali audio; autorizzazione di runtime da Android 13+
+android.permission.READ_MEDIA_IMAGES,Consente di accedere ai file multimediali di immagini e foto; autorizzazione di runtime da Android 13+
+android.permission.READ_MEDIA_VIDEO,Consente di accedere ai file multimediali video; autorizzazione di runtime da Android 13+
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,Accesso alle immagini e ai video selezionati parzialmente dall'utente; autorizzazione del selettore foto da Android 14+
+android.permission.READ_NETWORK_USAGE_HISTORY,Lettura dello storico di utilizzo del traffico di rete; autorizzazione con firma di sistema
+android.permission.READ_OWNER_DATA,Lettura dei dati dell'account del proprietario del dispositivo; autorizzazione con firma di sistema
+android.permission.READ_PHONE_NUMBERS,Consente di leggere i numeri di telefono del dispositivo; autorizzazione di runtime da Android 11+
+android.permission.READ_PHONE_STATE,Consente all'applicazione di accedere allo stato del telefono
+android.permission.READ_PROFILE,Consente all'applicazione di leggere i dati del profilo personale dell'utente
+android.permission.READ_SECURE_SETTINGS,Lettura delle voci delle impostazioni di sicurezza del sistema; autorizzazione con firma di sistema
+android.permission.READ_SETTINGS,Lettura delle impostazioni di sistema ordinarie; deprecata
+android.permission.READ_SMS,Consente all'applicazione di leggere il contenuto degli SMS
+android.permission.READ_SYNC_SETTINGS,Lettura delle impostazioni di sincronizzazione online di Google
+android.permission.READ_SYNC_STATS,Lettura delle statistiche sullo stato della sincronizzazione online di Google
+android.permission.REAL_GET_TASKS,Ottenimento delle informazioni su tutte le attività realmente in esecuzione; autorizzazione con firma di sistema
+android.permission.REBOOT,Consente al programma di riavviare il dispositivo; autorizzazione con firma di sistema
+android.permission.RECEIVE_BOOT_COMPLETED,Consente all'applicazione di ricevere la trasmissione di completamento dell'avvio del sistema
+android.permission.RECEIVE_MMS,Consente all'applicazione di ricevere MMS
+android.permission.RECEIVE_SMS,Consente all'applicazione di ricevere SMS
+android.permission.RECEIVE_USER_PRESENT,Ricezione della trasmissione di sblocco dello schermo da parte dell'utente
+android.permission.RECEIVE_WAP_PUSH,Ricezione dei messaggi push WAP PUSH
+android.permission.RECORD_AUDIO,Consente all'applicazione di registrare audio
+android.permission.REORDER_TASKS,Riordino dell'ordine sull'asse Z delle attività di sistema
+android.permission.REQUEST_DELETE_PACKAGES,Richiesta di disinstallazione di pacchetti applicazione
+android.permission.REQUEST_INSTALL_PACKAGES,Consente all'applicazione di richiedere l'autorizzazione per l'installazione di pacchetti
+android.permission.RESTART_PACKAGES,Consente all'applicazione di riavviare altre applicazioni (deprecata)
+android.permission.RUN_INSTRUMENTATION,Esecuzione dei componenti di test Instrumentation; autorizzazione con firma di sistema
+android.permission.SCHEDULE_EXACT_ALARM,Utilizzo di sveglie esatte da parte dell'app; richiede l'autorizzazione dell'utente
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,Ricezione dell'intent di trasmissione di completamento del download
+android.permission.SEND_RESPOND_VIA_MESSAGE,Consente di rispondere a una chiamata in arrivo tramite SMS
+android.permission.SEND_SMS,Consente all'applicazione di inviare SMS
+android.permission.SET_ACTIVITY_WATCHER,Impostazione dell'osservatore di Activity; usato principalmente per i test monkey
+android.permission.SET_ALWAYS_FINISH,Imposta se il programma deve terminare direttamente quando va in background
+android.permission.SET_ANIMATION_SCALE,Impostazione della scala globale di animazione
+android.permission.SET_DEBUG_APP,Contrassegna un'app di debug; usato principalmente per lo sviluppo e il debug
+android.permission.SET_ORIENTATION,Impostazione forzata dell'orientamento dello schermo; non disponibile per le normali app di terze parti
+android.permission.SET_PREFERRED_APPLICATIONS,Impostazione dei parametri dell'app predefinita; questa API non è più valida
+android.permission.SET_PROCESS_LIMIT,Impostazione del limite massimo di processi di sistema
+android.permission.SET_TIME,Modifica dell'ora di sistema; autorizzazione con firma di sistema
+android.permission.SET_TIME_ZONE,Modifica del fuso orario di sistema
+android.permission.SET_WALLPAPER,Consente all'applicazione di impostare lo sfondo
+android.permission.SET_WALLPAPER_HINTS,Impostazione dei parametri consigliati per la visualizzazione dello sfondo
+android.permission.SIGNAL_PERSISTENT_PROCESSES,Invio di segnali di sistema ai processi residenti
+android.permission.STATUS_BAR,Controllo dell'apertura; della chiusura e della disattivazione della barra di stato; autorizzazione con firma di sistema
+android.permission.SUBSCRIBED_FEEDS_READ,Accesso al database delle informazioni sulle sottoscrizioni
+android.permission.SUBSCRIBED_FEEDS_WRITE,Scrittura o modifica del database delle informazioni sulle sottoscrizioni
+android.permission.SYSTEM_ALERT_WINDOW,Consente all'applicazione di mostrare finestre di sistema
+android.permission.SYSTEM_OVERLAY_WINDOW,Autorizzazione di visualizzazione di finestre sovrapposte a livello di sistema; autorizzazione con firma di sistema
+android.permission.UPDATE_APP_OPS_STATS,Aggiornamento delle statistiche sulle operazioni delle app; autorizzazione con firma di sistema
+android.permission.UPDATE_DEVICE_STATS,Aggiornamento delle statistiche sullo stato del dispositivo
+android.permission.USE_BIOMETRIC,Utilizzo dell'hardware biometrico; con supporto per il riconoscimento delle impronte digitali e del volto
+android.permission.USE_CREDENTIALS,Consente all'applicazione di richiedere token di autenticazione
+android.permission.USE_EXACT_ALARM,Utilizzo di sveglie esatte; senza richiedere la conferma tramite popup all'utente; SDK di destinazione 31+
+android.permission.USE_FINGERPRINT,Utilizzo dell'hardware per le impronte digitali (deprecata; si consiglia USE_BIOMETRIC)
+android.permission.USE_SIP,Consente al programma di utilizzare il servizio di videochiamata SIP
+android.permission.VIBRATE,Consente all'applicazione di accedere al vibro
+android.permission.WAKE_LOCK,Consente all'applicazione di utilizzare i WakeLock di PowerManager per mantenere i processi in esecuzione durante la sospensione
+android.permission.WRITE_APN_SETTINGS,Scrittura delle impostazioni del punto di accesso GPRS (APN); autorizzazione con firma di sistema
+android.permission.WRITE_CALENDAR,Consente all'applicazione di scrivere i dati del calendario
+android.permission.WRITE_CALL_LOG,Consente all'applicazione di scrivere il registro delle chiamate
+android.permission.WRITE_CONTACTS,Consente all'applicazione di scrivere i dati dei contatti dell'utente
+android.permission.WRITE_EXTERNAL_STORAGE,Consente all'applicazione di scrivere sulla memoria esterna
+android.permission.WRITE_GSERVICES,Scrittura dei dati di configurazione del servizio Google Maps
+android.permission.WRITE_MEDIA_STORAGE,Modifica dei dati del repository di archiviazione multimediale; autorizzazione con firma di sistema
+android.permission.WRITE_OWNER_DATA,Scrittura dei dati dell'account del proprietario del dispositivo; autorizzazione con firma di sistema
+android.permission.WRITE_SECURE_SETTINGS,Consente all'applicazione di leggere o scrivere le impostazioni di sicurezza del sistema
+android.permission.WRITE_SETTINGS,Consente all'applicazione di leggere o scrivere le impostazioni di sistema
+android.permission.WRITE_SMS,Consente all'applicazione di scrivere SMS
+android.permission.WRITE_SYNC_SETTINGS,Consente di modificare le impostazioni di sincronizzazione online di Google
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,Autorizzazione di gestione del servizio HeartService dei dispositivi ZTE; autorizzazione personalizzata del produttore ZTE
+cn.nubia.launcher.permission.READ_SETTINGS,Lettura della configurazione del launcher Nubia
+cn.nubia.launcher.permission.WRITE_SETTINGS,Modifica della configurazione del launcher Nubia
+com.actionlauncher.playstore.permission.READ_SETTINGS,Autorizzazione di lettura della configurazione del launcher ActionLauncher
+com.aliyun.permission.PCM_ACCESS,Autorizzazione di accesso al modulo PCM di Alibaba Cloud
+com.aliyun.permission.TYID_MGR_SERVICE,Autorizzazione di accesso al servizio di gestione TYID di Alibaba Cloud
+com.aliyun.permission.TYID_SERVICE,Autorizzazione di accesso al servizio TYID di Alibaba Cloud
+com.anddoes.launcher.permission.READ_SETTINGS,Autorizzazione di lettura della configurazione del launcher AndDoes
+com.anddoes.launcher.permission.UPDATE_COUNT,Aggiornamento del conteggio dei badge del launcher AndDoes
+com.anddoes.launcher.permission.WRITE_SETTINGS,Modifica della configurazione del launcher AndDoes
+com.android.alarm.permission.SET_ALARM,Impostazione di un promemoria sveglia
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,Lettura dei preferiti e della cronologia del browser
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,Scrittura della cronologia o dei preferiti del browser
+com.android.launcher.permission.INSTALL_SHORTCUT,Creazione di una scorciatoia dell'app sulla schermata iniziale
+com.android.launcher.permission.READ_SETTINGS,Lettura delle impostazioni di configurazione del launcher di sistema
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Eliminazione delle scorciatoie già create sulla schermata iniziale
+com.android.launcher.permission.WRITE_SETTINGS,Modifica delle impostazioni di configurazione del launcher di sistema
+com.android.launcher2.permission.READ_SETTINGS,Lettura delle impostazioni di configurazione del launcher Launcher2
+com.android.launcher2.permission.WRITE_SETTINGS,Modifica delle impostazioni di configurazione del launcher Launcher2
+com.android.launcher3.permission.READ_SETTINGS,Lettura delle impostazioni di configurazione del launcher Launcher3
+com.android.launcher3.permission.WRITE_SETTINGS,Modifica delle impostazioni di configurazione del launcher Launcher3
+com.android.permission.GET_INSTALLED_APPS,Ottenimento delle informazioni sull'elenco delle app installate
+com.android.providers.tv.permission.READ_EPG_DATA,Lettura dei dati della guida ai programmi EPG televisiva
+com.android.providers.tv.permission.WRITE_EPG_DATA,Scrittura dei dati della guida ai programmi EPG televisiva
+com.android.vending.BILLING,Consente all'applicazione di utilizzare il servizio di fatturazione di Google Play
+com.android.vending.CHECK_LICENSE,Autorizzazione di verifica della licenza delle app di Google Play
+com.android.voicemail.permission.ADD_VOICEMAIL,Consente all'app di aggiungere caselle vocali al sistema
+com.audiocn.karaoke.micmanager.provider,Autorizzazione di accesso al content provider del servizio di gestione microfoni di Changba
+com.bbk.launcher2.permission.READ_SETTINGS,Lettura della configurazione del vecchio launcher BBK vivo
+com.bbk.launcher2.permission.WRITE_SETTINGS,Modifica della configurazione del vecchio launcher BBK vivo
+com.chaozh.iReader.permission.C2D_MESSAGE,Autorizzazione per i messaggi push C2D di iReader Zhangyue
+com.chinamobile.middleware.auth.contentprovider.READ,Autorizzazione di lettura dei dati di autenticazione del middleware di China Mobile
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,Autorizzazione di accesso al servizio di gestione account della TV via Internet CIBN
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,Autorizzazione di lettura della configurazione del launcher CyanogenMod Trebuchet
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Autorizzazione di protezione del ricevitore di trasmissione dinamico non esportato di ddm.iptools
+com.fede.launcher.permission.READ_SETTINGS,Lettura della configurazione del launcher Fede
+com.fede.launcher.permission.WRITE_SETTINGS,Modifica della configurazione del launcher Fede
+com.gau.go.launcherex.permission.READ_SETTINGS,Lettura della configurazione del launcher GO EX
+com.gau.go.launcherex.permission.WRITE_SETTINGS,Modifica della configurazione del launcher GO EX
+com.google.android.c2dm.permission.RECEIVE,Autorizzazione di ricezione dei messaggi del push cloud C2DM di Google
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Associazione al servizio di tracciamento dell'origine delle installazioni di Google Play Store
+com.google.android.gms.permission.AD_ID,Ottenimento dell'identificatore pubblicitario; Android 13+
+com.google.android.gms.permission.CAR_FUEL,Ottenimento delle informazioni sul carburante del veicolo
+com.google.android.gms.permission.CAR_SPEED,Ottenimento delle informazioni sulla velocità del veicolo
+com.google.android.launcher.permission.READ_SETTINGS,Autorizzazione di lettura della configurazione del launcher nativo di Google
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,Autorizzazione di invio dei messaggi push di OPPO HeyTap
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Autorizzazione di lettura delle informazioni sulle notifiche push di Honor
+com.htc.launcher.permission.READ_SETTINGS,Lettura della configurazione del launcher HTC
+com.htc.launcher.permission.UPDATE_SHORTCUT,Aggiornamento delle scorciatoie del launcher HTC
+com.htc.launcher.permission.WRITE_SETTINGS,Modifica della configurazione del launcher HTC
+com.huawei.android.launcher.permission.CHANGE_BADGE,Autorizzazione di modifica dei badge delle app del launcher Huawei
+com.huawei.android.launcher.permission.READ_SETTINGS,Lettura della configurazione del launcher Huawei
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Modifica della configurazione del launcher Huawei
+com.huawei.appmarket.provider.readPermission,Autorizzazione di lettura del content provider di Huawei AppGallery
+com.huawei.hwid.permission.ACCESS,Autorizzazione di accesso al servizio account HMS di Huawei
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,Autorizzazione di accesso all'interazione business dell'agente AI KTCP
+com.ktcp.launcher.PREF_PROVIDER,Autorizzazione di accesso al content provider della configurazione del launcher KTCP
+com.ktcp.svideo.provider,Autorizzazione di accesso al content provider dei video brevi KTCP
+com.ktcp.svideo.WebView,Autorizzazione di accesso al componente WebView dei video brevi KTCP
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,Autorizzazione di accesso al content provider dello spazio privato LBE
+com.lbe.security.permission.LBESEC_PROVIDER,Autorizzazione di accesso al content provider di sicurezza di LBE Security Master
+com.lenovo.launcher.permission.READ_SETTINGS,Lettura della configurazione del launcher Lenovo
+com.lenovo.launcher.permission.WRITE_SETTINGS,Modifica della configurazione del launcher Lenovo
+com.majeur.launcher.permission.UPDATE_BADGE,Aggiornamento dei badge del launcher Majeur
+com.meizu.safe.permission.OPERATE_PUSH,Autorizzazione push di Meizu
+com.mitv.permission.QUERY_DEVICE_INFO,Autorizzazione di interrogazione delle informazioni del dispositivo per Xiaomi TV
+com.mitv.tvhome.permission.MANAGE_MEDIA,Autorizzazione di gestione delle risorse multimediali del launcher di Xiaomi TV
+com.mstar.android.permissionn.ACCESS_TV_DATA,Autorizzazione di lettura dei dati TV della piattaforma a chip Mstar
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Autorizzazione di protezione del ricevitore di trasmissione dinamico non esportato di tvbox0.osdX
+com.nd.android.launcher.permission.READ_SETTINGS,Lettura della configurazione del launcher ND
+com.nd.android.launcher.permission.WRITE_SETTINGS,Modifica della configurazione del launcher ND
+com.oppo.launcher.permission.READ_SETTINGS,Lettura della configurazione del launcher OPPO
+com.oppo.launcher.permission.WRITE_SETTINGS,Modifica della configurazione del launcher OPPO
+com.qihoo.browser.permission.CLOUD_SERVICE,Autorizzazione di accesso al servizio cloud del browser 360
+com.qihoo360.home.permission.READ_SETTINGS,Lettura della configurazione del launcher di 360 Mobile
+com.qihoo360.home.permission.WRITE_SETTINGS,Modifica della configurazione del launcher di 360 Mobile
+com.qihoo360.launcher.permission.READ_SETTINGS,Lettura delle impostazioni di configurazione del launcher 360
+com.qihoo360.launcher.permission.WRITE_SETTINGS,Modifica delle impostazioni di configurazione del launcher 360
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,Autorizzazione di lettura esterna dei dati della cache di QQ
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,Autorizzazione di scrittura esterna dei dati della cache di QQ
+com.qq.AppService.permission.out.IPC_SERVICE,Autorizzazione di comunicazione esterna IPC tra processi di QQ AppService
+com.qq.superuser.READ_PERMISSION,Autorizzazione di lettura del superuser di QQ
+com.sec.android.app.twlauncher.READ_SETTINGS,Lettura della configurazione del launcher Samsung TouchWiz
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Modifica della configurazione del launcher Samsung TouchWiz
+com.sec.android.provider.badge.permission.READ,Lettura dei dati dei badge delle app di Samsung
+com.sec.android.provider.badge.permission.WRITE,Modifica dei dati dei badge delle app di Samsung
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Autorizzazione di lettura delle informazioni sulle varianti del modello dei dispositivi Sony TV
+com.sonyericsson.home.permission.BROADCAST_BADGE,Trasmissione di aggiornamento dei badge di Sony Ericsson
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Scrittura dei dati dei badge di Sony Mobile
+com.stv.permission.SETTING_ADAPTER,Autorizzazione di accesso all'adattatore delle impostazioni del set-top box STV
+com.taobao.statistic.permission.DEVICE_STATE,Autorizzazione di lettura dello stato del dispositivo del modulo statistiche di Taobao
+com.tencent.android.qqdownloader.component_security,Autorizzazione di sicurezza dei componenti di Tencent MyApp
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Autorizzazione di elaborazione dei messaggi push di Tencent MyApp
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Autorizzazione di accesso al content provider delle notifiche push di Tencent MyApp
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Autorizzazione di trasmissione per la diagnostica TDOS di Tencent MyApp
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Autorizzazione di raccolta statistiche TMF di Tencent MyApp
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Autorizzazione di ricezione dei messaggi push XGPush di Tencent MyApp
+com.tencent.android.qqdownloader.theme.permission,Autorizzazione di accesso relativa ai temi di Tencent MyApp
+com.tencent.android.qqdownloader.vfs.broadcast,Autorizzazione di trasmissione del file system virtuale di Tencent MyApp
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Autorizzazione di trasmissione degli eventi dell'assistente di Tencent MyApp
+com.tencent.permission.VIRUS_SCAN,Autorizzazione di scansione antivirus di Tencent Security
+com.tencent.qqmusictv.playerservice,Autorizzazione di accesso al servizio di riproduzione di QQ Music TV
+com.ut.permission.DEVICE_STATE,Autorizzazione di lettura dello stato del dispositivo del componente UT
+com.vivo.notification.permission.BADGE,Autorizzazione di modifica dei badge delle app di vivo
+com.vivo.notification.permission.BADGE_ICON,Modifica dell'icona dei badge delle app di vivo
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Autorizzazione di accesso interno al servizio push di Xiaomi
+com.xiaomi.permission.AUTH_THIRDPAY,Autorizzazione di autenticazione dei pagamenti di terze parti di Xiaomi
+com.youku.passport.SHARE_ACCOUNT,Autorizzazione di accesso alla condivisione dell'account Youku
+com.yunos.cloudapp.permission.SERVER_RECEIVER,Autorizzazione di ricezione delle trasmissioni lato server delle app cloud Yunos
+com.yunos.datacenter.permission.READ,Autorizzazione di lettura dei dati del data center Yunos
+com.yunos.datacenter.permission.SYSTEM,Autorizzazione di accesso a livello di sistema del data center Yunos
+com.yunos.datacenter.permission.WRITE,Autorizzazione di scrittura dei dati del data center Yunos
+com.yunos.tv.permission.homeshell.provider,Autorizzazione di accesso al content provider dell'homeshell di Yunos TV
+com.yunos.tv.permission.InterDeviceCommunicatorService,Autorizzazione del servizio di comunicazione tra dispositivi di Yunos TV
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,Autorizzazione del servizio di avvio multiscreen di Yunos TV Yingshi
+com.yunos.tvtaobao.yunosuuid.getuuid,Autorizzazione di ottenimento dell'UUID del dispositivo di YunOS Taobao TV
+disabled_android.permission.READ_PHONE_STATE,Autorizzazione di lettura dello stato del telefono READ_PHONE_STATE contrassegnata come disabilitata; non è un'autorizzazione nativa del sistema; usata come contrassegno per l'analisi degli APK
+droidlogic.permission.SYSTEM_CONTROL,Autorizzazione di controllo di sistema della piattaforma a chip Amlogic DroidLogic
+home.solo.launcher.free.permission.READ_SETTINGS,Autorizzazione di lettura della configurazione del launcher Solo
+oicq.wlogin_sdk.permission.WloginProvider.READ,Autorizzazione di lettura dei dati dell'account dell'SDK di login QQ
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,Autorizzazione di scrittura dei dati dell'account dell'SDK di login QQ
+org.adw.launcher.permission.READ_SETTINGS,Autorizzazione di lettura della configurazione del launcher ADW
+org.adw.launcher.permission.WRITE_SETTINGS,Autorizzazione di modifica della configurazione del launcher ADW
+org.adwfreak.launcher.permission.READ_SETTINGS,Autorizzazione di lettura della configurazione del launcher ADW Freak
+org.adwfreak.launcher.permission.WRITE_SETTINGS,Autorizzazione di modifica della configurazione del launcher ADW Freak

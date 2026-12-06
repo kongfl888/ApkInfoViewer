@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,Membaca seluruh data riwayat unduhan; izin tanda tangan sistem
+android.permission.ACCESS_BACKGROUND_LOCATION,Mengizinkan aplikasi terus mendapatkan informasi lokasi di latar belakang; izin saat dijalankan Android 10+
+android.permission.ACCESS_CACHE_FILESYSTEM,Mengakses sistem berkas cache; izin tanda tangan sistem
+android.permission.ACCESS_CHECKIN_PROPERTIES,Izin membaca atau menulis tabel properti basis data check-in pendaftaran
+android.permission.ACCESS_COARSE_LOCATION,Mengizinkan aplikasi mendapatkan lokasi kasar melalui WiFi atau menara BTS seluler
+android.permission.ACCESS_DOWNLOAD_MANAGER,Mengakses pengelola unduhan sistem
+android.permission.ACCESS_FINE_LOCATION,Mengizinkan aplikasi mendapatkan lokasi presisi melalui GPS
+android.permission.ACCESS_GPS,Mengakses modul lokasi GPS; API lama sudah tidak digunakan lagi
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,Mengizinkan aplikasi mengakses perintah penyedia lokasi tambahan
+android.permission.ACCESS_MEDIA_LOCATION,Mengizinkan membaca informasi lokasi geografis yang tertanam dalam foto; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,Mengizinkan aplikasi membuat lokasi tiruan untuk keperluan pengujian
+android.permission.ACCESS_MTK_MMHW,Izin akses perangkat keras multimedia MediaTek
+android.permission.ACCESS_NETWORK_STATE,Mengizinkan aplikasi mendapatkan status informasi jaringan
+android.permission.ACCESS_NOTIFICATION_POLICY,Mengakses pengaturan kebijakan mode Jangan Ganggu untuk notifikasi
+android.permission.ACCESS_SUPERUSER,Mendapatkan izin akses pengguna super root
+android.permission.ACCESS_SURFACE_FLINGER,Dukungan tampilan grafis tingkat rendah; digunakan untuk game; pratinjau kamera; dan tangkapan layar tingkat rendah; hanya tersedia untuk aplikasi bertanda tangan sistem
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,Mengakses penyedia konten jam cuaca
+android.permission.ACCESS_WIFI_STATE,Mengizinkan aplikasi mengakses informasi status jaringan WiFi
+android.permission.ACCOUNT_MANAGER,Mendapatkan informasi autentikasi akun; terutama informasi akun GMail; hanya tersedia untuk proses tingkat sistem
+android.permission.ACTIVITY_RECOGNITION,Mengizinkan pengenalan data aktivitas fisik pengguna seperti penghitung langkah; izin saat dijalankan Android 10+
+android.permission.ALARM_LOCK,Kunci alarm; menjaga layanan alarm tetap berjalan; sudah tidak digunakan lagi
+android.permission.ANSWER_PHONE_CALLS,Mengizinkan aplikasi menjawab panggilan masuk; izin saat dijalankan Android 8.0+
+android.permission.AUTHENTICATE_ACCOUNTS,Mengizinkan aplikasi mengakses informasi manajemen akun melalui autentikasi akun
+android.permission.BATTERY_STATS,Mendapatkan informasi statistik daya baterai; hanya tersedia untuk aplikasi bertanda tangan sistem
+android.permission.BIND_ACCESSIBILITY_SERVICE,Izin layanan aksesibilitas; dapat menyimulasikan klik dan membaca konten layar; izin khusus berisiko tinggi
+android.permission.BIND_APPWIDGET,Mengizinkan aplikasi memberi tahu layanan appWidget untuk mengakses basis data widget; hanya untuk sistem
+android.permission.BIND_DEVICE_ADMIN,Meminta receiver admin perangkat sistem; hanya untuk sistem
+android.permission.BIND_INPUT_METHOD,Meminta layanan InputMethodService untuk metode masukan; hanya untuk sistem
+android.permission.BIND_NFC_SERVICE,Mengikat layanan emulasi kartu NFC; hanya tersedia untuk sistem
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,Memantau dan membaca konten notifikasi sistem; izin khusus
+android.permission.BIND_PRINT_SERVICE,Mengikat layanan cetak; hanya tersedia untuk sistem
+android.permission.BIND_QUICK_SETTINGS_TILE,Mengikat layanan ubin pengaturan cepat; hanya tersedia untuk sistem
+android.permission.BIND_REMOTEVIEWS,Permintaan melalui layanan RemoteViewsService; hanya untuk sistem
+android.permission.BIND_SCREENING_SERVICE,Mengikat layanan penyaringan panggilan masuk; hanya tersedia untuk sistem
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,Mengikat layanan koneksi panggilan telekomunikasi; hanya tersedia untuk sistem
+android.permission.BIND_VOICE_INTERACTION,Mengikat layanan interaksi suara; hanya tersedia untuk sistem
+android.permission.BIND_WALLPAPER,Permintaan melalui layanan WallpaperService untuk wallpaper; hanya untuk sistem
+android.permission.BLUETOOTH,Mengizinkan aplikasi menghubungkan perangkat Bluetooth yang sudah dipasangkan
+android.permission.BLUETOOTH_ADMIN,Mengizinkan aplikasi menemukan dan memasangkan perangkat Bluetooth
+android.permission.BLUETOOTH_ADVERTISE,Mengaktifkan siaran Bluetooth agar dapat ditemukan oleh perangkat lain; Android 12+
+android.permission.BLUETOOTH_CONNECT,Menghubungkan Bluetooth ke perangkat yang sudah dipasangkan; Android 12+
+android.permission.BLUETOOTH_SCAN,Izin memindai perangkat Bluetooth; Android 12+ menggantikan BLUETOOTH_ADMIN lama
+android.permission.BODY_SENSORS,Mengizinkan akses data sensor tubuh (detak jantung; saturasi oksigen; dan sebagainya)
+android.permission.boot_tvshop_service,Menjalankan layanan belanja TV saat booting; izin kustom
+android.permission.BRICK,Dapat menonaktifkan ponsel; izin berisiko tinggi yang dapat membuat perangkat tidak dapat digunakan; hanya tersedia untuk tanda tangan sistem
+android.permission.BROADCAST_PACKAGE_REMOVED,Memicu siaran saat aplikasi dihapus
+android.permission.BROADCAST_SMS,Memicu siaran saat menerima SMS
+android.permission.BROADCAST_STICKY,Mengizinkan aplikasi mengirim siaran melekat (sticky)
+android.permission.BROADCAST_WAP_PUSH,Memicu siaran setelah layanan WAP PUSH menerima pesan
+android.permission.CALL_PHONE,Mengizinkan aplikasi memulai panggilan telepon tanpa melalui antarmuka pengguna panggilan
+android.permission.CALL_PRIVILEGED,Mengizinkan aplikasi menelepon dan menggantikan antarmuka dialer sistem; izin tanda tangan sistem
+android.permission.CAMERA,Mengizinkan aplikasi mengakses kamera untuk memotret
+android.permission.CELL_PHONE_MASTER_EX,Izin lanjutan untuk aplikasi pengoptimal ponsel
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,Mengubah status aktif komponen aplikasi; izin tanda tangan sistem
+android.permission.CHANGE_CONFIGURATION,Mengizinkan aplikasi saat ini mengubah konfigurasi sistem; misalnya mode lokasi
+android.permission.CHANGE_NETWORK_STATE,Mengizinkan aplikasi mengubah status koneksi jaringan
+android.permission.CHANGE_WIFI_MULTICAST_STATE,Mengubah status multicast WiFi
+android.permission.CHANGE_WIFI_STATE,Mengizinkan aplikasi mengubah status koneksi WiFi
+android.permission.CLEAR_APP_CACHE,Menghapus cache aplikasi
+android.permission.CLEAR_APP_USER_DATA,Menghapus data pengguna aplikasi
+android.permission.CONNECTIVITY_INTERNAL,Mengakses antarmuka internal tingkat rendah koneksi jaringan; izin tanda tangan sistem
+android.permission.CONTROL_LOCATION_UPDATES,Mengizinkan mengubah status pembaruan informasi lokasi jaringan seluler
+android.permission.CWJ_GROUP,Mengizinkan grup akun CWJ mengakses informasi tingkat rendah
+android.permission.DELETE_CACHE_FILES,Mengizinkan aplikasi menghapus berkas cache
+android.permission.DELETE_PACKAGES,Mengizinkan aplikasi menghapus aplikasi lain
+android.permission.DEVICE_POWER,Mengakses manajemen daya tingkat rendah; izin tanda tangan sistem
+android.permission.DIAGNOSTIC,Mengizinkan aplikasi membaca dan menulis sumber daya diagnostik
+android.permission.DISABLE_KEYGUARD,Mengizinkan aplikasi menonaktifkan kunci layar (keyguard)
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,Mengunduh berkas di latar belakang tanpa menampilkan notifikasi; izin tanda tangan sistem
+android.permission.DUMP,Mendapatkan informasi debug dump sistem; izin tanda tangan sistem
+android.permission.EXPAND_STATUS_BAR,Mengizinkan aplikasi membuka atau menutup bilah status
+android.permission.FACTORY_TEST,Mengizinkan menjalankan mode pengujian pabrik; izin tanda tangan sistem
+android.permission.FILTER_EVENTS,Memfilter peristiwa masukan sistem; izin tanda tangan sistem
+android.permission.FLASHLIGHT,Mengizinkan aplikasi mengakses lampu kilat
+android.permission.FORCE_BACK,Memaksa memicu tombol kembali; terlepas dari apakah Activity berada di lapisan teratas
+android.permission.FORCE_STOP_PACKAGES,Memaksa menghentikan paket aplikasi lain; izin tanda tangan sistem
+android.permission.FORCESTOPPACKAGES,Memaksa menghentikan paket aplikasi; izin tanda tangan sistem (alias FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,Mengizinkan aplikasi menjalankan layanan latar depan
+android.permission.FOREGROUND_SERVICE_CAMERA,Layanan latar depan jenis kamera; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,Layanan latar depan jenis lokasi; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Layanan latar depan jenis pemutaran media; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,Layanan latar depan jenis mikrofon; Android 12+
+android.permission.GET_ACCOUNTS,Mengizinkan aplikasi mengakses daftar akun
+android.permission.GET_PACKAGE_SIZE,Mendapatkan ukuran penyimpanan yang digunakan aplikasi
+android.permission.GET_TASKS,Mengizinkan aplikasi mendapatkan informasi tugas yang sedang atau terakhir berjalan (sudah tidak digunakan lagi)
+android.permission.GLOBAL_SEARCH,Mengizinkan aplikasi menggunakan fungsi pencarian global
+android.permission.HARDWARE_TEST,Mengakses perangkat bantu perangkat keras untuk pengujian perangkat keras
+android.permission.INJECT_EVENTS,Menyuntikkan peristiwa masukan tingkat rendah seperti tombol dan trackball; izin tanda tangan sistem
+android.permission.INSTALL_LOCATION_PROVIDER,Memasang penyedia lokasi; izin tanda tangan sistem
+android.permission.INSTALL_PACKAGES,Mengizinkan aplikasi memasang aplikasi lain
+android.permission.INTERACT_ACROSS_USERS,Interaksi lintas ruang pengguna; izin sistem terbatas
+android.permission.INTERACT_ACROSS_USERS_FULL,Izin interaksi lintas pengguna penuh; izin tanda tangan sistem
+android.permission.INTERNAL_SYSTEM_WINDOW,Membuka jendela internal sistem; tidak tersedia untuk aplikasi pihak ketiga
+android.permission.INTERNET,Mengizinkan aplikasi mengakses koneksi jaringan
+android.permission.KILL_BACKGROUND_PROCESSES,Mengizinkan aplikasi mengakhiri proses latar belakang
+android.permission.MANAGE_ACCOUNTS,Mengizinkan aplikasi mengelola daftar akun
+android.permission.MANAGE_APP_TOKENS,Mengelola pembuatan dan penghancuran serta tingkat sumbu Z jendela; hanya untuk sistem
+android.permission.MANAGE_DOCUMENTS,Mengakses penyedia dokumen dan mengelola berkas dokumen
+android.permission.MANAGE_EXTERNAL_STORAGE,Izin mengelola akses semua berkas; izin khusus Android 11+
+android.permission.MANAGE_MEDIA,Mengelola berkas media; Android 12+
+android.permission.MANAGE_USERS,Mengelola mode multi-pengguna; izin tanda tangan sistem
+android.permission.MASTER_CLEAR,Melakukan format lunak dan menghapus informasi konfigurasi sistem; izin tanda tangan sistem
+android.permission.MIPUSH_RECEIVE,Izin penerimaan SDK sisi klien untuk layanan push Xiaomi
+android.permission.MODIFY_AUDIO_SETTINGS,Mengubah informasi pengaturan suara sistem
+android.permission.MODIFY_NETWORK_ACCOUNTING,Mengubah informasi akuntansi statistik lalu lintas jaringan; izin tanda tangan sistem
+android.permission.MODIFY_PHONE_STATE,Mengubah status telepon seperti mode pesawat; izin tanda tangan sistem
+android.permission.MOUNT_FORMAT_FILESYSTEMS,Memformat sistem berkas yang dapat dipindahkan seperti memformat kartu SD
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,Mengizinkan aplikasi memasang dan melepas sistem berkas eksternal
+android.permission.MTWEAK_FORUM,Mengizinkan penggunaan izin komunitas mTweak
+android.permission.MTWEAK_USER,Mengizinkan pengguna mTweak mengakses izin sistem tingkat lanjut
+android.permission.NEARBY_WIFI_DEVICES,Memindai perangkat WiFi di sekitar; Android 13+; tidak memerlukan izin lokasi
+android.permission.NFC,Mengizinkan aplikasi melakukan operasi komunikasi jarak dekat NFC
+android.permission.PACKAGE_USAGE_STATS,Mengizinkan membaca statistik penggunaan aplikasi dan catatan berjalan di latar depan; izin khusus
+android.permission.PERSISTENT_ACTIVITY,Membuat Activity yang menetap permanen; API ini telah ditandai tidak digunakan lagi
+android.permission.POST_NOTIFICATIONS,Mengizinkan aplikasi mengirim notifikasi; izin saat dijalankan Android 13+
+android.permission.PROCESS_OUTGOING_CALLS,Memantau; mengubah; atau mencegat panggilan keluar
+android.permission.QUERY_ALL_PACKAGES,Mengizinkan menanyakan nama paket semua aplikasi yang terpasang di perangkat; Android 11+
+android.permission.READ_APP_BADGE,Membaca informasi lencana (badge) aplikasi
+android.permission.READ_BASIC_PHONE_STATE,Membaca informasi status telepon dasar; izin status telepon ringan
+android.permission.READ_CALENDAR,Mengizinkan aplikasi membaca data kalender pengguna
+android.permission.READ_CALL_LOG,Mengizinkan aplikasi membaca riwayat panggilan
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,Membaca konten papan klip di latar belakang; ada pembatasan pada sistem versi tinggi
+android.permission.READ_CONTACTS,Mengizinkan aplikasi membaca data kontak pengguna
+android.permission.READ_EXTERNAL_STORAGE,Mengizinkan aplikasi membaca penyimpanan eksternal
+android.permission.READ_FRAME_BUFFER,Membaca buffer frame untuk tangkapan layar tingkat rendah; izin tanda tangan sistem
+android.permission.READ_INPUT_STATE,Membaca status masukan tombol; hanya untuk sistem
+android.permission.READ_LOGS,Membaca log sistem tingkat rendah; izin tanda tangan sistem
+android.permission.READ_MEDIA_AUDIO,Mengizinkan akses berkas media audio; izin saat dijalankan Android 13+
+android.permission.READ_MEDIA_IMAGES,Mengizinkan akses berkas media gambar dan foto; izin saat dijalankan Android 13+
+android.permission.READ_MEDIA_VIDEO,Mengizinkan akses berkas media video; izin saat dijalankan Android 13+
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,Mengakses gambar dan video yang dipilih sebagian oleh pengguna; izin pemilih foto Android 14+
+android.permission.READ_NETWORK_USAGE_HISTORY,Membaca riwayat penggunaan lalu lintas jaringan; izin tanda tangan sistem
+android.permission.READ_OWNER_DATA,Membaca data akun pemilik perangkat; izin tanda tangan sistem
+android.permission.READ_PHONE_NUMBERS,Mengizinkan membaca nomor telepon perangkat ini; izin saat dijalankan Android 11+
+android.permission.READ_PHONE_STATE,Mengizinkan aplikasi mengakses status telepon
+android.permission.READ_PROFILE,Mengizinkan aplikasi membaca data profil pribadi pengguna
+android.permission.READ_SECURE_SETTINGS,Membaca item pengaturan keamanan sistem; izin tanda tangan sistem
+android.permission.READ_SETTINGS,Membaca pengaturan sistem biasa; sudah tidak digunakan lagi
+android.permission.READ_SMS,Mengizinkan aplikasi membaca konten SMS
+android.permission.READ_SYNC_SETTINGS,Membaca pengaturan sinkronisasi online Google
+android.permission.READ_SYNC_STATS,Membaca statistik status sinkronisasi online Google
+android.permission.REAL_GET_TASKS,Mendapatkan informasi semua tugas yang benar-benar berjalan; izin tanda tangan sistem
+android.permission.REBOOT,Mengizinkan aplikasi memulai ulang perangkat; izin tanda tangan sistem
+android.permission.RECEIVE_BOOT_COMPLETED,Mengizinkan aplikasi menerima siaran selesainya booting sistem
+android.permission.RECEIVE_MMS,Mengizinkan aplikasi menerima MMS
+android.permission.RECEIVE_SMS,Mengizinkan aplikasi menerima SMS
+android.permission.RECEIVE_USER_PRESENT,Menerima siaran saat pengguna membuka kunci layar
+android.permission.RECEIVE_WAP_PUSH,Menerima pesan push WAP PUSH
+android.permission.RECORD_AUDIO,Mengizinkan aplikasi merekam audio
+android.permission.REORDER_TASKS,Mengurutkan ulang tatanan sumbu Z tugas sistem
+android.permission.REQUEST_DELETE_PACKAGES,Meminta untuk menghapus paket aplikasi
+android.permission.REQUEST_INSTALL_PACKAGES,Mengizinkan aplikasi meminta izin pemasangan paket
+android.permission.RESTART_PACKAGES,Mengizinkan aplikasi memulai ulang aplikasi lain (sudah tidak digunakan lagi)
+android.permission.RUN_INSTRUMENTATION,Menjalankan komponen pengujian Instrumentation; izin tanda tangan sistem
+android.permission.SCHEDULE_EXACT_ALARM,Aplikasi menggunakan alarm presisi; memerlukan otorisasi pengguna
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,Menerima intent siaran selesainya unduhan
+android.permission.SEND_RESPOND_VIA_MESSAGE,Mengizinkan membalas panggilan masuk melalui SMS saat ada panggilan
+android.permission.SEND_SMS,Mengizinkan aplikasi mengirim SMS
+android.permission.SET_ACTIVITY_WATCHER,Menyetel pengamat Activity; sering digunakan untuk pengujian monkey
+android.permission.SET_ALWAYS_FINISH,Menyetel apakah aplikasi langsung keluar saat di latar belakang
+android.permission.SET_ANIMATION_SCALE,Menyetel skala animasi global
+android.permission.SET_DEBUG_APP,Menandai aplikasi debug; sering digunakan untuk pengembangan dan debugging
+android.permission.SET_ORIENTATION,Memaksa menyetel orientasi layar; tidak tersedia untuk aplikasi pihak ketiga biasa
+android.permission.SET_PREFERRED_APPLICATIONS,Menyetel parameter aplikasi default; API ini sudah tidak berlaku
+android.permission.SET_PROCESS_LIMIT,Menyetel batas jumlah maksimum proses sistem
+android.permission.SET_TIME,Mengubah waktu sistem; izin tanda tangan sistem
+android.permission.SET_TIME_ZONE,Mengubah zona waktu sistem
+android.permission.SET_WALLPAPER,Mengizinkan aplikasi menyetel wallpaper
+android.permission.SET_WALLPAPER_HINTS,Menyetel parameter saran tampilan wallpaper
+android.permission.SIGNAL_PERSISTENT_PROCESSES,Mengirim sinyal sistem ke proses yang menetap
+android.permission.STATUS_BAR,Mengontrol membuka; menutup; dan menonaktifkan bilah status; izin tanda tangan sistem
+android.permission.SUBSCRIBED_FEEDS_READ,Mengakses basis data informasi langganan
+android.permission.SUBSCRIBED_FEEDS_WRITE,Menulis atau mengubah basis data informasi langganan
+android.permission.SYSTEM_ALERT_WINDOW,Mengizinkan aplikasi menampilkan jendela sistem
+android.permission.SYSTEM_OVERLAY_WINDOW,Izin menampilkan jendela melayang tingkat sistem; izin tanda tangan sistem
+android.permission.UPDATE_APP_OPS_STATS,Memperbarui data statistik operasi aplikasi; izin tanda tangan sistem
+android.permission.UPDATE_DEVICE_STATS,Memperbarui data statistik status perangkat
+android.permission.USE_BIOMETRIC,Memanggil perangkat keras biometrik; mendukung sidik jari dan pengenalan wajah
+android.permission.USE_CREDENTIALS,Mengizinkan aplikasi meminta token autentikasi
+android.permission.USE_EXACT_ALARM,Menggunakan alarm presisi; tidak memerlukan konfirmasi popup pengguna; target SDK 31+
+android.permission.USE_FINGERPRINT,Menggunakan perangkat keras sidik jari (sudah tidak digunakan lagi; disarankan USE_BIOMETRIC)
+android.permission.USE_SIP,Mengizinkan aplikasi menggunakan layanan panggilan video SIP
+android.permission.VIBRATE,Mengizinkan aplikasi mengakses vibrator
+android.permission.WAKE_LOCK,Mengizinkan aplikasi menggunakan WakeLocks dari PowerManager untuk menjaga proses tetap berjalan saat perangkat tidur
+android.permission.WRITE_APN_SETTINGS,Menulis pengaturan titik akses GPRS (APN); izin tanda tangan sistem
+android.permission.WRITE_CALENDAR,Mengizinkan aplikasi menulis data kalender
+android.permission.WRITE_CALL_LOG,Mengizinkan aplikasi menulis riwayat panggilan
+android.permission.WRITE_CONTACTS,Mengizinkan aplikasi menulis data kontak pengguna
+android.permission.WRITE_EXTERNAL_STORAGE,Mengizinkan aplikasi menulis ke penyimpanan eksternal
+android.permission.WRITE_GSERVICES,Menulis data konfigurasi layanan Google Map
+android.permission.WRITE_MEDIA_STORAGE,Mengubah data repositori penyimpanan media; izin tanda tangan sistem
+android.permission.WRITE_OWNER_DATA,Menulis data akun pemilik perangkat; izin tanda tangan sistem
+android.permission.WRITE_SECURE_SETTINGS,Mengizinkan aplikasi membaca atau menulis pengaturan sistem yang aman
+android.permission.WRITE_SETTINGS,Mengizinkan aplikasi membaca atau menulis pengaturan sistem
+android.permission.WRITE_SMS,Mengizinkan aplikasi menulis SMS
+android.permission.WRITE_SYNC_SETTINGS,Mengizinkan mengubah pengaturan sinkronisasi online Google
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,Izin manajemen layanan HeartService perangkat ZTE; izin kustom dari produsen ZTE
+cn.nubia.launcher.permission.READ_SETTINGS,Launcher Nubia membaca konfigurasi launcher
+cn.nubia.launcher.permission.WRITE_SETTINGS,Launcher Nubia mengubah konfigurasi launcher
+com.actionlauncher.playstore.permission.READ_SETTINGS,Izin launcher ActionLauncher membaca konfigurasi
+com.aliyun.permission.PCM_ACCESS,Izin akses modul PCM Alibaba Cloud
+com.aliyun.permission.TYID_MGR_SERVICE,Izin akses layanan manajemen TYID Alibaba Cloud
+com.aliyun.permission.TYID_SERVICE,Izin akses layanan TYID Alibaba Cloud
+com.anddoes.launcher.permission.READ_SETTINGS,Izin launcher AndDoes membaca konfigurasi launcher
+com.anddoes.launcher.permission.UPDATE_COUNT,Launcher AndDoes memperbarui jumlah lencana
+com.anddoes.launcher.permission.WRITE_SETTINGS,Launcher AndDoes mengubah konfigurasi launcher
+com.android.alarm.permission.SET_ALARM,Menyetel pengingat alarm
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,Membaca bookmark dan riwayat browser
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,Menulis riwayat atau bookmark browser
+com.android.launcher.permission.INSTALL_SHORTCUT,Membuat pintasan aplikasi di launcher
+com.android.launcher.permission.READ_SETTINGS,Launcher sistem membaca pengaturan konfigurasi launcher
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Menghapus pintasan yang sudah dibuat di launcher
+com.android.launcher.permission.WRITE_SETTINGS,Launcher sistem mengubah pengaturan konfigurasi launcher
+com.android.launcher2.permission.READ_SETTINGS,Launcher2 membaca pengaturan konfigurasi
+com.android.launcher2.permission.WRITE_SETTINGS,Launcher2 mengubah pengaturan konfigurasi
+com.android.launcher3.permission.READ_SETTINGS,Launcher3 membaca pengaturan konfigurasi
+com.android.launcher3.permission.WRITE_SETTINGS,Launcher3 mengubah pengaturan konfigurasi
+com.android.permission.GET_INSTALLED_APPS,Mendapatkan informasi daftar aplikasi yang terpasang
+com.android.providers.tv.permission.READ_EPG_DATA,Membaca data panduan program EPG televisi
+com.android.providers.tv.permission.WRITE_EPG_DATA,Menulis data panduan program EPG televisi
+com.android.vending.BILLING,Mengizinkan aplikasi menggunakan layanan penagihan Google Play
+com.android.vending.CHECK_LICENSE,Izin verifikasi lisensi aplikasi Google Play
+com.android.voicemail.permission.ADD_VOICEMAIL,Mengizinkan aplikasi menambahkan pesan suara ke sistem
+com.audiocn.karaoke.micmanager.provider,Izin akses penyedia konten layanan manajemen mikrofon Changba
+com.bbk.launcher2.permission.READ_SETTINGS,Launcher lama BBK vivo membaca konfigurasi
+com.bbk.launcher2.permission.WRITE_SETTINGS,Launcher lama BBK vivo mengubah konfigurasi
+com.chaozh.iReader.permission.C2D_MESSAGE,Izin pesan push C2D iReader (Zhangyue)
+com.chinamobile.middleware.auth.contentprovider.READ,Izin membaca data autentikasi middleware China Mobile
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,Izin akses layanan manajemen akun CIBN TV Internet
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,Izin launcher CyanogenMod Trebuchet membaca konfigurasi
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Izin perlindungan receiver siaran dinamis yang tidak diekspor ddm.iptools
+com.fede.launcher.permission.READ_SETTINGS,Launcher Fede membaca konfigurasi launcher
+com.fede.launcher.permission.WRITE_SETTINGS,Launcher Fede mengubah konfigurasi launcher
+com.gau.go.launcherex.permission.READ_SETTINGS,Launcher GO EX membaca konfigurasi launcher
+com.gau.go.launcherex.permission.WRITE_SETTINGS,Launcher GO EX mengubah konfigurasi launcher
+com.google.android.c2dm.permission.RECEIVE,Izin penerimaan pesan push cloud C2DM Google
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Google Play mengikat layanan pelacakan sumber pemasangan
+com.google.android.gms.permission.AD_ID,Mendapatkan pengenal iklan; Android 13+
+com.google.android.gms.permission.CAR_FUEL,Mendapatkan informasi bahan bakar kendaraan
+com.google.android.gms.permission.CAR_SPEED,Mendapatkan informasi kecepatan kendaraan
+com.google.android.launcher.permission.READ_SETTINGS,Izin launcher bawaan Google membaca konfigurasi
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,Izin pengiriman pesan push HeyTap OPPO
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Izin membaca informasi notifikasi push Honor
+com.htc.launcher.permission.READ_SETTINGS,Launcher HTC membaca konfigurasi
+com.htc.launcher.permission.UPDATE_SHORTCUT,Launcher HTC memperbarui pintasan
+com.htc.launcher.permission.WRITE_SETTINGS,Launcher HTC mengubah konfigurasi launcher
+com.huawei.android.launcher.permission.CHANGE_BADGE,Izin launcher Huawei mengubah lencana aplikasi
+com.huawei.android.launcher.permission.READ_SETTINGS,Launcher Huawei membaca konfigurasi launcher
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Launcher Huawei mengubah konfigurasi launcher
+com.huawei.appmarket.provider.readPermission,Izin baca penyedia konten AppGallery Huawei
+com.huawei.hwid.permission.ACCESS,Izin akses layanan akun Huawei HMS
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,Izin akses interaksi bisnis agen AI KTCP
+com.ktcp.launcher.PREF_PROVIDER,Izin akses penyedia konten konfigurasi launcher KTCP
+com.ktcp.svideo.provider,Izin akses penyedia konten video pendek KTCP
+com.ktcp.svideo.WebView,Izin akses komponen WebView video pendek KTCP
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,Izin akses penyedia konten ruang privat LBE
+com.lbe.security.permission.LBESEC_PROVIDER,Izin akses penyedia konten keamanan LBE Security Master
+com.lenovo.launcher.permission.READ_SETTINGS,Launcher Lenovo membaca konfigurasi launcher
+com.lenovo.launcher.permission.WRITE_SETTINGS,Launcher Lenovo mengubah konfigurasi launcher
+com.majeur.launcher.permission.UPDATE_BADGE,Launcher Majeur memperbarui lencana
+com.meizu.safe.permission.OPERATE_PUSH,Izin push Meizu
+com.mitv.permission.QUERY_DEVICE_INFO,Izin TV Xiaomi menanyakan informasi perangkat
+com.mitv.tvhome.permission.MANAGE_MEDIA,Izin launcher TV Xiaomi mengelola sumber daya media
+com.mstar.android.permissionn.ACCESS_TV_DATA,Izin platform chip Mstar membaca data televisi
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Izin perlindungan receiver siaran dinamis yang tidak diekspor tvbox0.osdX
+com.nd.android.launcher.permission.READ_SETTINGS,Launcher ND membaca konfigurasi launcher
+com.nd.android.launcher.permission.WRITE_SETTINGS,Launcher ND mengubah konfigurasi launcher
+com.oppo.launcher.permission.READ_SETTINGS,Launcher OPPO membaca konfigurasi launcher
+com.oppo.launcher.permission.WRITE_SETTINGS,Launcher OPPO mengubah konfigurasi launcher
+com.qihoo.browser.permission.CLOUD_SERVICE,Izin akses layanan cloud browser 360
+com.qihoo360.home.permission.READ_SETTINGS,Launcher ponsel 360 membaca konfigurasi launcher
+com.qihoo360.home.permission.WRITE_SETTINGS,Launcher ponsel 360 mengubah konfigurasi launcher
+com.qihoo360.launcher.permission.READ_SETTINGS,Launcher 360 membaca pengaturan konfigurasi launcher
+com.qihoo360.launcher.permission.WRITE_SETTINGS,Launcher 360 mengubah pengaturan konfigurasi launcher
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,Izin eksternal QQ membaca data cache
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,Izin eksternal QQ menulis data cache
+com.qq.AppService.permission.out.IPC_SERVICE,Izin komunikasi eksternal IPC lintas proses AppService QQ
+com.qq.superuser.READ_PERMISSION,Izin baca pengguna super QQ
+com.sec.android.app.twlauncher.READ_SETTINGS,Launcher TouchWiz Samsung membaca konfigurasi launcher
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Launcher TouchWiz Samsung mengubah konfigurasi launcher
+com.sec.android.provider.badge.permission.READ,Samsung membaca data lencana aplikasi
+com.sec.android.provider.badge.permission.WRITE,Samsung mengubah data lencana aplikasi
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Izin TV Sony membaca informasi varian model perangkat
+com.sonyericsson.home.permission.BROADCAST_BADGE,Siaran pembaruan lencana Sony Ericsson
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Ponsel Sony menulis data lencana
+com.stv.permission.SETTING_ADAPTER,Izin akses adaptor pengaturan set-top box STV
+com.taobao.statistic.permission.DEVICE_STATE,Izin modul statistik Taobao membaca status perangkat
+com.tencent.android.qqdownloader.component_security,Izin keamanan komponen Toko Aplikasi Tencent
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Izin Toko Aplikasi Tencent memproses pesan push
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Izin akses penyedia konten push Toko Aplikasi Tencent
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Izin siaran diagnostik TDOS Toko Aplikasi Tencent
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Izin pengumpulan statistik TMF Toko Aplikasi Tencent
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Izin Toko Aplikasi Tencent menerima pesan push XG
+com.tencent.android.qqdownloader.theme.permission,Izin akses terkait tema Toko Aplikasi Tencent
+com.tencent.android.qqdownloader.vfs.broadcast,Izin siaran sistem berkas virtual Toko Aplikasi Tencent
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Izin siaran acara asisten Toko Aplikasi Tencent
+com.tencent.permission.VIRUS_SCAN,Izin pemindaian virus Tencent Security
+com.tencent.qqmusictv.playerservice,Izin akses layanan pemutaran QQ Music versi TV
+com.ut.permission.DEVICE_STATE,Izin komponen UT membaca status perangkat
+com.vivo.notification.permission.BADGE,Izin vivo mengubah lencana aplikasi
+com.vivo.notification.permission.BADGE_ICON,vivo mengubah ikon lencana aplikasi
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Izin akses internal layanan push Xiaomi
+com.xiaomi.permission.AUTH_THIRDPAY,Izin autentikasi pembayaran pihak ketiga Xiaomi
+com.youku.passport.SHARE_ACCOUNT,Izin akses berbagi akun Youku
+com.yunos.cloudapp.permission.SERVER_RECEIVER,Izin penerimaan siaran sisi server aplikasi cloud Yunos
+com.yunos.datacenter.permission.READ,Izin pusat data Yunos membaca data
+com.yunos.datacenter.permission.SYSTEM,Izin akses tingkat sistem pusat data Yunos
+com.yunos.datacenter.permission.WRITE,Izin pusat data Yunos menulis data
+com.yunos.tv.permission.homeshell.provider,Izin akses penyedia konten homeshell launcher TV Yunos
+com.yunos.tv.permission.InterDeviceCommunicatorService,Izin layanan komunikasi lintas perangkat TV Yunos
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,Izin layanan peluncuran multiscreen film dan TV Yunos
+com.yunos.tvtaobao.yunosuuid.getuuid,Izin TV Taobao YunOS mendapatkan pengenal UUID perangkat
+disabled_android.permission.READ_PHONE_STATE,Menandai izin READ_PHONE_STATE membaca status telepon yang dinonaktifkan; bukan izin asli sistem; digunakan sebagai penanda saat penguraian APK
+droidlogic.permission.SYSTEM_CONTROL,Izin kontrol sistem platform chip Amlogic DroidLogic
+home.solo.launcher.free.permission.READ_SETTINGS,Izin launcher Solo membaca konfigurasi launcher
+oicq.wlogin_sdk.permission.WloginProvider.READ,Izin SDK login QQ membaca data akun
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,Izin SDK login QQ menulis data akun
+org.adw.launcher.permission.READ_SETTINGS,Izin launcher ADW membaca konfigurasi launcher
+org.adw.launcher.permission.WRITE_SETTINGS,Izin launcher ADW mengubah konfigurasi launcher
+org.adwfreak.launcher.permission.READ_SETTINGS,Izin launcher ADW Freak membaca konfigurasi launcher
+org.adwfreak.launcher.permission.WRITE_SETTINGS,Izin launcher ADW Freak mengubah konfigurasi launcher

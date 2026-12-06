@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,Đọc toàn bộ dữ liệu lịch sử tải xuống; quyền ký hệ thống
+android.permission.ACCESS_BACKGROUND_LOCATION,Cho phép ứng dụng liên tục lấy thông tin vị trí ở chế độ nền; quyền thời gian chạy trên Android 10+
+android.permission.ACCESS_CACHE_FILESYSTEM,Truy cập hệ thống tập tin bộ nhớ đệm; quyền ký hệ thống
+android.permission.ACCESS_CHECKIN_PROPERTIES,Quyền đọc hoặc ghi bảng thuộc tính cơ sở dữ liệu check-in đăng ký
+android.permission.ACCESS_COARSE_LOCATION,Cho phép ứng dụng lấy vị trí tương đối thông qua WiFi hoặc trạm thu phát di động
+android.permission.ACCESS_DOWNLOAD_MANAGER,Truy cập trình quản lý tải xuống của hệ thống
+android.permission.ACCESS_FINE_LOCATION,Cho phép ứng dụng lấy vị trí chính xác thông qua GPS
+android.permission.ACCESS_GPS,Truy cập mô-đun định vị GPS; API cũ đã bị ngừng hỗ trợ
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,Cho phép ứng dụng truy cập các lệnh cung cấp vị trí bổ sung
+android.permission.ACCESS_MEDIA_LOCATION,Cho phép đọc thông tin vị trí địa lý nhúng trong ảnh; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,Cho phép ứng dụng tạo vị trí giả lập để phục vụ kiểm thử
+android.permission.ACCESS_MTK_MMHW,Quyền truy cập phần cứng đa phương tiện MediaTek
+android.permission.ACCESS_NETWORK_STATE,Cho phép ứng dụng lấy trạng thái thông tin mạng
+android.permission.ACCESS_NOTIFICATION_POLICY,Truy cập cài đặt chính sách chế độ Không làm phiền của thông báo
+android.permission.ACCESS_SUPERUSER,Lấy quyền truy cập siêu người dùng root
+android.permission.ACCESS_SURFACE_FLINGER,Hỗ trợ hiển thị đồ họa tầng thấp; dùng cho trò chơi; xem trước camera; chụp màn hình tầng thấp; chỉ ứng dụng ký hệ thống mới dùng được
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,Truy cập nhà cung cấp nội dung đồng hồ thời tiết
+android.permission.ACCESS_WIFI_STATE,Cho phép ứng dụng truy cập thông tin trạng thái mạng WiFi
+android.permission.ACCOUNT_MANAGER,Lấy thông tin xác thực tài khoản; chủ yếu là thông tin tài khoản GMail; chỉ tiến trình cấp hệ thống mới dùng được
+android.permission.ACTIVITY_RECOGNITION,Cho phép nhận dạng hoạt động thể chất của người dùng; dữ liệu vận động như đếm bước chân; quyền thời gian chạy trên Android 10+
+android.permission.ALARM_LOCK,Khóa báo thức; duy trì dịch vụ báo thức hoạt động; đã bị ngừng hỗ trợ
+android.permission.ANSWER_PHONE_CALLS,Cho phép ứng dụng trả lời cuộc gọi đến; quyền thời gian chạy trên Android 8.0+
+android.permission.AUTHENTICATE_ACCOUNTS,Cho phép ứng dụng truy cập thông tin liên quan đến quản lý tài khoản thông qua phương thức xác thực tài khoản
+android.permission.BATTERY_STATS,Lấy thông tin thống kê dung lượng pin; chỉ ứng dụng ký hệ thống mới dùng được
+android.permission.BIND_ACCESSIBILITY_SERVICE,Quyền dịch vụ trợ năng; có thể mô phỏng thao tác nhấn; đọc nội dung màn hình; quyền đặc biệt nguy hiểm cao
+android.permission.BIND_APPWIDGET,Cho phép ứng dụng báo dịch vụ appWidget truy cập cơ sở dữ liệu tiện ích nhỏ; chỉ hệ thống sử dụng
+android.permission.BIND_DEVICE_ADMIN,Yêu cầu bộ nhận receiver quản trị viên hệ thống; chỉ hệ thống sử dụng
+android.permission.BIND_INPUT_METHOD,Yêu cầu dịch vụ InputMethodService bàn phím nhập liệu; chỉ hệ thống sử dụng
+android.permission.BIND_NFC_SERVICE,Liên kết dịch vụ mô phỏng thẻ NFC; chỉ hệ thống mới dùng được
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,Lắng nghe và đọc nội dung thông báo của hệ thống; quyền đặc biệt
+android.permission.BIND_PRINT_SERVICE,Liên kết dịch vụ in; chỉ hệ thống mới dùng được
+android.permission.BIND_QUICK_SETTINGS_TILE,Liên kết dịch vụ ô gạch cài đặt nhanh; chỉ hệ thống mới dùng được
+android.permission.BIND_REMOTEVIEWS,Yêu cầu thông qua dịch vụ RemoteViewsService; chỉ hệ thống sử dụng
+android.permission.BIND_SCREENING_SERVICE,Liên kết dịch vụ chặn và lọc cuộc gọi đến; chỉ hệ thống mới dùng được
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,Liên kết dịch vụ kết nối cuộc gọi viễn thông; chỉ hệ thống mới dùng được
+android.permission.BIND_VOICE_INTERACTION,Liên kết dịch vụ tương tác bằng giọng nói; chỉ hệ thống mới dùng được
+android.permission.BIND_WALLPAPER,Yêu cầu thông qua dịch vụ hình nền WallpaperService; chỉ hệ thống sử dụng
+android.permission.BLUETOOTH,Cho phép ứng dụng kết nối với thiết bị Bluetooth đã ghép đôi
+android.permission.BLUETOOTH_ADMIN,Cho phép ứng dụng phát hiện và ghép đôi thiết bị Bluetooth
+android.permission.BLUETOOTH_ADVERTISE,Bật quảng bá Bluetooth để được phát hiện; Android 12+
+android.permission.BLUETOOTH_CONNECT,Kết nối Bluetooth với thiết bị đã ghép đôi; Android 12+
+android.permission.BLUETOOTH_SCAN,Quyền quét thiết bị Bluetooth; trên Android 12+ thay thế BLUETOOTH_ADMIN cũ
+android.permission.BODY_SENSORS,Cho phép truy cập dữ liệu cảm biến cơ thể (nhịp tim; nồng độ oxy trong máu; v.v.)
+android.permission.boot_tvshop_service,Khởi động dịch vụ mua sắm TV khi khởi động máy; quyền tùy chỉnh
+android.permission.BRICK,Có thể vô hiệu hóa điện thoại; quyền nguy hiểm cao; có thể làm thiết bị hỏng hoàn toàn; chỉ ký hệ thống mới dùng được
+android.permission.BROADCAST_PACKAGE_REMOVED,Phát broadcast khi ứng dụng bị gỡ bỏ
+android.permission.BROADCAST_SMS,Phát broadcast khi nhận được tin nhắn SMS
+android.permission.BROADCAST_STICKY,Cho phép ứng dụng gửi broadcast dính (sticky)
+android.permission.BROADCAST_WAP_PUSH,Phát broadcast sau khi dịch vụ WAP PUSH nhận được tin nhắn
+android.permission.CALL_PHONE,Cho phép ứng dụng khởi tạo cuộc gọi mà không cần thông qua giao diện quay số
+android.permission.CALL_PRIVILEGED,Cho phép ứng dụng thực hiện cuộc gọi; thay thế giao diện trình quay số hệ thống; quyền ký hệ thống
+android.permission.CAMERA,Cho phép ứng dụng truy cập camera để chụp ảnh
+android.permission.CELL_PHONE_MASTER_EX,Quyền mở rộng của ứng dụng tối ưu điện thoại Cell Phone Master EX
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,Thay đổi trạng thái bật/tắt của thành phần ứng dụng; quyền ký hệ thống
+android.permission.CHANGE_CONFIGURATION,Cho phép ứng dụng hiện tại thay đổi cấu hình hệ thống; ví dụ chế độ định vị
+android.permission.CHANGE_NETWORK_STATE,Cho phép ứng dụng thay đổi trạng thái kết nối mạng
+android.permission.CHANGE_WIFI_MULTICAST_STATE,Thay đổi trạng thái multicast của WiFi
+android.permission.CHANGE_WIFI_STATE,Cho phép ứng dụng thay đổi trạng thái kết nối WiFi
+android.permission.CLEAR_APP_CACHE,Xóa bộ nhớ đệm của ứng dụng
+android.permission.CLEAR_APP_USER_DATA,Xóa dữ liệu người dùng của ứng dụng
+android.permission.CONNECTIVITY_INTERNAL,Truy cập giao diện tầng thấp nội bộ của kết nối mạng; quyền ký hệ thống
+android.permission.CONTROL_LOCATION_UPDATES,Cho phép thay đổi trạng thái cập nhật thông tin định vị của mạng di động
+android.permission.CWJ_GROUP,Cho phép nhóm tài khoản CWJ truy cập thông tin tầng thấp
+android.permission.DELETE_CACHE_FILES,Cho phép ứng dụng xóa tập tin bộ nhớ đệm
+android.permission.DELETE_PACKAGES,Cho phép ứng dụng gỡ bỏ ứng dụng
+android.permission.DEVICE_POWER,Truy cập quản lý nguồn tầng thấp; quyền ký hệ thống
+android.permission.DIAGNOSTIC,Cho phép ứng dụng đọc và ghi tài nguyên chẩn đoán
+android.permission.DISABLE_KEYGUARD,Cho phép ứng dụng vô hiệu hóa khóa bàn phím
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,Tải tập tin ở chế độ nền mà không hiển thị thông báo; quyền ký hệ thống
+android.permission.DUMP,Lấy thông tin gỡ lỗi dump của hệ thống; quyền ký hệ thống
+android.permission.EXPAND_STATUS_BAR,Cho phép ứng dụng mở rộng hoặc thu gọn thanh trạng thái
+android.permission.FACTORY_TEST,Cho phép chạy chế độ kiểm tra tại nhà máy; quyền ký hệ thống
+android.permission.FILTER_EVENTS,Lọc sự kiện nhập liệu của hệ thống; quyền ký hệ thống
+android.permission.FLASHLIGHT,Cho phép ứng dụng truy cập đèn flash
+android.permission.FORCE_BACK,Buộc kích hoạt phím quay lại; bất kể Activity có ở lớp trên cùng hay không
+android.permission.FORCE_STOP_PACKAGES,Buộc dừng gói ứng dụng khác; quyền ký hệ thống
+android.permission.FORCESTOPPACKAGES,Buộc dừng gói ứng dụng; quyền ký hệ thống (bí danh FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,Cho phép ứng dụng khởi động dịch vụ tiền cảnh
+android.permission.FOREGROUND_SERVICE_CAMERA,Dịch vụ tiền cảnh loại camera; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,Dịch vụ tiền cảnh loại vị trí; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Dịch vụ tiền cảnh loại phát đa phương tiện; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,Dịch vụ tiền cảnh loại micro; Android 12+
+android.permission.GET_ACCOUNTS,Cho phép ứng dụng truy cập danh sách tài khoản
+android.permission.GET_PACKAGE_SIZE,Lấy kích thước bộ nhớ mà ứng dụng chiếm dụng
+android.permission.GET_TASKS,Cho phép ứng dụng lấy thông tin tác vụ đang chạy hiện tại hoặc gần đây (đã bị ngừng hỗ trợ)
+android.permission.GLOBAL_SEARCH,Cho phép ứng dụng sử dụng chức năng tìm kiếm toàn cục
+android.permission.HARDWARE_TEST,Truy cập thiết bị hỗ trợ phần cứng; dùng để kiểm tra phần cứng
+android.permission.INJECT_EVENTS,Chèn sự kiện nhập liệu tầng thấp như phím bấm; bi xoay; quyền ký hệ thống
+android.permission.INSTALL_LOCATION_PROVIDER,Cài đặt nhà cung cấp dịch vụ định vị; quyền ký hệ thống
+android.permission.INSTALL_PACKAGES,Cho phép ứng dụng cài đặt ứng dụng
+android.permission.INTERACT_ACROSS_USERS,Tương tác xuyên không gian người dùng; quyền hệ thống bị hạn chế
+android.permission.INTERACT_ACROSS_USERS_FULL,Quyền tương tác xuyên người dùng đầy đủ; quyền ký hệ thống
+android.permission.INTERNAL_SYSTEM_WINDOW,Mở cửa sổ nội bộ của hệ thống; không mở cho ứng dụng bên thứ ba
+android.permission.INTERNET,Cho phép ứng dụng truy cập kết nối mạng
+android.permission.KILL_BACKGROUND_PROCESSES,Cho phép ứng dụng kết thúc tiến trình chạy nền
+android.permission.MANAGE_ACCOUNTS,Cho phép ứng dụng quản lý danh sách tài khoản
+android.permission.MANAGE_APP_TOKENS,Quản lý việc tạo; hủy cửa sổ; thứ tự lớp trục Z; chỉ hệ thống sử dụng
+android.permission.MANAGE_DOCUMENTS,Truy cập nhà cung cấp tài liệu; quản lý tập tin tài liệu
+android.permission.MANAGE_EXTERNAL_STORAGE,Quản lý quyền truy cập toàn bộ tập tin; quyền đặc biệt trên Android 11+
+android.permission.MANAGE_MEDIA,Quản lý tập tin đa phương tiện; Android 12+
+android.permission.MANAGE_USERS,Quản lý chế độ nhiều người dùng; quyền ký hệ thống
+android.permission.MASTER_CLEAR,Thực hiện định dạng mềm; xóa thông tin cấu hình hệ thống; quyền ký hệ thống
+android.permission.MIPUSH_RECEIVE,Quyền nhận của SDK phía Client dịch vụ đẩy Xiaomi
+android.permission.MODIFY_AUDIO_SETTINGS,Thay đổi thông tin cài đặt âm thanh của hệ thống
+android.permission.MODIFY_NETWORK_ACCOUNTING,Thay đổi thông tin ghi sổ thống kê lưu lượng mạng; quyền ký hệ thống
+android.permission.MODIFY_PHONE_STATE,Thay đổi trạng thái điện thoại; ví dụ chế độ máy bay; quyền ký hệ thống
+android.permission.MOUNT_FORMAT_FILESYSTEMS,Định dạng hệ thống tập tin di động; ví dụ định dạng thẻ SD
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,Cho phép ứng dụng gắn kết và ngắt kết nối hệ thống tập tin bên ngoài
+android.permission.MTWEAK_FORUM,Cho phép sử dụng quyền cộng đồng mTweak
+android.permission.MTWEAK_USER,Cho phép người dùng mTweak truy cập quyền hệ thống cao cấp
+android.permission.NEARBY_WIFI_DEVICES,Quét thiết bị WiFi gần đó; Android 13+; không cần quyền vị trí
+android.permission.NFC,Cho phép ứng dụng thực hiện thao tác giao tiếp tầm gần NFC
+android.permission.PACKAGE_USAGE_STATS,Cho phép đọc thống kê sử dụng ứng dụng; bản ghi chạy tiền cảnh; quyền đặc biệt
+android.permission.PERSISTENT_ACTIVITY,Tạo Activity thường trú vĩnh viễn; API này đã bị đánh dấu ngừng hỗ trợ
+android.permission.POST_NOTIFICATIONS,Cho phép ứng dụng gửi thông báo; quyền thời gian chạy trên Android 13+
+android.permission.PROCESS_OUTGOING_CALLS,Theo dõi; thay đổi hoặc chặn cuộc gọi ra
+android.permission.QUERY_ALL_PACKAGES,Cho phép truy vấn tên gói của toàn bộ ứng dụng đã cài đặt trên thiết bị; Android 11+
+android.permission.READ_APP_BADGE,Đọc thông tin huy hiệu (badge) của ứng dụng
+android.permission.READ_BASIC_PHONE_STATE,Đọc thông tin trạng thái điện thoại cơ bản; quyền trạng thái điện thoại gọn nhẹ
+android.permission.READ_CALENDAR,Cho phép ứng dụng đọc dữ liệu lịch của người dùng
+android.permission.READ_CALL_LOG,Cho phép ứng dụng đọc lịch sử cuộc gọi
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,Đọc nội dung bộ nhớ tạm ở chế độ nền; các phiên bản hệ thống cao có giới hạn
+android.permission.READ_CONTACTS,Cho phép ứng dụng đọc dữ liệu danh bạ của người dùng
+android.permission.READ_EXTERNAL_STORAGE,Cho phép ứng dụng đọc bộ nhớ ngoài
+android.permission.READ_FRAME_BUFFER,Đọc bộ đệm khung hình để chụp màn hình tầng thấp; quyền ký hệ thống
+android.permission.READ_INPUT_STATE,Đọc trạng thái nhập liệu phím bấm; chỉ hệ thống sử dụng
+android.permission.READ_LOGS,Đọc nhật ký tầng thấp của hệ thống; quyền ký hệ thống
+android.permission.READ_MEDIA_AUDIO,Cho phép truy cập tập tin đa phương tiện âm thanh; quyền thời gian chạy trên Android 13+
+android.permission.READ_MEDIA_IMAGES,Cho phép truy cập tập tin đa phương tiện hình ảnh và ảnh chụp; quyền thời gian chạy trên Android 13+
+android.permission.READ_MEDIA_VIDEO,Cho phép truy cập tập tin đa phương tiện video; quyền thời gian chạy trên Android 13+
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,Truy cập hình ảnh và video mà người dùng chọn một phần; quyền trình chọn ảnh trên Android 14+
+android.permission.READ_NETWORK_USAGE_HISTORY,Đọc lịch sử sử dụng lưu lượng mạng; quyền ký hệ thống
+android.permission.READ_OWNER_DATA,Đọc dữ liệu tài khoản chủ sở hữu thiết bị; quyền ký hệ thống
+android.permission.READ_PHONE_NUMBERS,Cho phép đọc số điện thoại của máy; quyền thời gian chạy trên Android 11+
+android.permission.READ_PHONE_STATE,Cho phép ứng dụng truy cập trạng thái điện thoại
+android.permission.READ_PROFILE,Cho phép ứng dụng đọc dữ liệu hồ sơ cá nhân của người dùng
+android.permission.READ_SECURE_SETTINGS,Đọc các mục cài đặt bảo mật của hệ thống; quyền ký hệ thống
+android.permission.READ_SETTINGS,Đọc cài đặt hệ thống thông thường; đã bị ngừng hỗ trợ
+android.permission.READ_SMS,Cho phép ứng dụng đọc nội dung tin nhắn SMS
+android.permission.READ_SYNC_SETTINGS,Đọc cài đặt đồng bộ trực tuyến của Google
+android.permission.READ_SYNC_STATS,Đọc thống kê trạng thái đồng bộ trực tuyến của Google
+android.permission.REAL_GET_TASKS,Lấy thông tin toàn bộ tác vụ đang chạy thực tế; quyền ký hệ thống
+android.permission.REBOOT,Cho phép ứng dụng khởi động lại thiết bị; quyền ký hệ thống
+android.permission.RECEIVE_BOOT_COMPLETED,Cho phép ứng dụng nhận broadcast hoàn tất khởi động của hệ thống
+android.permission.RECEIVE_MMS,Cho phép ứng dụng nhận MMS tin nhắn đa phương tiện
+android.permission.RECEIVE_SMS,Cho phép ứng dụng nhận tin nhắn SMS
+android.permission.RECEIVE_USER_PRESENT,Nhận broadcast người dùng mở khóa màn hình
+android.permission.RECEIVE_WAP_PUSH,Nhận tin nhắn đẩy WAP PUSH
+android.permission.RECORD_AUDIO,Cho phép ứng dụng ghi âm
+android.permission.REORDER_TASKS,Sắp xếp lại thứ tự trục Z của tác vụ hệ thống
+android.permission.REQUEST_DELETE_PACKAGES,Yêu cầu gỡ bỏ gói ứng dụng
+android.permission.REQUEST_INSTALL_PACKAGES,Cho phép ứng dụng yêu cầu quyền cài đặt gói
+android.permission.RESTART_PACKAGES,Cho phép ứng dụng khởi động lại ứng dụng khác (đã bị ngừng hỗ trợ)
+android.permission.RUN_INSTRUMENTATION,Chạy thành phần kiểm thử Instrumentation; quyền ký hệ thống
+android.permission.SCHEDULE_EXACT_ALARM,Ứng dụng sử dụng báo thức chính xác; cần người dùng cấp quyền
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,Nhận intent broadcast hoàn tất tải xuống
+android.permission.SEND_RESPOND_VIA_MESSAGE,Cho phép trả lời cuộc gọi đến bằng tin nhắn khi có cuộc gọi đến
+android.permission.SEND_SMS,Cho phép ứng dụng gửi tin nhắn SMS
+android.permission.SET_ACTIVITY_WATCHER,Đặt bộ theo dõi Activity; thường dùng cho kiểm thử monkey
+android.permission.SET_ALWAYS_FINISH,Đặt việc ứng dụng có thoát trực tiếp khi chạy nền hay không
+android.permission.SET_ANIMATION_SCALE,Đặt tỷ lệ thu phóng hiệu ứng động toàn cục
+android.permission.SET_DEBUG_APP,Đánh dấu ứng dụng gỡ lỗi; thường dùng cho phát triển và gỡ lỗi
+android.permission.SET_ORIENTATION,Buộc đặt hướng màn hình; ứng dụng bên thứ ba thông thường không dùng được
+android.permission.SET_PREFERRED_APPLICATIONS,Đặt tham số ứng dụng mặc định; API này đã hết hiệu lực
+android.permission.SET_PROCESS_LIMIT,Đặt giới hạn số lượng tiến trình tối đa của hệ thống
+android.permission.SET_TIME,Thay đổi thời gian hệ thống; quyền ký hệ thống
+android.permission.SET_TIME_ZONE,Thay đổi múi giờ hệ thống
+android.permission.SET_WALLPAPER,Cho phép ứng dụng đặt hình nền
+android.permission.SET_WALLPAPER_HINTS,Đặt tham số gợi ý hiển thị hình nền
+android.permission.SIGNAL_PERSISTENT_PROCESSES,Gửi tín hiệu hệ thống đến tiến trình thường trú
+android.permission.STATUS_BAR,Điều khiển mở; đóng; vô hiệu hóa thanh trạng thái; quyền ký hệ thống
+android.permission.SUBSCRIBED_FEEDS_READ,Truy cập cơ sở dữ liệu thông tin đăng ký
+android.permission.SUBSCRIBED_FEEDS_WRITE,Ghi hoặc thay đổi cơ sở dữ liệu thông tin đăng ký
+android.permission.SYSTEM_ALERT_WINDOW,Cho phép ứng dụng hiển thị cửa sổ hệ thống
+android.permission.SYSTEM_OVERLAY_WINDOW,Quyền hiển thị cửa sổ nổi cấp hệ thống; quyền ký hệ thống
+android.permission.UPDATE_APP_OPS_STATS,Cập nhật dữ liệu thống kê thao tác ứng dụng; quyền ký hệ thống
+android.permission.UPDATE_DEVICE_STATS,Cập nhật dữ liệu thống kê trạng thái thiết bị
+android.permission.USE_BIOMETRIC,Gọi phần cứng nhận dạng sinh trắc học; hỗ trợ nhận dạng vân tay và khuôn mặt
+android.permission.USE_CREDENTIALS,Cho phép ứng dụng yêu cầu token xác thực
+android.permission.USE_EXACT_ALARM,Sử dụng báo thức chính xác; không cần hộp thoại xác nhận của người dùng; SDK mục tiêu 31+
+android.permission.USE_FINGERPRINT,Sử dụng phần cứng vân tay (đã bị ngừng hỗ trợ; khuyến nghị dùng USE_BIOMETRIC)
+android.permission.USE_SIP,Cho phép ứng dụng sử dụng dịch vụ gọi video SIP
+android.permission.VIBRATE,Cho phép ứng dụng truy cập bộ rung
+android.permission.WAKE_LOCK,Cho phép ứng dụng dùng WakeLocks của PowerManager để giữ tiến trình chạy khi thiết bị ngủ
+android.permission.WRITE_APN_SETTINGS,Ghi cài đặt điểm truy cập GPRS (APN); quyền ký hệ thống
+android.permission.WRITE_CALENDAR,Cho phép ứng dụng ghi dữ liệu lịch
+android.permission.WRITE_CALL_LOG,Cho phép ứng dụng ghi lịch sử cuộc gọi
+android.permission.WRITE_CONTACTS,Cho phép ứng dụng ghi dữ liệu danh bạ của người dùng
+android.permission.WRITE_EXTERNAL_STORAGE,Cho phép ứng dụng ghi vào bộ nhớ ngoài
+android.permission.WRITE_GSERVICES,Ghi dữ liệu cấu hình dịch vụ Google Map
+android.permission.WRITE_MEDIA_STORAGE,Thay đổi dữ liệu kho lưu trữ đa phương tiện; quyền ký hệ thống
+android.permission.WRITE_OWNER_DATA,Ghi dữ liệu tài khoản chủ sở hữu thiết bị; quyền ký hệ thống
+android.permission.WRITE_SECURE_SETTINGS,Cho phép ứng dụng đọc hoặc ghi cài đặt hệ thống bảo mật
+android.permission.WRITE_SETTINGS,Cho phép ứng dụng đọc hoặc ghi cài đặt hệ thống
+android.permission.WRITE_SMS,Cho phép ứng dụng soạn tin nhắn SMS
+android.permission.WRITE_SYNC_SETTINGS,Cho phép thay đổi cài đặt đồng bộ trực tuyến của Google
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,Quyền quản lý dịch vụ HeartService của thiết bị ZTE; quyền tùy chỉnh của nhà sản xuất ZTE
+cn.nubia.launcher.permission.READ_SETTINGS,Trình khởi chạy Nubia đọc cấu hình màn hình chính
+cn.nubia.launcher.permission.WRITE_SETTINGS,Trình khởi chạy Nubia sửa cấu hình màn hình chính
+com.actionlauncher.playstore.permission.READ_SETTINGS,Trình khởi chạy ActionLauncher đọc quyền cấu hình
+com.aliyun.permission.PCM_ACCESS,Quyền truy cập mô-đun PCM của Alibaba Cloud
+com.aliyun.permission.TYID_MGR_SERVICE,Quyền truy cập dịch vụ quản lý TYID của Alibaba Cloud
+com.aliyun.permission.TYID_SERVICE,Quyền truy cập dịch vụ TYID của Alibaba Cloud
+com.anddoes.launcher.permission.READ_SETTINGS,Trình khởi chạy AndDoes đọc cấu hình màn hình chính
+com.anddoes.launcher.permission.UPDATE_COUNT,Trình khởi chạy AndDoes cập nhật số đếm huy hiệu
+com.anddoes.launcher.permission.WRITE_SETTINGS,Trình khởi chạy AndDoes sửa cấu hình màn hình chính
+com.android.alarm.permission.SET_ALARM,Đặt nhắc nhở báo thức
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,Đọc mục yêu thích và lịch sử của trình duyệt
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,Ghi lịch sử hoặc mục yêu thích của trình duyệt
+com.android.launcher.permission.INSTALL_SHORTCUT,Tạo lối tắt ứng dụng trên màn hình chính
+com.android.launcher.permission.READ_SETTINGS,Trình khởi chạy hệ thống đọc cài đặt cấu hình màn hình chính
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Xóa lối tắt đã tạo trên màn hình chính
+com.android.launcher.permission.WRITE_SETTINGS,Trình khởi chạy hệ thống sửa cài đặt cấu hình màn hình chính
+com.android.launcher2.permission.READ_SETTINGS,Trình khởi chạy Launcher2 đọc cài đặt cấu hình
+com.android.launcher2.permission.WRITE_SETTINGS,Trình khởi chạy Launcher2 sửa cài đặt cấu hình
+com.android.launcher3.permission.READ_SETTINGS,Trình khởi chạy Launcher3 đọc cài đặt cấu hình
+com.android.launcher3.permission.WRITE_SETTINGS,Trình khởi chạy Launcher3 sửa cài đặt cấu hình
+com.android.permission.GET_INSTALLED_APPS,Lấy thông tin danh sách ứng dụng đã cài đặt
+com.android.providers.tv.permission.READ_EPG_DATA,Đọc dữ liệu hướng dẫn chương trình EPG của TV
+com.android.providers.tv.permission.WRITE_EPG_DATA,Ghi dữ liệu hướng dẫn chương trình EPG của TV
+com.android.vending.BILLING,Cho phép ứng dụng sử dụng dịch vụ tính phí của Google Play
+com.android.vending.CHECK_LICENSE,Quyền xác minh giấy phép ứng dụng Google Play
+com.android.voicemail.permission.ADD_VOICEMAIL,Cho phép ứng dụng thêm thư thoại vào hệ thống
+com.audiocn.karaoke.micmanager.provider,Quyền truy cập nhà cung cấp nội dung dịch vụ quản lý micro của Changba
+com.bbk.launcher2.permission.READ_SETTINGS,Trình khởi chạy vivo cũ của BBK đọc cấu hình
+com.bbk.launcher2.permission.WRITE_SETTINGS,Trình khởi chạy vivo cũ của BBK sửa cấu hình
+com.chaozh.iReader.permission.C2D_MESSAGE,Quyền nhận tin nhắn đẩy C2D của iReader Zhangyue
+com.chinamobile.middleware.auth.contentprovider.READ,Quyền đọc dữ liệu xác thực của phần mềm trung gian China Mobile
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,Quyền truy cập dịch vụ quản lý tài khoản truyền hình Internet CIBN
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,Trình khởi chạy CyanogenMod Trebuchet đọc cấu hình
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Quyền bảo vệ bộ nhận broadcast không xuất động của ddm.iptools
+com.fede.launcher.permission.READ_SETTINGS,Trình khởi chạy Fede đọc cấu hình màn hình chính
+com.fede.launcher.permission.WRITE_SETTINGS,Trình khởi chạy Fede sửa cấu hình màn hình chính
+com.gau.go.launcherex.permission.READ_SETTINGS,Trình khởi chạy GO EX đọc cấu hình màn hình chính
+com.gau.go.launcherex.permission.WRITE_SETTINGS,Trình khởi chạy GO EX sửa cấu hình màn hình chính
+com.google.android.c2dm.permission.RECEIVE,Quyền nhận tin nhắn đẩy đám mây C2DM của Google
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Cửa hàng Google liên kết dịch vụ theo dõi nguồn cài đặt
+com.google.android.gms.permission.AD_ID,Lấy mã định danh quảng cáo; Android 13+
+com.google.android.gms.permission.CAR_FUEL,Lấy thông tin nhiên liệu của xe
+com.google.android.gms.permission.CAR_SPEED,Lấy thông tin tốc độ của xe
+com.google.android.launcher.permission.READ_SETTINGS,Trình khởi chạy gốc của Google đọc quyền cấu hình
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,Quyền gửi tin nhắn đẩy của Heytap OPPO
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Quyền đọc thông tin thông báo đẩy của Honor
+com.htc.launcher.permission.READ_SETTINGS,Trình khởi chạy HTC đọc cấu hình
+com.htc.launcher.permission.UPDATE_SHORTCUT,Trình khởi chạy HTC cập nhật lối tắt
+com.htc.launcher.permission.WRITE_SETTINGS,Trình khởi chạy HTC sửa cấu hình màn hình chính
+com.huawei.android.launcher.permission.CHANGE_BADGE,Quyền sửa huy hiệu ứng dụng của trình khởi chạy Huawei
+com.huawei.android.launcher.permission.READ_SETTINGS,Trình khởi chạy Huawei đọc cấu hình màn hình chính
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Trình khởi chạy Huawei sửa cấu hình màn hình chính
+com.huawei.appmarket.provider.readPermission,Quyền đọc nhà cung cấp nội dung của chợ ứng dụng Huawei
+com.huawei.hwid.permission.ACCESS,Quyền truy cập dịch vụ tài khoản HMS của Huawei
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,Quyền truy cập tương tác nghiệp vụ của đại lý AI KTCP
+com.ktcp.launcher.PREF_PROVIDER,Quyền truy cập nhà cung cấp nội dung cấu hình màn hình chính KTCP
+com.ktcp.svideo.provider,Quyền truy cập nhà cung cấp nội dung video ngắn KTCP
+com.ktcp.svideo.WebView,Quyền truy cập thành phần WebView video ngắn KTCP
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,Quyền truy cập nhà cung cấp nội dung không gian riêng tư LBE
+com.lbe.security.permission.LBESEC_PROVIDER,Quyền truy cập nhà cung cấp nội dung bảo mật của LBE Security Master
+com.lenovo.launcher.permission.READ_SETTINGS,Trình khởi chạy Lenovo đọc cấu hình màn hình chính
+com.lenovo.launcher.permission.WRITE_SETTINGS,Trình khởi chạy Lenovo sửa cấu hình màn hình chính
+com.majeur.launcher.permission.UPDATE_BADGE,Trình khởi chạy Majeur cập nhật huy hiệu
+com.meizu.safe.permission.OPERATE_PUSH,Quyền đẩy thông báo của Meizu
+com.mitv.permission.QUERY_DEVICE_INFO,Quyền truy vấn thông tin thiết bị của TV Xiaomi
+com.mitv.tvhome.permission.MANAGE_MEDIA,Quyền quản lý tài nguyên đa phương tiện của màn hình chính TV Xiaomi
+com.mstar.android.permissionn.ACCESS_TV_DATA,Quyền đọc dữ liệu TV của nền tảng chip Mstar Morningstar
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Quyền bảo vệ bộ nhận broadcast không xuất động của tvbox0.osdX
+com.nd.android.launcher.permission.READ_SETTINGS,Trình khởi chạy ND đọc cấu hình màn hình chính
+com.nd.android.launcher.permission.WRITE_SETTINGS,Trình khởi chạy ND sửa cấu hình màn hình chính
+com.oppo.launcher.permission.READ_SETTINGS,Trình khởi chạy OPPO đọc cấu hình màn hình chính
+com.oppo.launcher.permission.WRITE_SETTINGS,Trình khởi chạy OPPO sửa cấu hình màn hình chính
+com.qihoo.browser.permission.CLOUD_SERVICE,Quyền truy cập dịch vụ đám mây của trình duyệt 360
+com.qihoo360.home.permission.READ_SETTINGS,Màn hình chính điện thoại 360 đọc cấu hình màn hình chính
+com.qihoo360.home.permission.WRITE_SETTINGS,Màn hình chính điện thoại 360 sửa cấu hình màn hình chính
+com.qihoo360.launcher.permission.READ_SETTINGS,Trình khởi chạy 360 đọc cài đặt cấu hình màn hình chính
+com.qihoo360.launcher.permission.WRITE_SETTINGS,Trình khởi chạy 360 sửa cài đặt cấu hình màn hình chính
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,Quyền đọc dữ liệu bộ nhớ đệm công khai của QQ
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,Quyền ghi dữ liệu bộ nhớ đệm công khai của QQ
+com.qq.AppService.permission.out.IPC_SERVICE,Quyền giao tiếp IPC liên tiến trình công khai của QQ AppService
+com.qq.superuser.READ_PERMISSION,Quyền đọc siêu người dùng của QQ
+com.sec.android.app.twlauncher.READ_SETTINGS,Trình khởi chạy TouchWiz của Samsung đọc cấu hình màn hình chính
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Trình khởi chạy TouchWiz của Samsung sửa cấu hình màn hình chính
+com.sec.android.provider.badge.permission.READ,Samsung đọc dữ liệu huy hiệu ứng dụng
+com.sec.android.provider.badge.permission.WRITE,Samsung sửa dữ liệu huy hiệu ứng dụng
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Quyền đọc thông tin biến thể kiểu máy của TV Sony
+com.sonyericsson.home.permission.BROADCAST_BADGE,Broadcast cập nhật huy hiệu của Sony Ericsson
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Điện thoại Sony ghi dữ liệu huy hiệu
+com.stv.permission.SETTING_ADAPTER,Quyền truy cập bộ điều hợp cài đặt của đầu thu kỹ thuật số STV
+com.taobao.statistic.permission.DEVICE_STATE,Quyền đọc trạng thái thiết bị của mô-đun thống kê Taobao
+com.tencent.android.qqdownloader.component_security,Quyền bảo mật thành phần của YingYongBao
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Quyền xử lý tin nhắn đẩy của YingYongBao
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Quyền truy cập nhà cung cấp nội dung đẩy của YingYongBao
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Quyền broadcast chẩn đoán TDOS của YingYongBao
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Quyền thu thập thống kê TMF của YingYongBao
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Quyền nhận tin nhắn đẩy XG (XinGe) của YingYongBao
+com.tencent.android.qqdownloader.theme.permission,Quyền truy cập liên quan đến chủ đề của YingYongBao
+com.tencent.android.qqdownloader.vfs.broadcast,Quyền broadcast hệ thống tập tin ảo của YingYongBao
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Quyền broadcast sự kiện của trợ lý YingYongBao
+com.tencent.permission.VIRUS_SCAN,Quyền quét vi-rút của Tencent Security
+com.tencent.qqmusictv.playerservice,Quyền truy cập dịch vụ phát nhạc của QQ Music bản TV
+com.ut.permission.DEVICE_STATE,Quyền đọc trạng thái thiết bị của thành phần UT
+com.vivo.notification.permission.BADGE,Quyền sửa huy hiệu ứng dụng của vivo
+com.vivo.notification.permission.BADGE_ICON,vivo sửa biểu tượng huy hiệu ứng dụng
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Quyền truy cập nội bộ dịch vụ đẩy của Xiaomi
+com.xiaomi.permission.AUTH_THIRDPAY,Quyền xác thực thanh toán bên thứ ba của Xiaomi
+com.youku.passport.SHARE_ACCOUNT,Quyền truy cập chia sẻ tài khoản của Youku
+com.yunos.cloudapp.permission.SERVER_RECEIVER,Quyền nhận broadcast phía máy chủ của ứng dụng đám mây Yunos
+com.yunos.datacenter.permission.READ,Quyền đọc dữ liệu của trung tâm dữ liệu Yunos
+com.yunos.datacenter.permission.SYSTEM,Quyền truy cập cấp hệ thống của trung tâm dữ liệu Yunos
+com.yunos.datacenter.permission.WRITE,Quyền ghi dữ liệu của trung tâm dữ liệu Yunos
+com.yunos.tv.permission.homeshell.provider,Quyền truy cập nhà cung cấp nội dung vỏ màn hình chính TV Yunos
+com.yunos.tv.permission.InterDeviceCommunicatorService,Quyền dịch vụ giao tiếp xuyên thiết bị của TV Yunos
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,Quyền dịch vụ khởi động đa màn hình phim ảnh của TV Yunos
+com.yunos.tvtaobao.yunosuuid.getuuid,Quyền lấy mã định danh UUID thiết bị của Taobao TV trên YunOS
+disabled_android.permission.READ_PHONE_STATE,Quyền đọc trạng thái điện thoại READ_PHONE_STATE bị đánh dấu vô hiệu; không phải quyền gốc của hệ thống; dùng để đánh dấu khi phân tích APK
+droidlogic.permission.SYSTEM_CONTROL,Quyền điều khiển hệ thống của nền tảng chip Amlogic DroidLogic
+home.solo.launcher.free.permission.READ_SETTINGS,Trình khởi chạy Solo đọc quyền cấu hình màn hình chính
+oicq.wlogin_sdk.permission.WloginProvider.READ,Quyền đọc dữ liệu tài khoản của SDK đăng nhập QQ
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,Quyền ghi dữ liệu tài khoản của SDK đăng nhập QQ
+org.adw.launcher.permission.READ_SETTINGS,Trình khởi chạy ADW đọc quyền cấu hình màn hình chính
+org.adw.launcher.permission.WRITE_SETTINGS,Trình khởi chạy ADW sửa quyền cấu hình màn hình chính
+org.adwfreak.launcher.permission.READ_SETTINGS,Trình khởi chạy ADW Freak đọc quyền cấu hình màn hình chính
+org.adwfreak.launcher.permission.WRITE_SETTINGS,Trình khởi chạy ADW Freak sửa quyền cấu hình màn hình chính

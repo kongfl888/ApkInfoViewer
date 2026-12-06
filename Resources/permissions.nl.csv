@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,Alle downloadgeschiedenisgegevens lezen; systeemondertekening-machtiging
+android.permission.ACCESS_BACKGROUND_LOCATION,Hiermee kan een app op de achtergrond continu locatiegegevens opvragen; runtime-machtiging vanaf Android 10
+android.permission.ACCESS_CACHE_FILESYSTEM,Toegang tot het cachebestandssysteem; systeemondertekening-machtiging
+android.permission.ACCESS_CHECKIN_PROPERTIES,Machtiging om de eigenschappentabel van de check-in-registratiedatabase te lezen of te schrijven
+android.permission.ACCESS_COARSE_LOCATION,Hiermee kan een app via wifi of een mobiel basisstation een globale locatie opvragen
+android.permission.ACCESS_DOWNLOAD_MANAGER,Toegang tot de systeemdownloadbeheerder
+android.permission.ACCESS_FINE_LOCATION,Hiermee kan een app via GPS een nauwkeurige locatie opvragen
+android.permission.ACCESS_GPS,Toegang tot de GPS-locatiemodule; oude API is verouderd
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,Hiermee kan een app extra locatievoorzieningsopdrachten gebruiken
+android.permission.ACCESS_MEDIA_LOCATION,Hiermee kan de in een foto ingebedde geografische locatie worden gelezen; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,Hiermee kan een app een gesimuleerde locatie voor testdoeleinden aanmaken
+android.permission.ACCESS_MTK_MMHW,Machtiging voor toegang tot de multimediahardware van MediaTek
+android.permission.ACCESS_NETWORK_STATE,Hiermee kan een app de status van netwerkinformatie opvragen
+android.permission.ACCESS_NOTIFICATION_POLICY,Toegang tot de beleidsinstellingen voor de niet-storenmodus van meldingen
+android.permission.ACCESS_SUPERUSER,Root-supergebruikerstoegang verkrijgen
+android.permission.ACCESS_SURFACE_FLINGER,Ondersteuning voor grafische weergave op laag niveau voor games; cameravoorbeeld en schermafbeeldingen op laag niveau; alleen beschikbaar voor apps met systeemondertekening
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,Toegang tot de contentprovider van de weerklok
+android.permission.ACCESS_WIFI_STATE,Hiermee kan een app statusinformatie van het wifi-netwerk opvragen
+android.permission.ACCOUNT_MANAGER,Accountverificatiegegevens opvragen; voornamelijk GMail-accountgegevens; alleen beschikbaar voor processen op systeemniveau
+android.permission.ACTIVITY_RECOGNITION,Hiermee kunnen lichaamsactiviteit en bewegingsgegevens zoals het aantal stappen worden herkend; runtime-machtiging vanaf Android 10
+android.permission.ALARM_LOCK,Wekkervergrendeling; houdt de wekkerservice actief; verouderd
+android.permission.ANSWER_PHONE_CALLS,Hiermee kan een app inkomende oproepen aannemen; runtime-machtiging vanaf Android 8.0
+android.permission.AUTHENTICATE_ACCOUNTS,Hiermee kan een app via accountverificatie toegang krijgen tot accountbeheerinformatie
+android.permission.BATTERY_STATS,Statistieken over het batterijniveau opvragen; alleen beschikbaar voor apps met systeemondertekening
+android.permission.BIND_ACCESSIBILITY_SERVICE,Machtiging voor toegankelijkheidsservices; kan klikken simuleren en scherminhoud lezen; zeer risicovolle speciale machtiging
+android.permission.BIND_APPWIDGET,Hiermee kan een app de appWidget-service opdracht geven de widget-database te benaderen; alleen voor systeemgebruik
+android.permission.BIND_DEVICE_ADMIN,Verzoekt om de ontvanger (receiver) van de systeembeheerder; alleen voor systeemgebruik
+android.permission.BIND_INPUT_METHOD,Verzoekt om de InputMethodService-invoermethodeservice; alleen voor systeemgebruik
+android.permission.BIND_NFC_SERVICE,Bindt de NFC-kaartemulatieservice; alleen beschikbaar voor het systeem
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,Beluistert en leest de inhoud van systeemmeldingen; speciale machtiging
+android.permission.BIND_PRINT_SERVICE,Bindt de printservice; alleen beschikbaar voor het systeem
+android.permission.BIND_QUICK_SETTINGS_TILE,Bindt de tegel-service voor snelle instellingen; alleen beschikbaar voor het systeem
+android.permission.BIND_REMOTEVIEWS,Verzoek via de RemoteViewsService; alleen voor systeemgebruik
+android.permission.BIND_SCREENING_SERVICE,Bindt de service voor het filteren en blokkeren van oproepen; alleen beschikbaar voor het systeem
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,Bindt de telecom-verbindingsservice; alleen beschikbaar voor het systeem
+android.permission.BIND_VOICE_INTERACTION,Bindt de spraakinteractieservice; alleen beschikbaar voor het systeem
+android.permission.BIND_WALLPAPER,Verzoek via de WallpaperService-achtergrondservice; alleen voor systeemgebruik
+android.permission.BLUETOOTH,Hiermee kan een app verbinding maken met eerder gekoppelde bluetooth-apparaten
+android.permission.BLUETOOTH_ADMIN,Hiermee kan een app bluetooth-apparaten ontdekken en koppelen
+android.permission.BLUETOOTH_ADVERTISE,Bluetooth-uitzending inschakelen om door anderen te worden gevonden; Android 12+
+android.permission.BLUETOOTH_CONNECT,Bluetooth-verbinding met gekoppelde apparaten; Android 12+
+android.permission.BLUETOOTH_SCAN,Machtiging voor het scannen van bluetooth-apparaten; vervangt vanaf Android 12 de oude BLUETOOTH_ADMIN
+android.permission.BODY_SENSORS,Hiermee kan toegang worden verkregen tot gegevens van lichaamsensoren (hartslag; bloedzuurstof enz.)
+android.permission.boot_tvshop_service,TV-winkelservice starten bij het opstarten; aangepaste machtiging
+android.permission.BRICK,Kan de telefoon uitschakelen; zeer risicovolle machtiging die het apparaat kan bricken; alleen beschikbaar met systeemondertekening
+android.permission.BROADCAST_PACKAGE_REMOVED,Zendt een broadcast uit wanneer een app wordt verwijderd
+android.permission.BROADCAST_SMS,Zendt een broadcast uit bij ontvangst van een sms
+android.permission.BROADCAST_STICKY,Hiermee kan een app een sticky broadcast verzenden
+android.permission.BROADCAST_WAP_PUSH,Zendt een broadcast uit wanneer de WAP PUSH-service een bericht ontvangt
+android.permission.CALL_PHONE,Hiermee kan een app een telefoongesprek starten zonder de kiesinterface te gebruiken
+android.permission.CALL_PRIVILEGED,Hiermee kan een app bellen en de systeemkiezer-interface vervangen; systeemondertekening-machtiging
+android.permission.CAMERA,Hiermee kan een app de camera gebruiken om foto's te maken
+android.permission.CELL_PHONE_MASTER_EX,Uitgebreide machtiging van Phone Optimization Master
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,De ingeschakelde status van app-componenten wijzigen; systeemondertekening-machtiging
+android.permission.CHANGE_CONFIGURATION,Hiermee kan de huidige app de systeemconfiguratie wijzigen; bijvoorbeeld de locatiemodus
+android.permission.CHANGE_NETWORK_STATE,Hiermee kan een app de status van de netwerkverbinding wijzigen
+android.permission.CHANGE_WIFI_MULTICAST_STATE,De wifi-multicaststatus wijzigen
+android.permission.CHANGE_WIFI_STATE,Hiermee kan een app de status van de wifi-verbinding wijzigen
+android.permission.CLEAR_APP_CACHE,De app-cache wissen
+android.permission.CLEAR_APP_USER_DATA,De gebruikersgegevens van een app wissen
+android.permission.CONNECTIVITY_INTERNAL,Toegang tot de interne interface op laag niveau voor netwerkverbindingen; systeemondertekening-machtiging
+android.permission.CONTROL_LOCATION_UPDATES,Hiermee kan de updatestatus van locatiegegevens via het mobiele netwerk worden gewijzigd
+android.permission.CWJ_GROUP,Hiermee kan de CWJ-accountgroep toegang krijgen tot gegevens op laag niveau
+android.permission.DELETE_CACHE_FILES,Hiermee kan een app cachebestanden verwijderen
+android.permission.DELETE_PACKAGES,Hiermee kan een app andere apps verwijderen
+android.permission.DEVICE_POWER,Toegang tot energiebeheer op laag niveau; systeemondertekening-machtiging
+android.permission.DIAGNOSTIC,Hiermee kan een app diagnostische bronnen lezen en schrijven
+android.permission.DISABLE_KEYGUARD,Hiermee kan een app de toetsenbordvergrendeling uitschakelen
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,Bestanden op de achtergrond downloaden zonder melding weer te geven; systeemondertekening-machtiging
+android.permission.DUMP,Systeem-dumpfoutopsporingsinformatie opvragen; systeemondertekening-machtiging
+android.permission.EXPAND_STATUS_BAR,Hiermee kan een app de statusbalk uit- of inklappen
+android.permission.FACTORY_TEST,Hiermee kan de fabriekstestmodus worden uitgevoerd; systeemondertekening-machtiging
+android.permission.FILTER_EVENTS,Systeeminvoergebeurtenissen filteren; systeemondertekening-machtiging
+android.permission.FLASHLIGHT,Hiermee kan een app de flitser gebruiken
+android.permission.FORCE_BACK,Forceert de terugknop; ongeacht of de Activity op de voorgrond staat
+android.permission.FORCE_STOP_PACKAGES,Andere app-pakketten geforceerd stoppen; systeemondertekening-machtiging
+android.permission.FORCESTOPPACKAGES,App-pakketten geforceerd stoppen; systeemondertekening-machtiging (alias FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,Hiermee kan een app een voorgrondservice starten
+android.permission.FOREGROUND_SERVICE_CAMERA,Voorgrondservice van het type camera; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,Voorgrondservice van het type locatie; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Voorgrondservice van het type mediaweergave; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,Voorgrondservice van het type microfoon; Android 12+
+android.permission.GET_ACCOUNTS,Hiermee kan een app de lijst met accounts raadplegen
+android.permission.GET_PACKAGE_SIZE,De door een app gebruikte opslaggrootte opvragen
+android.permission.GET_TASKS,Hiermee kan een app informatie opvragen over actieve of recent uitgevoerde taken (verouderd)
+android.permission.GLOBAL_SEARCH,Hiermee kan een app de globale zoekfunctie gebruiken
+android.permission.HARDWARE_TEST,Toegang tot hulphardware-apparaten voor hardwaretests
+android.permission.INJECT_EVENTS,Invoergebeurtenissen op laag niveau injecteren zoals toetsaanslagen en trackball-bewegingen; systeemondertekening-machtiging
+android.permission.INSTALL_LOCATION_PROVIDER,Een locatieprovider installeren; systeemondertekening-machtiging
+android.permission.INSTALL_PACKAGES,Hiermee kan een app andere apps installeren
+android.permission.INTERACT_ACROSS_USERS,Interactie tussen gebruikersruimten; beperkte systeemmachtiging
+android.permission.INTERACT_ACROSS_USERS_FULL,Volledige machtiging voor interactie tussen gebruikers; systeemondertekening-machtiging
+android.permission.INTERNAL_SYSTEM_WINDOW,Interne systeemvensters openen; niet beschikbaar voor apps van derden
+android.permission.INTERNET,Hiermee kan een app toegang krijgen tot netwerkverbindingen
+android.permission.KILL_BACKGROUND_PROCESSES,Hiermee kan een app achtergrondprocessen beëindigen
+android.permission.MANAGE_ACCOUNTS,Hiermee kan een app de lijst met accounts beheren
+android.permission.MANAGE_APP_TOKENS,Het aanmaken en vernietigen van vensters en de Z-as-volgorde beheren; alleen voor systeemgebruik
+android.permission.MANAGE_DOCUMENTS,Toegang tot de documentprovider en beheer van documentbestanden
+android.permission.MANAGE_EXTERNAL_STORAGE,Machtiging voor volledige bestandstoegang; speciale machtiging vanaf Android 11
+android.permission.MANAGE_MEDIA,Mediabestanden beheren; Android 12+
+android.permission.MANAGE_USERS,De multigebruikersmodus beheren; systeemondertekening-machtiging
+android.permission.MASTER_CLEAR,Een softwarematige reset uitvoeren en systeemconfiguratiegegevens verwijderen; systeemondertekening-machtiging
+android.permission.MIPUSH_RECEIVE,Ontvangstmachtiging voor de client-side SDK van de Xiaomi-pushservice
+android.permission.MODIFY_AUDIO_SETTINGS,Systeemgeluidsinstellingen wijzigen
+android.permission.MODIFY_NETWORK_ACCOUNTING,Boekhoudgegevens van netwerkverkeerstatistieken wijzigen; systeemondertekening-machtiging
+android.permission.MODIFY_PHONE_STATE,De telefoonstatus wijzigen zoals de vliegtuigmodus; systeemondertekening-machtiging
+android.permission.MOUNT_FORMAT_FILESYSTEMS,Verwisselbare bestandssystemen formatteren; zoals het formatteren van een SD-kaart
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,Hiermee kan een app externe bestandssystemen aankoppelen en loskoppelen
+android.permission.MTWEAK_FORUM,Hiermee kan de mTweak-community worden gebruikt
+android.permission.MTWEAK_USER,Hiermee kan een mTweak-gebruiker toegang krijgen tot geavanceerde systeemmachtigingen
+android.permission.NEARBY_WIFI_DEVICES,Wifi-apparaten in de buurt scannen; Android 13+; geen locatiemachtiging vereist
+android.permission.NFC,Hiermee kan een app NFC-communicatie over korte afstand uitvoeren
+android.permission.PACKAGE_USAGE_STATS,Hiermee kunnen app-gebruiksstatistieken en voorgrondactiviteiten worden gelezen; speciale machtiging
+android.permission.PERSISTENT_ACTIVITY,Een permanent actieve Activity aanmaken; deze API is als verouderd gemarkeerd
+android.permission.POST_NOTIFICATIONS,Hiermee kan een app meldingen verzenden; runtime-machtiging vanaf Android 13
+android.permission.PROCESS_OUTGOING_CALLS,Uitgaande oproepen bewaken; wijzigen of onderscheppen
+android.permission.QUERY_ALL_PACKAGES,Hiermee kunnen alle pakketnamen van geïnstalleerde apps op het apparaat worden opgevraagd; Android 11+
+android.permission.READ_APP_BADGE,Badge-informatie van apps lezen
+android.permission.READ_BASIC_PHONE_STATE,Basisinformatie over de telefoonstatus lezen; lichte machtiging voor telefoonstatus
+android.permission.READ_CALENDAR,Hiermee kan een app de agendagegevens van de gebruiker lezen
+android.permission.READ_CALL_LOG,Hiermee kan een app de oproepgeschiedenis lezen
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,De inhoud van het klembord op de achtergrond lezen; beperkt op nieuwere systeemversies
+android.permission.READ_CONTACTS,Hiermee kan een app de contactgegevens van de gebruiker lezen
+android.permission.READ_EXTERNAL_STORAGE,Hiermee kan een app externe opslag lezen
+android.permission.READ_FRAME_BUFFER,De framebuffer lezen voor schermafbeeldingen op laag niveau; systeemondertekening-machtiging
+android.permission.READ_INPUT_STATE,De status van toetsinvoer lezen; alleen voor systeemgebruik
+android.permission.READ_LOGS,Systeemlogboeken op laag niveau lezen; systeemondertekening-machtiging
+android.permission.READ_MEDIA_AUDIO,Hiermee kan toegang worden verkregen tot audiomediabestanden; runtime-machtiging vanaf Android 13
+android.permission.READ_MEDIA_IMAGES,Hiermee kan toegang worden verkregen tot afbeeldingen en fotobestanden; runtime-machtiging vanaf Android 13
+android.permission.READ_MEDIA_VIDEO,Hiermee kan toegang worden verkregen tot videomediabestanden; runtime-machtiging vanaf Android 13
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,Toegang tot de afbeeldingen en video's die de gebruiker gedeeltelijk heeft geselecteerd; fotokiezermachtiging vanaf Android 14
+android.permission.READ_NETWORK_USAGE_HISTORY,De geschiedenis van netwerkverkeergebruik lezen; systeemondertekening-machtiging
+android.permission.READ_OWNER_DATA,De accountgegevens van de eigenaar van het apparaat lezen; systeemondertekening-machtiging
+android.permission.READ_PHONE_NUMBERS,Hiermee kunnen de telefoonnummers van het toestel worden gelezen; runtime-machtiging vanaf Android 11
+android.permission.READ_PHONE_STATE,Hiermee kan een app de telefoonstatus opvragen
+android.permission.READ_PROFILE,Hiermee kan een app de profielgegevens van de gebruiker lezen
+android.permission.READ_SECURE_SETTINGS,Beveiligingsinstellingen van het systeem lezen; systeemondertekening-machtiging
+android.permission.READ_SETTINGS,Algemene systeeminstellingen lezen; verouderd
+android.permission.READ_SMS,Hiermee kan een app de inhoud van sms-berichten lezen
+android.permission.READ_SYNC_SETTINGS,De online synchronisatie-instellingen van Google lezen
+android.permission.READ_SYNC_STATS,De statusstatistieken van de online synchronisatie van Google lezen
+android.permission.REAL_GET_TASKS,Informatie over alle werkelijk actieve taken opvragen; systeemondertekening-machtiging
+android.permission.REBOOT,Hiermee kan een app het apparaat opnieuw opstarten; systeemondertekening-machtiging
+android.permission.RECEIVE_BOOT_COMPLETED,Hiermee kan een app de broadcast ontvangen dat het opstarten van het systeem is voltooid
+android.permission.RECEIVE_MMS,Hiermee kan een app MMS-multimediaberichten ontvangen
+android.permission.RECEIVE_SMS,Hiermee kan een app sms-berichten ontvangen
+android.permission.RECEIVE_USER_PRESENT,De broadcast ontvangen dat de gebruiker het scherm heeft ontgrendeld
+android.permission.RECEIVE_WAP_PUSH,WAP PUSH-pushberichten ontvangen
+android.permission.RECORD_AUDIO,Hiermee kan een app audio opnemen
+android.permission.REORDER_TASKS,De Z-as-volgorde van systeemtaken opnieuw rangschikken
+android.permission.REQUEST_DELETE_PACKAGES,Verzoeken om een app-pakket te verwijderen
+android.permission.REQUEST_INSTALL_PACKAGES,Hiermee kan een app toestemming vragen om een pakket te installeren
+android.permission.RESTART_PACKAGES,Hiermee kan een app andere apps opnieuw starten (verouderd)
+android.permission.RUN_INSTRUMENTATION,Instrumentation-testcomponenten uitvoeren; systeemondertekening-machtiging
+android.permission.SCHEDULE_EXACT_ALARM,De app gebruikt exacte wekkers; gebruikersautorisatie vereist
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,De broadcast-intent ontvangen dat een download is voltooid
+android.permission.SEND_RESPOND_VIA_MESSAGE,Hiermee kan bij een inkomende oproep via een bericht worden geantwoord
+android.permission.SEND_SMS,Hiermee kan een app sms-berichten verzenden
+android.permission.SET_ACTIVITY_WATCHER,Een Activity-watcher instellen; vooral gebruikt voor monkey-tests
+android.permission.SET_ALWAYS_FINISH,Instellen of een app op de achtergrond direct wordt afgesloten
+android.permission.SET_ANIMATION_SCALE,De globale animatieschaal instellen
+android.permission.SET_DEBUG_APP,Een app als foutopsporingsapp markeren; vooral gebruikt voor ontwikkeling en foutopsporing
+android.permission.SET_ORIENTATION,De schermoriëntatie geforceerd instellen; niet beschikbaar voor gewone apps van derden
+android.permission.SET_PREFERRED_APPLICATIONS,Parameters voor standaard-apps instellen; deze API is niet meer geldig
+android.permission.SET_PROCESS_LIMIT,De maximale limiet voor het aantal systeemprocessen instellen
+android.permission.SET_TIME,De systeemtijd wijzigen; systeemondertekening-machtiging
+android.permission.SET_TIME_ZONE,De systeemtijdzone wijzigen
+android.permission.SET_WALLPAPER,Hiermee kan een app de achtergrondafbeelding instellen
+android.permission.SET_WALLPAPER_HINTS,Aanbevolen weergaveparameters voor de achtergrondafbeelding instellen
+android.permission.SIGNAL_PERSISTENT_PROCESSES,Systeemsignalen naar permanente processen verzenden
+android.permission.STATUS_BAR,De statusbalk openen; sluiten en uitschakelen; systeemondertekening-machtiging
+android.permission.SUBSCRIBED_FEEDS_READ,Toegang tot de database met abonnementsgegevens
+android.permission.SUBSCRIBED_FEEDS_WRITE,De database met abonnementsgegevens schrijven of wijzigen
+android.permission.SYSTEM_ALERT_WINDOW,Hiermee kan een app systeemvensters weergeven
+android.permission.SYSTEM_OVERLAY_WINDOW,Machtiging voor het weergeven van zwevende vensters op systeemniveau; systeemondertekening-machtiging
+android.permission.UPDATE_APP_OPS_STATS,Statistieken van app-bewerkingen bijwerken; systeemondertekening-machtiging
+android.permission.UPDATE_DEVICE_STATS,Statistieken van de apparaatstatus bijwerken
+android.permission.USE_BIOMETRIC,Biometrische hardware gebruiken; ondersteunt vingerafdruk- en gezichtsherkenning
+android.permission.USE_CREDENTIALS,Hiermee kan een app een verificatietoken opvragen
+android.permission.USE_EXACT_ALARM,Exacte wekkers gebruiken; geen bevestigingsvenster van de gebruiker nodig; doel-SDK 31+
+android.permission.USE_FINGERPRINT,De vingerafdrukhardware gebruiken (verouderd; USE_BIOMETRIC wordt aanbevolen)
+android.permission.USE_SIP,Hiermee kan een app de SIP-videobeldienst gebruiken
+android.permission.VIBRATE,Hiermee kan een app de trilfunctie gebruiken
+android.permission.WAKE_LOCK,Hiermee kan een app met WakeLocks van PowerManager processen actief houden tijdens de slaapstand
+android.permission.WRITE_APN_SETTINGS,GPRS-toegangspuntinstellingen (APN) schrijven; systeemondertekening-machtiging
+android.permission.WRITE_CALENDAR,Hiermee kan een app agendagegevens schrijven
+android.permission.WRITE_CALL_LOG,Hiermee kan een app de oproepgeschiedenis schrijven
+android.permission.WRITE_CONTACTS,Hiermee kan een app de contactgegevens van de gebruiker schrijven
+android.permission.WRITE_EXTERNAL_STORAGE,Hiermee kan een app naar externe opslag schrijven
+android.permission.WRITE_GSERVICES,Configuratiegegevens van de Google Maps-service schrijven
+android.permission.WRITE_MEDIA_STORAGE,Gegevens van de mediaopslagbibliotheek wijzigen; systeemondertekening-machtiging
+android.permission.WRITE_OWNER_DATA,De accountgegevens van de eigenaar van het apparaat schrijven; systeemondertekening-machtiging
+android.permission.WRITE_SECURE_SETTINGS,Hiermee kan een app beveiligingsinstellingen van het systeem lezen of schrijven
+android.permission.WRITE_SETTINGS,Hiermee kan een app systeeminstellingen lezen of schrijven
+android.permission.WRITE_SMS,Hiermee kan een app sms-berichten opstellen
+android.permission.WRITE_SYNC_SETTINGS,Hiermee kunnen de online synchronisatie-instellingen van Google worden gewijzigd
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,Machtiging voor het beheer van de HeartService van ZTE-apparaten; aangepaste fabrieksmachtiging van ZTE
+cn.nubia.launcher.permission.READ_SETTINGS,De Nubia-launcher leest de launcherconfiguratie
+cn.nubia.launcher.permission.WRITE_SETTINGS,De Nubia-launcher wijzigt de launcherconfiguratie
+com.actionlauncher.playstore.permission.READ_SETTINGS,Machtiging voor het lezen van de configuratie door de ActionLauncher-launcher
+com.aliyun.permission.PCM_ACCESS,Toegangsmachtiging voor de PCM-module van Alibaba Cloud
+com.aliyun.permission.TYID_MGR_SERVICE,Toegangsmachtiging voor de TYID-beheerservice van Alibaba Cloud
+com.aliyun.permission.TYID_SERVICE,Toegangsmachtiging voor de TYID-service van Alibaba Cloud
+com.anddoes.launcher.permission.READ_SETTINGS,Machtiging voor het lezen van de launcherconfiguratie door de AndDoes-launcher
+com.anddoes.launcher.permission.UPDATE_COUNT,De AndDoes-launcher werkt de badgeteller bij
+com.anddoes.launcher.permission.WRITE_SETTINGS,De AndDoes-launcher wijzigt de launcherconfiguratie
+com.android.alarm.permission.SET_ALARM,Een wekker instellen
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,De bladwijzers en geschiedenis van de browser lezen
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,De geschiedenis of bladwijzers van de browser schrijven
+com.android.launcher.permission.INSTALL_SHORTCUT,Een app-snelkoppeling op het startscherm aanmaken
+com.android.launcher.permission.READ_SETTINGS,De systeemlauncher leest de launcherconfiguratie
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Een eerder aangemaakte snelkoppeling op het startscherm verwijderen
+com.android.launcher.permission.WRITE_SETTINGS,De systeemlauncher wijzigt de launcherconfiguratie
+com.android.launcher2.permission.READ_SETTINGS,De Launcher2-launcher leest de configuratie
+com.android.launcher2.permission.WRITE_SETTINGS,De Launcher2-launcher wijzigt de configuratie
+com.android.launcher3.permission.READ_SETTINGS,De Launcher3-launcher leest de configuratie
+com.android.launcher3.permission.WRITE_SETTINGS,De Launcher3-launcher wijzigt de configuratie
+com.android.permission.GET_INSTALLED_APPS,Informatie over de lijst met geïnstalleerde apps opvragen
+com.android.providers.tv.permission.READ_EPG_DATA,De EPG-programmagidsgegevens van de tv lezen
+com.android.providers.tv.permission.WRITE_EPG_DATA,De EPG-programmagidsgegevens van de tv schrijven
+com.android.vending.BILLING,Hiermee kan een app de factureringsservice van Google Play gebruiken
+com.android.vending.CHECK_LICENSE,Machtiging voor het controleren van de app-licentie van Google Play
+com.android.voicemail.permission.ADD_VOICEMAIL,Hiermee kan een app voicemail aan het systeem toevoegen
+com.audiocn.karaoke.micmanager.provider,Toegangsmachtiging voor de contentprovider van de microfoonbeheerservice van Changba
+com.bbk.launcher2.permission.READ_SETTINGS,De oude BBK-vivo-launcher leest de configuratie
+com.bbk.launcher2.permission.WRITE_SETTINGS,De oude BBK-vivo-launcher wijzigt de configuratie
+com.chaozh.iReader.permission.C2D_MESSAGE,Machtiging voor C2D-pushberichten van iReader (Zhangyue)
+com.chinamobile.middleware.auth.contentprovider.READ,Machtiging voor het lezen van authenticatiegegevens van de China Mobile-middleware
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,Toegangsmachtiging voor de accountbeheerservice van CIBN-internettelevisie
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,Machtiging voor het lezen van de configuratie door de CyanogenMod Trebuchet-launcher
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Beschermingsmachtiging voor de dynamische niet-geëxporteerde broadcast-ontvanger van ddm.iptools
+com.fede.launcher.permission.READ_SETTINGS,De Fede-launcher leest de launcherconfiguratie
+com.fede.launcher.permission.WRITE_SETTINGS,De Fede-launcher wijzigt de launcherconfiguratie
+com.gau.go.launcherex.permission.READ_SETTINGS,De GO Launcher EX leest de launcherconfiguratie
+com.gau.go.launcherex.permission.WRITE_SETTINGS,De GO Launcher EX wijzigt de launcherconfiguratie
+com.google.android.c2dm.permission.RECEIVE,Machtiging voor het ontvangen van C2DM-cloudpushberichten van Google
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,De Google Store bindt de service voor het traceren van installatiebronnen
+com.google.android.gms.permission.AD_ID,De advertentie-id opvragen; Android 13+
+com.google.android.gms.permission.CAR_FUEL,Brandstofinformatie van het voertuig opvragen
+com.google.android.gms.permission.CAR_SPEED,Snelheidsinformatie van het voertuig opvragen
+com.google.android.launcher.permission.READ_SETTINGS,Machtiging voor het lezen van de configuratie door de native Google-launcher
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,Machtiging voor het verzenden van pushberichten via OPPO HeyTap
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Machtiging voor het lezen van meldingsgegevens van Honor Push
+com.htc.launcher.permission.READ_SETTINGS,De HTC-launcher leest de configuratie
+com.htc.launcher.permission.UPDATE_SHORTCUT,De HTC-launcher werkt de snelkoppeling bij
+com.htc.launcher.permission.WRITE_SETTINGS,De HTC-launcher wijzigt de launcherconfiguratie
+com.huawei.android.launcher.permission.CHANGE_BADGE,Machtiging voor het wijzigen van app-badges door de Huawei-launcher
+com.huawei.android.launcher.permission.READ_SETTINGS,De Huawei-launcher leest de launcherconfiguratie
+com.huawei.android.launcher.permission.WRITE_SETTINGS,De Huawei-launcher wijzigt de launcherconfiguratie
+com.huawei.appmarket.provider.readPermission,Leesmachtiging voor de contentprovider van Huawei AppGallery
+com.huawei.hwid.permission.ACCESS,Toegangsmachtiging voor de HMS-accountservice van Huawei
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,Toegangsmachtiging voor zakelijke interactie van de KTCP AI-agent
+com.ktcp.launcher.PREF_PROVIDER,Toegangsmachtiging voor de contentprovider van de KTCP-launcherconfiguratie
+com.ktcp.svideo.provider,Toegangsmachtiging voor de contentprovider van KTCP-kortevideo's
+com.ktcp.svideo.WebView,Toegangsmachtiging voor de WebView-component van KTCP-kortevideo's
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,Toegangsmachtiging voor de contentprovider van de LBE-privéruimte
+com.lbe.security.permission.LBESEC_PROVIDER,Toegangsmachtiging voor de beveiligingscontentprovider van LBE Security Master
+com.lenovo.launcher.permission.READ_SETTINGS,De Lenovo-launcher leest de launcherconfiguratie
+com.lenovo.launcher.permission.WRITE_SETTINGS,De Lenovo-launcher wijzigt de launcherconfiguratie
+com.majeur.launcher.permission.UPDATE_BADGE,De Majeur-launcher werkt de badge bij
+com.meizu.safe.permission.OPERATE_PUSH,Pushmachtiging van Meizu
+com.mitv.permission.QUERY_DEVICE_INFO,Machtiging voor het opvragen van apparaatgegevens van Xiaomi TV
+com.mitv.tvhome.permission.MANAGE_MEDIA,Machtiging voor het beheren van mediabronnen door de Xiaomi TV-launcher
+com.mstar.android.permissionn.ACCESS_TV_DATA,Machtiging voor het lezen van tv-gegevens van het Mstar-chipsetplatform
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Beschermingsmachtiging voor de dynamische niet-geëxporteerde broadcast-ontvanger van tvbox0.osdX
+com.nd.android.launcher.permission.READ_SETTINGS,De ND-launcher leest de launcherconfiguratie
+com.nd.android.launcher.permission.WRITE_SETTINGS,De ND-launcher wijzigt de launcherconfiguratie
+com.oppo.launcher.permission.READ_SETTINGS,De OPPO-launcher leest de launcherconfiguratie
+com.oppo.launcher.permission.WRITE_SETTINGS,De OPPO-launcher wijzigt de launcherconfiguratie
+com.qihoo.browser.permission.CLOUD_SERVICE,Toegangsmachtiging voor de cloudservice van de 360-browser
+com.qihoo360.home.permission.READ_SETTINGS,De 360-telefoonlauncher leest de launcherconfiguratie
+com.qihoo360.home.permission.WRITE_SETTINGS,De 360-telefoonlauncher wijzigt de launcherconfiguratie
+com.qihoo360.launcher.permission.READ_SETTINGS,De 360-launcher leest de launcherconfiguratie
+com.qihoo360.launcher.permission.WRITE_SETTINGS,De 360-launcher wijzigt de launcherconfiguratie
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,Machtiging voor QQ om cachegegevens extern te lezen
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,Machtiging voor QQ om cachegegevens extern te schrijven
+com.qq.AppService.permission.out.IPC_SERVICE,Machtiging voor externe IPC-communicatie tussen processen via QQ AppService
+com.qq.superuser.READ_PERMISSION,Leesmachtiging voor de QQ-supergebruiker
+com.sec.android.app.twlauncher.READ_SETTINGS,De Samsung TouchWiz-launcher leest de launcherconfiguratie
+com.sec.android.app.twlauncher.WRITE_SETTINGS,De Samsung TouchWiz-launcher wijzigt de launcherconfiguratie
+com.sec.android.provider.badge.permission.READ,Samsung leest de badgegegevens van apps
+com.sec.android.provider.badge.permission.WRITE,Samsung wijzigt de badgegegevens van apps
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Machtiging voor het lezen van variantiën van het apparaatmodel van Sony-tv's
+com.sonyericsson.home.permission.BROADCAST_BADGE,Broadcast voor badge-updates van Sony Ericsson
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Sony-telefoons schrijven badgegegevens
+com.stv.permission.SETTING_ADAPTER,Toegangsmachtiging voor de instellingenadapter van de STV-set-topbox
+com.taobao.statistic.permission.DEVICE_STATE,Machtiging voor het lezen van de apparaatstatus door de Taobao-statistiekenmodule
+com.tencent.android.qqdownloader.component_security,Beveiligingsmachtiging voor componenten van Yingyongbao
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Machtiging voor het verwerken van pushberichten van Yingyongbao
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Toegangsmachtiging voor de push-contentprovider van Yingyongbao
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Machtiging voor TDOS-diagnosebroadcasts van Yingyongbao
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Machtiging voor TMF-statistiekverzameling van Yingyongbao
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Machtiging voor het ontvangen van XG Push-berichten van Yingyongbao
+com.tencent.android.qqdownloader.theme.permission,Toegangsmachtiging voor thema's van Yingyongbao
+com.tencent.android.qqdownloader.vfs.broadcast,Broadcastmachtiging voor het virtuele bestandssysteem van Yingyongbao
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Broadcastmachtiging voor gebeurtenissen van de Yingyongbao-assistent
+com.tencent.permission.VIRUS_SCAN,Machtiging voor virusscans van Tencent Security
+com.tencent.qqmusictv.playerservice,Toegangsmachtiging voor de afspeelservice van QQ Music TV
+com.ut.permission.DEVICE_STATE,Machtiging voor het lezen van de apparaatstatus door de UT-component
+com.vivo.notification.permission.BADGE,Machtiging voor het wijzigen van app-badges door vivo
+com.vivo.notification.permission.BADGE_ICON,vivo wijzigt het pictogram van de app-badge
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Interne toegangsmachtiging voor Xiaomi Push
+com.xiaomi.permission.AUTH_THIRDPAY,Authenticatiemachtiging voor externe betalingen van Xiaomi
+com.youku.passport.SHARE_ACCOUNT,Toegangsmachtiging voor het delen van Youku-accounts
+com.yunos.cloudapp.permission.SERVER_RECEIVER,Machtiging voor het ontvangen van serverbroadcasts van Yunos-cloudapps
+com.yunos.datacenter.permission.READ,Machtiging voor het lezen van gegevens uit het Yunos-datacenter
+com.yunos.datacenter.permission.SYSTEM,Toegangsmachtiging op systeemniveau voor het Yunos-datacenter
+com.yunos.datacenter.permission.WRITE,Machtiging voor het schrijven van gegevens naar het Yunos-datacenter
+com.yunos.tv.permission.homeshell.provider,Toegangsmachtiging voor de contentprovider van de Yunos TV-home-shell
+com.yunos.tv.permission.InterDeviceCommunicatorService,Machtiging voor de communicatieservice tussen apparaten van Yunos TV
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,Machtiging voor de multiscreen-startservice van Yunos TV-video
+com.yunos.tvtaobao.yunosuuid.getuuid,Machtiging voor Taobao TV op YunOS om de UUID-identificatie van het apparaat op te vragen
+disabled_android.permission.READ_PHONE_STATE,Markeert de uitgeschakelde READ_PHONE_STATE-machtiging voor het lezen van de telefoonstatus; geen native systeemmachtiging; gebruikt als markering bij het parseren van APK's
+droidlogic.permission.SYSTEM_CONTROL,Machtiging voor systeembeheer van het Amlogic DroidLogic-chipsetplatform
+home.solo.launcher.free.permission.READ_SETTINGS,Machtiging voor het lezen van de launcherconfiguratie door de Solo-launcher
+oicq.wlogin_sdk.permission.WloginProvider.READ,Machtiging voor het lezen van accountgegevens door de QQ Login SDK
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,Machtiging voor het schrijven van accountgegevens door de QQ Login SDK
+org.adw.launcher.permission.READ_SETTINGS,Machtiging voor het lezen van de launcherconfiguratie door de ADW-launcher
+org.adw.launcher.permission.WRITE_SETTINGS,Machtiging voor het wijzigen van de launcherconfiguratie door de ADW-launcher
+org.adwfreak.launcher.permission.READ_SETTINGS,Machtiging voor het lezen van de launcherconfiguratie door de ADW Freak-launcher
+org.adwfreak.launcher.permission.WRITE_SETTINGS,Machtiging voor het wijzigen van de launcherconfiguratie door de ADW Freak-launcher

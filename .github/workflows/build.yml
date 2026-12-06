@@ -1,0 +1,37 @@
+name: Build ApkInfoViewer
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v6
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v3
+
+      - name: Build with MSBuild
+        run: msbuild ApkInfoViewer.csproj /p:Configuration=Release
+
+      - name: Prepare Release folders
+        shell: pwsh
+        run: |
+          Get-FileHash ".\bin\Release\ApkInfoViewer.exe" -Algorithm SHA256 | Format-List Algorithm,Hash | Out-File ".\bin\Release\ApkInfoViewer.exe.hash.txt"
+          New-Item -Path .\bin\Release\tools -ItemType Directory -Force
+          Set-Content -Path .\bin\Release\tools\.gitkeep -Value "Add tools here if you need." -Encoding UTF8
+          New-Item -Path .\bin\Release\docs -ItemType Directory -Force
+          Get-ChildItem -Path .\bin\Release -File -Filter *.md | Move-Item -Destination .\bin\Release\docs
+          if (Test-Path .\bin\Release\LICENSE) { Move-Item .\bin\Release\LICENSE .\bin\Release\docs }
+
+      - name: Archive Release (exclude pdb)
+        uses: actions/upload-artifact@v7
+        with:
+          name: ApkInfoViewer-Release
+          path: |
+            bin/Release/**
+            !bin/Release/**/*.pdb

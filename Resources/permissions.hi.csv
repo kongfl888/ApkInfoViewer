@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,सभी डाउनलोड रिकॉर्ड डेटा पढ़ना; सिस्टम हस्ताक्षर अनुमति
+android.permission.ACCESS_BACKGROUND_LOCATION,ऐप को पृष्ठभूमि में लगातार स्थान जानकारी प्राप्त करने की अनुमति; Android10+ रनटाइम अनुमति
+android.permission.ACCESS_CACHE_FILESYSTEM,कैश फ़ाइल सिस्टम तक पहुँच; सिस्टम हस्ताक्षर अनुमति
+android.permission.ACCESS_CHECKIN_PROPERTIES,चेक-इन डेटाबेस प्रॉपर्टी तालिका को पढ़ने या लिखने की अनुमति
+android.permission.ACCESS_COARSE_LOCATION,ऐप को WiFi या मोबाइल बेस स्टेशन के माध्यम से अनुमानित स्थान प्राप्त करने की अनुमति
+android.permission.ACCESS_DOWNLOAD_MANAGER,सिस्टम डाउनलोड मैनेजर तक पहुँच
+android.permission.ACCESS_FINE_LOCATION,ऐप को GPS के माध्यम से सटीक स्थान प्राप्त करने की अनुमति
+android.permission.ACCESS_GPS,GPS लोकेशन मॉड्यूल तक पहुँच; पुराना API अब अप्रचलित
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,ऐप को अतिरिक्त स्थान प्रदान करने वाले कमांड तक पहुँचने की अनुमति
+android.permission.ACCESS_MEDIA_LOCATION,फ़ोटो में एम्बेड की गई भू-स्थान जानकारी पढ़ने की अनुमति; Android10+
+android.permission.ACCESS_MOCK_LOCATION,ऐप को परीक्षण हेतु नकली स्थान बनाने की अनुमति
+android.permission.ACCESS_MTK_MMHW,MediaTek मल्टीमीडिया हार्डवेयर एक्सेस अनुमति
+android.permission.ACCESS_NETWORK_STATE,ऐप को नेटवर्क जानकारी की स्थिति प्राप्त करने की अनुमति
+android.permission.ACCESS_NOTIFICATION_POLICY,सूचना डू-नॉट-डिस्टर्ब मोड नीति सेटिंग तक पहुँच
+android.permission.ACCESS_SUPERUSER,root सुपरयूज़र एक्सेस अनुमति प्राप्त करना
+android.permission.ACCESS_SURFACE_FLINGER,निम्न-स्तरीय ग्राफ़िक्स डिस्प्ले समर्थन; गेम और कैमरा प्रीव्यू तथा निम्न-स्तरीय स्क्रीनशॉट के लिए उपयोग; केवल सिस्टम हस्ताक्षरित ऐप्स के लिए उपलब्ध
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,मौसम घड़ी कंटेंट प्रोवाइडर तक पहुँच
+android.permission.ACCESS_WIFI_STATE,ऐप को WiFi नेटवर्क स्थिति जानकारी तक पहुँचने की अनुमति
+android.permission.ACCOUNT_MANAGER,खाता सत्यापन जानकारी प्राप्त करना; मुख्यतः GMail खाता जानकारी; केवल सिस्टम-स्तरीय प्रक्रियाओं के लिए उपलब्ध
+android.permission.ACTIVITY_RECOGNITION,उपयोगकर्ता की शारीरिक गतिविधि; कदम गणना आदि व्यायाम डेटा पहचानने की अनुमति; Android10+ रनटाइम अनुमति
+android.permission.ALARM_LOCK,अलार्म लॉक; अलार्म सेवा को चालू रखता है; अप्रचलित
+android.permission.ANSWER_PHONE_CALLS,ऐप को इनकमिंग कॉल उठाने की अनुमति; Android8.0+ रनटाइम अनुमति
+android.permission.AUTHENTICATE_ACCOUNTS,प्रोग्राम को खाता सत्यापन के माध्यम से खाता प्रबंधन संबंधी जानकारी तक पहुँचने की अनुमति
+android.permission.BATTERY_STATS,बैटरी पावर सांख्यिकी जानकारी प्राप्त करना; केवल सिस्टम हस्ताक्षरित ऐप्स के लिए उपलब्ध
+android.permission.BIND_ACCESSIBILITY_SERVICE,एक्सेसिबिलिटी सेवा अनुमति; क्लिक सिम्युलेट कर सकती है और स्क्रीन सामग्री पढ़ सकती है; उच्च-जोखिम विशेष अनुमति
+android.permission.BIND_APPWIDGET,प्रोग्राम को appWidget सेवा को विजेट डेटाबेस तक पहुँचने के लिए कहने की अनुमति; केवल सिस्टम द्वारा उपयोग
+android.permission.BIND_DEVICE_ADMIN,सिस्टम एडमिनिस्ट्रेटर रिसीवर का अनुरोध; केवल सिस्टम द्वारा उपयोग
+android.permission.BIND_INPUT_METHOD,InputMethodService इनपुट विधि सेवा का अनुरोध; केवल सिस्टम द्वारा उपयोग
+android.permission.BIND_NFC_SERVICE,NFC कार्ड इम्यूलेशन सेवा को बाइंड करना; केवल सिस्टम के लिए उपलब्ध
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,सिस्टम सूचना सामग्री को सुनना और पढ़ना; विशेष अनुमति
+android.permission.BIND_PRINT_SERVICE,प्रिंट सेवा को बाइंड करना; केवल सिस्टम के लिए उपलब्ध
+android.permission.BIND_QUICK_SETTINGS_TILE,क्विक सेटिंग्स टाइल सेवा को बाइंड करना; केवल सिस्टम के लिए उपलब्ध
+android.permission.BIND_REMOTEVIEWS,RemoteViewsService सेवा के माध्यम से अनुरोध; केवल सिस्टम द्वारा उपयोग
+android.permission.BIND_SCREENING_SERVICE,कॉल स्क्रीनिंग और फ़िल्टरिंग सेवा को बाइंड करना; केवल सिस्टम के लिए उपलब्ध
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,टेलीकॉम कॉल कनेक्शन सेवा को बाइंड करना; केवल सिस्टम के लिए उपलब्ध
+android.permission.BIND_VOICE_INTERACTION,वॉइस इंटरैक्शन सेवा को बाइंड करना; केवल सिस्टम के लिए उपलब्ध
+android.permission.BIND_WALLPAPER,WallpaperService वॉलपेपर सेवा के माध्यम से अनुरोध; केवल सिस्टम द्वारा उपयोग
+android.permission.BLUETOOTH,ऐप को पहले से पेयर किए गए ब्लूटूथ उपकरणों से कनेक्ट करने की अनुमति
+android.permission.BLUETOOTH_ADMIN,ऐप को ब्लूटूथ उपकरण खोजने और पेयर करने की अनुमति
+android.permission.BLUETOOTH_ADVERTISE,दूसरों द्वारा खोजे जाने के लिए ब्लूटूथ प्रसारण चालू करना; Android12+
+android.permission.BLUETOOTH_CONNECT,पेयर किए गए उपकरणों से ब्लूटूथ कनेक्ट करना; Android12+
+android.permission.BLUETOOTH_SCAN,ब्लूटूथ उपकरण स्कैन अनुमति; Android12+ में पुराने BLUETOOTH_ADMIN का स्थान लेता है
+android.permission.BODY_SENSORS,शरीर सेंसर डेटा (हृदय गति और रक्त ऑक्सीजन आदि) तक पहुँचने की अनुमति
+android.permission.boot_tvshop_service,बूट पर TV शॉपिंग सेवा शुरू करना; कस्टम अनुमति
+android.permission.BRICK,फ़ोन को अक्षम कर सकता है; उच्च-जोखिम अनुमति; डिवाइस को ब्रिक कर सकता है; केवल सिस्टम हस्ताक्षर के लिए उपलब्ध
+android.permission.BROADCAST_PACKAGE_REMOVED,ऐप हटाए जाने पर ब्रॉडकास्ट ट्रिगर करना
+android.permission.BROADCAST_SMS,SMS प्राप्त होने पर ब्रॉडकास्ट ट्रिगर करना
+android.permission.BROADCAST_STICKY,ऐप को स्टिकी ब्रॉडकास्ट भेजने की अनुमति
+android.permission.BROADCAST_WAP_PUSH,WAP PUSH सेवा को संदेश प्राप्त होने पर ब्रॉडकास्ट ट्रिगर करना
+android.permission.CALL_PHONE,ऐप को डायलर UI से गुज़रे बिना फ़ोन कॉल शुरू करने की अनुमति
+android.permission.CALL_PRIVILEGED,प्रोग्राम को कॉल करने की अनुमति; सिस्टम डायलर UI को बदलता है; सिस्टम हस्ताक्षर अनुमति
+android.permission.CAMERA,ऐप को फ़ोटो लेने के लिए कैमरा एक्सेस करने की अनुमति
+android.permission.CELL_PHONE_MASTER_EX,फ़ोन ऑप्टिमाइज़र मास्टर विस्तार अनुमति
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,ऐप कंपोनेंट की सक्षम स्थिति बदलना; सिस्टम हस्ताक्षर अनुमति
+android.permission.CHANGE_CONFIGURATION,वर्तमान ऐप को सिस्टम कॉन्फ़िगरेशन बदलने की अनुमति; जैसे लोकेशन मोड
+android.permission.CHANGE_NETWORK_STATE,ऐप को नेटवर्क कनेक्शन स्थिति बदलने की अनुमति
+android.permission.CHANGE_WIFI_MULTICAST_STATE,WiFi मल्टीकास्ट स्थिति बदलना
+android.permission.CHANGE_WIFI_STATE,ऐप को WiFi कनेक्शन स्थिति बदलने की अनुमति
+android.permission.CLEAR_APP_CACHE,ऐप कैश साफ़ करना
+android.permission.CLEAR_APP_USER_DATA,ऐप का उपयोगकर्ता डेटा साफ़ करना
+android.permission.CONNECTIVITY_INTERNAL,नेटवर्क कनेक्शन के आंतरिक निम्न-स्तरीय इंटरफ़ेस तक पहुँच; सिस्टम हस्ताक्षर अनुमति
+android.permission.CONTROL_LOCATION_UPDATES,मोबाइल नेटवर्क लोकेशन जानकारी की अद्यतन स्थिति बदलने की अनुमति
+android.permission.CWJ_GROUP,CWJ खाता समूह को निम्न-स्तरीय जानकारी तक पहुँचने की अनुमति
+android.permission.DELETE_CACHE_FILES,ऐप को कैश फ़ाइलें हटाने की अनुमति
+android.permission.DELETE_PACKAGES,ऐप को अन्य ऐप्स हटाने की अनुमति
+android.permission.DEVICE_POWER,निम्न-स्तरीय पावर प्रबंधन तक पहुँच; सिस्टम हस्ताक्षर अनुमति
+android.permission.DIAGNOSTIC,प्रोग्राम को डायग्नोस्टिक संसाधन पढ़ने और लिखने की अनुमति
+android.permission.DISABLE_KEYGUARD,ऐप को कीगार्ड अक्षम करने की अनुमति
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,पृष्ठभूमि में बिना सूचना दिखाए फ़ाइल डाउनलोड करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.DUMP,सिस्टम dump डिबग जानकारी प्राप्त करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.EXPAND_STATUS_BAR,प्रोग्राम को स्टेटस बार खोलने या बंद करने की अनुमति
+android.permission.FACTORY_TEST,फ़ैक्टरी टेस्ट मोड चलाने की अनुमति; सिस्टम हस्ताक्षर अनुमति
+android.permission.FILTER_EVENTS,सिस्टम इनपुट इवेंट फ़िल्टर करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.FLASHLIGHT,ऐप को फ़्लैशलाइट एक्सेस करने की अनुमति
+android.permission.FORCE_BACK,ज़बरदस्ती बैक बटन ट्रिगर करना; चाहे Activity शीर्ष स्तर पर हो या नहीं
+android.permission.FORCE_STOP_PACKAGES,अन्य ऐप पैकेज ज़बरदस्ती बंद करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.FORCESTOPPACKAGES,ऐप पैकेज ज़बरदस्ती बंद करना; सिस्टम हस्ताक्षर अनुमति (उपनाम FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,ऐप को फ़ोरग्राउंड सेवा शुरू करने की अनुमति
+android.permission.FOREGROUND_SERVICE_CAMERA,कैमरा प्रकार की फ़ोरग्राउंड सेवा; Android12+
+android.permission.FOREGROUND_SERVICE_LOCATION,लोकेशन प्रकार की फ़ोरग्राउंड सेवा; Android12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,मीडिया प्लेबैक प्रकार की फ़ोरग्राउंड सेवा; Android12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,माइक्रोफ़ोन प्रकार की फ़ोरग्राउंड सेवा; Android12+
+android.permission.GET_ACCOUNTS,ऐप को खाता सूची तक पहुँचने की अनुमति
+android.permission.GET_PACKAGE_SIZE,ऐप द्वारा उपयोग किए गए संग्रहण आकार का पता लगाना
+android.permission.GET_TASKS,ऐप को वर्तमान या हाल में चले कार्यों की जानकारी प्राप्त करने की अनुमति (अप्रचलित)
+android.permission.GLOBAL_SEARCH,प्रोग्राम को वैश्विक खोज सुविधा का उपयोग करने की अनुमति
+android.permission.HARDWARE_TEST,हार्डवेयर सहायक उपकरणों तक पहुँच; हार्डवेयर परीक्षण के लिए उपयोग
+android.permission.INJECT_EVENTS,कुंजी और ट्रैकबॉल आदि निम्न-स्तरीय इनपुट इवेंट इंजेक्ट करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.INSTALL_LOCATION_PROVIDER,लोकेशन प्रोवाइडर इंस्टॉल करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.INSTALL_PACKAGES,ऐप को ऐप्स इंस्टॉल करने की अनुमति
+android.permission.INTERACT_ACROSS_USERS,उपयोगकर्ता स्थानों के बीच इंटरैक्शन; प्रतिबंधित सिस्टम अनुमति
+android.permission.INTERACT_ACROSS_USERS_FULL,पूर्ण क्रॉस-यूज़र इंटरैक्शन अनुमति; सिस्टम हस्ताक्षर अनुमति
+android.permission.INTERNAL_SYSTEM_WINDOW,सिस्टम आंतरिक विंडो खोलना; तृतीय-पक्ष ऐप्स के लिए उपलब्ध नहीं
+android.permission.INTERNET,ऐप को नेटवर्क कनेक्शन तक पहुँचने की अनुमति
+android.permission.KILL_BACKGROUND_PROCESSES,ऐप को पृष्ठभूमि प्रक्रियाएँ समाप्त करने की अनुमति
+android.permission.MANAGE_ACCOUNTS,ऐप को खाता सूची प्रबंधित करने की अनुमति
+android.permission.MANAGE_APP_TOKENS,विंडो बनाना; नष्ट करना और Z-अक्ष स्तर प्रबंधित करना; केवल सिस्टम द्वारा उपयोग
+android.permission.MANAGE_DOCUMENTS,डॉक्यूमेंट प्रोवाइडर तक पहुँच; दस्तावेज़ फ़ाइलें प्रबंधित करना
+android.permission.MANAGE_EXTERNAL_STORAGE,सभी फ़ाइल एक्सेस अनुमति प्रबंधित करना; Android11+ विशेष अनुमति
+android.permission.MANAGE_MEDIA,मीडिया फ़ाइलें प्रबंधित करना; Android12+
+android.permission.MANAGE_USERS,बहु-उपयोगकर्ता मोड प्रबंधित करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.MASTER_CLEAR,सॉफ़्ट फ़ॉर्मेट निष्पादित करना; सिस्टम कॉन्फ़िगरेशन जानकारी हटाना; सिस्टम हस्ताक्षर अनुमति
+android.permission.MIPUSH_RECEIVE,Xiaomi पुश सेवा Client SDK प्राप्ति अनुमति
+android.permission.MODIFY_AUDIO_SETTINGS,सिस्टम ध्वनि सेटिंग जानकारी संशोधित करना
+android.permission.MODIFY_NETWORK_ACCOUNTING,नेटवर्क ट्रैफ़िक सांख्यिकी लेखा जानकारी संशोधित करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.MODIFY_PHONE_STATE,फ़ोन स्थिति संशोधित करना; जैसे एयरप्लेन मोड; सिस्टम हस्ताक्षर अनुमति
+android.permission.MOUNT_FORMAT_FILESYSTEMS,हटाने योग्य फ़ाइल सिस्टम को फ़ॉर्मेट करना; जैसे SD कार्ड फ़ॉर्मेट करना
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,ऐप को बाहरी फ़ाइल सिस्टम माउंट और अनमाउंट करने की अनुमति
+android.permission.MTWEAK_FORUM,mTweak समुदाय का उपयोग करने की अनुमति
+android.permission.MTWEAK_USER,mTweak उपयोगकर्ता को उन्नत सिस्टम अनुमतियों तक पहुँचने की अनुमति
+android.permission.NEARBY_WIFI_DEVICES,आस-पास के WiFi उपकरण स्कैन करना; Android13+; लोकेशन अनुमति की आवश्यकता नहीं
+android.permission.NFC,ऐप को NFC निकट-क्षेत्र संचार संचालन करने की अनुमति
+android.permission.PACKAGE_USAGE_STATS,ऐप उपयोग सांख्यिकी और फ़ोरग्राउंड रनिंग रिकॉर्ड पढ़ने की अनुमति; विशेष अनुमति
+android.permission.PERSISTENT_ACTIVITY,स्थायी Activity बनाना; यह API अप्रचलित के रूप में चिह्नित है
+android.permission.POST_NOTIFICATIONS,ऐप को सूचनाएँ भेजने की अनुमति; Android13+ रनटाइम अनुमति
+android.permission.PROCESS_OUTGOING_CALLS,आउटगोइंग कॉल की निगरानी; संशोधन या अवरोधन
+android.permission.QUERY_ALL_PACKAGES,डिवाइस पर स्थापित सभी ऐप पैकेज नामों की क्वेरी करने की अनुमति; Android11+
+android.permission.READ_APP_BADGE,ऐप बैज जानकारी पढ़ना
+android.permission.READ_BASIC_PHONE_STATE,बुनियादी फ़ोन स्थिति जानकारी पढ़ना; हल्की फ़ोन स्थिति अनुमति
+android.permission.READ_CALENDAR,ऐप को उपयोगकर्ता कैलेंडर डेटा पढ़ने की अनुमति
+android.permission.READ_CALL_LOG,ऐप को कॉल लॉग पढ़ने की अनुमति
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,पृष्ठभूमि में क्लिपबोर्ड सामग्री पढ़ना; उच्च संस्करण सिस्टम में प्रतिबंध है
+android.permission.READ_CONTACTS,ऐप को उपयोगकर्ता संपर्क डेटा पढ़ने की अनुमति
+android.permission.READ_EXTERNAL_STORAGE,ऐप को बाहरी संग्रहण पढ़ने की अनुमति
+android.permission.READ_FRAME_BUFFER,निम्न-स्तरीय स्क्रीनशॉट हेतु फ़्रेम बफ़र पढ़ना; सिस्टम हस्ताक्षर अनुमति
+android.permission.READ_INPUT_STATE,कुंजी इनपुट स्थिति पढ़ना; केवल सिस्टम द्वारा उपयोग
+android.permission.READ_LOGS,सिस्टम निम्न-स्तरीय लॉग पढ़ना; सिस्टम हस्ताक्षर अनुमति
+android.permission.READ_MEDIA_AUDIO,ऑडियो मीडिया फ़ाइलों तक पहुँचने की अनुमति; Android13+ रनटाइम अनुमति
+android.permission.READ_MEDIA_IMAGES,चित्र और फ़ोटो मीडिया फ़ाइलों तक पहुँचने की अनुमति; Android13+ रनटाइम अनुमति
+android.permission.READ_MEDIA_VIDEO,वीडियो मीडिया फ़ाइलों तक पहुँचने की अनुमति; Android13+ रनटाइम अनुमति
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,उपयोगकर्ता द्वारा आंशिक रूप से चयनित चित्र और वीडियो तक पहुँच; Android14+ फ़ोटो पिकर अनुमति
+android.permission.READ_NETWORK_USAGE_HISTORY,नेटवर्क ट्रैफ़िक उपयोग इतिहास रिकॉर्ड पढ़ना; सिस्टम हस्ताक्षर अनुमति
+android.permission.READ_OWNER_DATA,डिवाइस मालिक खाता डेटा पढ़ना; सिस्टम हस्ताक्षर अनुमति
+android.permission.READ_PHONE_NUMBERS,इस डिवाइस का फ़ोन नंबर पढ़ने की अनुमति; Android11+ रनटाइम अनुमति
+android.permission.READ_PHONE_STATE,ऐप को फ़ोन स्थिति तक पहुँचने की अनुमति
+android.permission.READ_PROFILE,ऐप को उपयोगकर्ता व्यक्तिगत प्रोफ़ाइल डेटा पढ़ने की अनुमति
+android.permission.READ_SECURE_SETTINGS,सिस्टम सुरक्षा सेटिंग आइटम पढ़ना; सिस्टम हस्ताक्षर अनुमति
+android.permission.READ_SETTINGS,सामान्य सिस्टम सेटिंग पढ़ना; अप्रचलित
+android.permission.READ_SMS,ऐप को SMS सामग्री पढ़ने की अनुमति
+android.permission.READ_SYNC_SETTINGS,Google ऑनलाइन सिंक सेटिंग पढ़ना
+android.permission.READ_SYNC_STATS,Google ऑनलाइन सिंक स्थिति सांख्यिकी पढ़ना
+android.permission.REAL_GET_TASKS,सभी वास्तविक चल रहे कार्यों की जानकारी प्राप्त करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.REBOOT,प्रोग्राम को डिवाइस पुनः आरंभ करने की अनुमति; सिस्टम हस्ताक्षर अनुमति
+android.permission.RECEIVE_BOOT_COMPLETED,ऐप को सिस्टम बूट पूर्ण होने का ब्रॉडकास्ट प्राप्त करने की अनुमति
+android.permission.RECEIVE_MMS,ऐप को MMS मल्टीमीडिया संदेश प्राप्त करने की अनुमति
+android.permission.RECEIVE_SMS,ऐप को SMS प्राप्त करने की अनुमति
+android.permission.RECEIVE_USER_PRESENT,उपयोगकर्ता द्वारा स्क्रीन अनलॉक करने का ब्रॉडकास्ट प्राप्त करना
+android.permission.RECEIVE_WAP_PUSH,WAP PUSH पुश संदेश प्राप्त करना
+android.permission.RECORD_AUDIO,ऐप को ऑडियो रिकॉर्ड करने की अनुमति
+android.permission.REORDER_TASKS,सिस्टम कार्यों का Z-अक्ष क्रम पुनः व्यवस्थित करना
+android.permission.REQUEST_DELETE_PACKAGES,ऐप पैकेज अनइंस्टॉल करने का अनुरोध
+android.permission.REQUEST_INSTALL_PACKAGES,ऐप को पैकेज इंस्टॉल करने की अनुमति का अनुरोध करने देना
+android.permission.RESTART_PACKAGES,ऐप को अन्य ऐप्स पुनः आरंभ करने की अनुमति (अप्रचलित)
+android.permission.RUN_INSTRUMENTATION,Instrumentation परीक्षण कंपोनेंट चलाना; सिस्टम हस्ताक्षर अनुमति
+android.permission.SCHEDULE_EXACT_ALARM,ऐप द्वारा सटीक अलार्म का उपयोग; उपयोगकर्ता प्राधिकरण आवश्यक
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,डाउनलोड पूर्ण होने का ब्रॉडकास्ट इंटेंट प्राप्त करना
+android.permission.SEND_RESPOND_VIA_MESSAGE,कॉल आने पर SMS के माध्यम से जवाब देने की अनुमति
+android.permission.SEND_SMS,ऐप को SMS भेजने की अनुमति
+android.permission.SET_ACTIVITY_WATCHER,Activity वॉचर सेट करना; मुख्यतः monkey परीक्षण के लिए उपयोग
+android.permission.SET_ALWAYS_FINISH,प्रोग्राम पृष्ठभूमि में जाने पर सीधे बंद हो या नहीं यह सेट करना
+android.permission.SET_ANIMATION_SCALE,वैश्विक एनिमेशन स्केल अनुपात सेट करना
+android.permission.SET_DEBUG_APP,डिबग ऐप चिह्नित करना; मुख्यतः विकास और डिबगिंग के लिए उपयोग
+android.permission.SET_ORIENTATION,स्क्रीन ओरिएंटेशन ज़बरदस्ती सेट करना; सामान्य तृतीय-पक्ष ऐप्स के लिए उपलब्ध नहीं
+android.permission.SET_PREFERRED_APPLICATIONS,डिफ़ॉल्ट ऐप पैरामीटर सेट करना; यह API अब अमान्य है
+android.permission.SET_PROCESS_LIMIT,सिस्टम की अधिकतम प्रक्रिया संख्या सीमा सेट करना
+android.permission.SET_TIME,सिस्टम समय संशोधित करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.SET_TIME_ZONE,सिस्टम समय क्षेत्र संशोधित करना
+android.permission.SET_WALLPAPER,ऐप को वॉलपेपर सेट करने की अनुमति
+android.permission.SET_WALLPAPER_HINTS,वॉलपेपर प्रदर्शन सुझाव पैरामीटर सेट करना
+android.permission.SIGNAL_PERSISTENT_PROCESSES,स्थायी प्रक्रियाओं को सिस्टम सिग्नल भेजना
+android.permission.STATUS_BAR,स्टेटस बार को खोलना; बंद करना और अक्षम करना नियंत्रित करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.SUBSCRIBED_FEEDS_READ,सदस्यता जानकारी डेटाबेस तक पहुँच
+android.permission.SUBSCRIBED_FEEDS_WRITE,सदस्यता जानकारी डेटाबेस में लिखना या संशोधित करना
+android.permission.SYSTEM_ALERT_WINDOW,ऐप को सिस्टम विंडो प्रदर्शित करने की अनुमति
+android.permission.SYSTEM_OVERLAY_WINDOW,सिस्टम-स्तरीय ओवरले विंडो प्रदर्शन अनुमति; सिस्टम हस्ताक्षर अनुमति
+android.permission.UPDATE_APP_OPS_STATS,ऐप संचालन सांख्यिकी डेटा अद्यतन करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.UPDATE_DEVICE_STATS,डिवाइस स्थिति सांख्यिकी डेटा अद्यतन करना
+android.permission.USE_BIOMETRIC,बायोमेट्रिक हार्डवेयर का उपयोग; फ़िंगरप्रिंट और फ़ेस पहचान समर्थित
+android.permission.USE_CREDENTIALS,ऐप को सत्यापन टोकन का अनुरोध करने की अनुमति
+android.permission.USE_EXACT_ALARM,सटीक अलार्म का उपयोग; उपयोगकर्ता पॉपअप पुष्टि की आवश्यकता नहीं; लक्ष्य SDK31+
+android.permission.USE_FINGERPRINT,फ़िंगरप्रिंट हार्डवेयर का उपयोग (अप्रचलित; USE_BIOMETRIC की सिफ़ारिश)
+android.permission.USE_SIP,प्रोग्राम को SIP वीडियो कॉल सेवा का उपयोग करने की अनुमति
+android.permission.VIBRATE,ऐप को वाइब्रेटर एक्सेस करने की अनुमति
+android.permission.WAKE_LOCK,ऐप को PowerManager के WakeLocks का उपयोग करके स्लीप के दौरान प्रक्रिया चालू रखने की अनुमति
+android.permission.WRITE_APN_SETTINGS,GPRS एक्सेस पॉइंट (APN) सेटिंग लिखना; सिस्टम हस्ताक्षर अनुमति
+android.permission.WRITE_CALENDAR,ऐप को कैलेंडर डेटा लिखने की अनुमति
+android.permission.WRITE_CALL_LOG,ऐप को कॉल लॉग लिखने की अनुमति
+android.permission.WRITE_CONTACTS,ऐप को उपयोगकर्ता संपर्क डेटा लिखने की अनुमति
+android.permission.WRITE_EXTERNAL_STORAGE,ऐप को बाहरी संग्रहण में लिखने की अनुमति
+android.permission.WRITE_GSERVICES,Google Map सेवा कॉन्फ़िगरेशन डेटा लिखना
+android.permission.WRITE_MEDIA_STORAGE,मीडिया संग्रहण लाइब्रेरी डेटा संशोधित करना; सिस्टम हस्ताक्षर अनुमति
+android.permission.WRITE_OWNER_DATA,डिवाइस मालिक खाता डेटा लिखना; सिस्टम हस्ताक्षर अनुमति
+android.permission.WRITE_SECURE_SETTINGS,ऐप को सुरक्षित सिस्टम सेटिंग पढ़ने या लिखने की अनुमति
+android.permission.WRITE_SETTINGS,ऐप को सिस्टम सेटिंग पढ़ने या लिखने की अनुमति
+android.permission.WRITE_SMS,ऐप को SMS लिखने की अनुमति
+android.permission.WRITE_SYNC_SETTINGS,Google ऑनलाइन सिंक सेटिंग संशोधित करने की अनुमति
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,ZTE डिवाइस HeartService सेवा प्रबंधन अनुमति; ZTE निर्माता की कस्टम अनुमति
+cn.nubia.launcher.permission.READ_SETTINGS,Nubia लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+cn.nubia.launcher.permission.WRITE_SETTINGS,Nubia लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.actionlauncher.playstore.permission.READ_SETTINGS,ActionLauncher लॉन्चर कॉन्फ़िगरेशन पढ़ने की अनुमति
+com.aliyun.permission.PCM_ACCESS,Alibaba Cloud PCM मॉड्यूल एक्सेस अनुमति
+com.aliyun.permission.TYID_MGR_SERVICE,Alibaba Cloud TYID प्रबंधन सेवा एक्सेस अनुमति
+com.aliyun.permission.TYID_SERVICE,Alibaba Cloud TYID सेवा एक्सेस अनुमति
+com.anddoes.launcher.permission.READ_SETTINGS,AndDoes लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ने की अनुमति
+com.anddoes.launcher.permission.UPDATE_COUNT,AndDoes लॉन्चर द्वारा बैज गणना अद्यतन करना
+com.anddoes.launcher.permission.WRITE_SETTINGS,AndDoes लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.android.alarm.permission.SET_ALARM,अलार्म रिमाइंडर सेट करना
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,ब्राउज़र बुकमार्क और इतिहास पढ़ना
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,ब्राउज़र इतिहास या बुकमार्क लिखना
+com.android.launcher.permission.INSTALL_SHORTCUT,लॉन्चर पर ऐप शॉर्टकट बनाना
+com.android.launcher.permission.READ_SETTINGS,सिस्टम लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन सेटिंग पढ़ना
+com.android.launcher.permission.UNINSTALL_SHORTCUT,लॉन्चर पर बनाए गए शॉर्टकट हटाना
+com.android.launcher.permission.WRITE_SETTINGS,सिस्टम लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन सेटिंग संशोधित करना
+com.android.launcher2.permission.READ_SETTINGS,Launcher2 लॉन्चर कॉन्फ़िगरेशन सेटिंग पढ़ना
+com.android.launcher2.permission.WRITE_SETTINGS,Launcher2 लॉन्चर कॉन्फ़िगरेशन सेटिंग संशोधित करना
+com.android.launcher3.permission.READ_SETTINGS,Launcher3 लॉन्चर कॉन्फ़िगरेशन सेटिंग पढ़ना
+com.android.launcher3.permission.WRITE_SETTINGS,Launcher3 लॉन्चर कॉन्फ़िगरेशन सेटिंग संशोधित करना
+com.android.permission.GET_INSTALLED_APPS,स्थापित ऐप्स की सूची जानकारी प्राप्त करना
+com.android.providers.tv.permission.READ_EPG_DATA,TV EPG प्रोग्राम गाइड डेटा पढ़ना
+com.android.providers.tv.permission.WRITE_EPG_DATA,TV EPG प्रोग्राम गाइड डेटा लिखना
+com.android.vending.BILLING,ऐप को Google Play बिलिंग सेवा का उपयोग करने की अनुमति
+com.android.vending.CHECK_LICENSE,Google Play ऐप लाइसेंस सत्यापन अनुमति
+com.android.voicemail.permission.ADD_VOICEMAIL,ऐप को सिस्टम में वॉइसमेल जोड़ने की अनुमति
+com.audiocn.karaoke.micmanager.provider,Changba माइक्रोफ़ोन प्रबंधन सेवा कंटेंट प्रोवाइडर एक्सेस अनुमति
+com.bbk.launcher2.permission.READ_SETTINGS,BBK vivo पुराने लॉन्चर द्वारा कॉन्फ़िगरेशन पढ़ना
+com.bbk.launcher2.permission.WRITE_SETTINGS,BBK vivo पुराने लॉन्चर द्वारा कॉन्फ़िगरेशन संशोधित करना
+com.chaozh.iReader.permission.C2D_MESSAGE,iReader C2D पुश संदेश अनुमति
+com.chinamobile.middleware.auth.contentprovider.READ,China Mobile मिडलवेयर प्रमाणीकरण डेटा पढ़ने की अनुमति
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,CIBN इंटरनेट TV खाता प्रबंधन सेवा एक्सेस अनुमति
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,CyanogenMod Trebuchet लॉन्चर कॉन्फ़िगरेशन पढ़ने की अनुमति
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,ddm.iptools डायनामिक नॉन-एक्सपोर्टेड ब्रॉडकास्ट रिसीवर सुरक्षा अनुमति
+com.fede.launcher.permission.READ_SETTINGS,Fede लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+com.fede.launcher.permission.WRITE_SETTINGS,Fede लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.gau.go.launcherex.permission.READ_SETTINGS,GO लॉन्चर EX द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+com.gau.go.launcherex.permission.WRITE_SETTINGS,GO लॉन्चर EX द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.google.android.c2dm.permission.RECEIVE,Google C2DM क्लाउड पुश संदेश प्राप्ति अनुमति
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Google Play द्वारा इंस्टॉल स्रोत ट्रैकिंग सेवा को बाइंड करना
+com.google.android.gms.permission.AD_ID,विज्ञापन पहचानकर्ता प्राप्त करना; Android13+
+com.google.android.gms.permission.CAR_FUEL,वाहन ईंधन जानकारी प्राप्त करना
+com.google.android.gms.permission.CAR_SPEED,वाहन गति जानकारी प्राप्त करना
+com.google.android.launcher.permission.READ_SETTINGS,Google मूल लॉन्चर कॉन्फ़िगरेशन पढ़ने की अनुमति
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,OPPO HeyTap पुश संदेश भेजने की अनुमति
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Honor पुश सूचना जानकारी पढ़ने की अनुमति
+com.htc.launcher.permission.READ_SETTINGS,HTC लॉन्चर द्वारा कॉन्फ़िगरेशन पढ़ना
+com.htc.launcher.permission.UPDATE_SHORTCUT,HTC लॉन्चर द्वारा शॉर्टकट अद्यतन करना
+com.htc.launcher.permission.WRITE_SETTINGS,HTC लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.huawei.android.launcher.permission.CHANGE_BADGE,Huawei लॉन्चर द्वारा ऐप बैज संशोधित करने की अनुमति
+com.huawei.android.launcher.permission.READ_SETTINGS,Huawei लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Huawei लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.huawei.appmarket.provider.readPermission,Huawei AppGallery कंटेंट प्रोवाइडर पढ़ने की अनुमति
+com.huawei.hwid.permission.ACCESS,Huawei HMS खाता सेवा एक्सेस अनुमति
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,KTCP AI एजेंट व्यावसायिक इंटरैक्शन एक्सेस अनुमति
+com.ktcp.launcher.PREF_PROVIDER,KTCP लॉन्चर कॉन्फ़िगरेशन कंटेंट प्रोवाइडर एक्सेस अनुमति
+com.ktcp.svideo.provider,KTCP शॉर्ट वीडियो कंटेंट प्रोवाइडर एक्सेस अनुमति
+com.ktcp.svideo.WebView,KTCP शॉर्ट वीडियो WebView कंपोनेंट एक्सेस अनुमति
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,LBE प्राइवेट स्पेस कंटेंट प्रोवाइडर एक्सेस अनुमति
+com.lbe.security.permission.LBESEC_PROVIDER,LBE सिक्योरिटी मास्टर सुरक्षा कंटेंट प्रोवाइडर एक्सेस अनुमति
+com.lenovo.launcher.permission.READ_SETTINGS,Lenovo लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+com.lenovo.launcher.permission.WRITE_SETTINGS,Lenovo लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.majeur.launcher.permission.UPDATE_BADGE,Majeur लॉन्चर द्वारा बैज अद्यतन करना
+com.meizu.safe.permission.OPERATE_PUSH,Meizu पुश अनुमति
+com.mitv.permission.QUERY_DEVICE_INFO,Xiaomi TV डिवाइस जानकारी क्वेरी करने की अनुमति
+com.mitv.tvhome.permission.MANAGE_MEDIA,Xiaomi TV लॉन्चर मीडिया संसाधन प्रबंधन अनुमति
+com.mstar.android.permissionn.ACCESS_TV_DATA,MStar चिप प्लेटफ़ॉर्म TV डेटा पढ़ने की अनुमति
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,tvbox0.osdX डायनामिक नॉन-एक्सपोर्टेड ब्रॉडकास्ट रिसीवर सुरक्षा अनुमति
+com.nd.android.launcher.permission.READ_SETTINGS,ND लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+com.nd.android.launcher.permission.WRITE_SETTINGS,ND लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.oppo.launcher.permission.READ_SETTINGS,OPPO लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+com.oppo.launcher.permission.WRITE_SETTINGS,OPPO लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.qihoo.browser.permission.CLOUD_SERVICE,360 ब्राउज़र क्लाउड सेवा एक्सेस अनुमति
+com.qihoo360.home.permission.READ_SETTINGS,360 मोबाइल लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+com.qihoo360.home.permission.WRITE_SETTINGS,360 मोबाइल लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.qihoo360.launcher.permission.READ_SETTINGS,360 लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन सेटिंग पढ़ना
+com.qihoo360.launcher.permission.WRITE_SETTINGS,360 लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन सेटिंग संशोधित करना
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,QQ बाहरी कैश डेटा पढ़ने की अनुमति
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,QQ बाहरी कैश डेटा लिखने की अनुमति
+com.qq.AppService.permission.out.IPC_SERVICE,QQ AppService क्रॉस-प्रोसेस IPC बाहरी संचार अनुमति
+com.qq.superuser.READ_PERMISSION,QQ सुपरयूज़र पढ़ने की अनुमति
+com.sec.android.app.twlauncher.READ_SETTINGS,Samsung TouchWiz लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन पढ़ना
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Samsung TouchWiz लॉन्चर द्वारा लॉन्चर कॉन्फ़िगरेशन संशोधित करना
+com.sec.android.provider.badge.permission.READ,Samsung द्वारा ऐप बैज डेटा पढ़ना
+com.sec.android.provider.badge.permission.WRITE,Samsung द्वारा ऐप बैज डेटा संशोधित करना
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Sony TV डिवाइस मॉडल वेरिएंट जानकारी पढ़ने की अनुमति
+com.sonyericsson.home.permission.BROADCAST_BADGE,Sony Ericsson बैज अद्यतन ब्रॉडकास्ट
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Sony Mobile द्वारा बैज डेटा लिखना
+com.stv.permission.SETTING_ADAPTER,STV सेट-टॉप बॉक्स सेटिंग अडैप्टर एक्सेस अनुमति
+com.taobao.statistic.permission.DEVICE_STATE,Taobao सांख्यिकी मॉड्यूल डिवाइस स्थिति पढ़ने की अनुमति
+com.tencent.android.qqdownloader.component_security,Yingyongbao कंपोनेंट सुरक्षा अनुमति
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Yingyongbao पुश संदेश प्रोसेस करने की अनुमति
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Yingyongbao पुश कंटेंट प्रोवाइडर एक्सेस अनुमति
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Yingyongbao TDOS डायग्नोस ब्रॉडकास्ट अनुमति
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Yingyongbao TMF सांख्यिकी संग्रह अनुमति
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Yingyongbao XG पुश संदेश प्राप्ति अनुमति
+com.tencent.android.qqdownloader.theme.permission,Yingyongbao थीम संबंधी एक्सेस अनुमति
+com.tencent.android.qqdownloader.vfs.broadcast,Yingyongbao वर्चुअल फ़ाइल सिस्टम ब्रॉडकास्ट अनुमति
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Yingyongbao असिस्टेंट इवेंट ब्रॉडकास्ट अनुमति
+com.tencent.permission.VIRUS_SCAN,Tencent सुरक्षा वायरस स्कैन अनुमति
+com.tencent.qqmusictv.playerservice,QQ Music TV संस्करण प्लेबैक सेवा एक्सेस अनुमति
+com.ut.permission.DEVICE_STATE,UT कंपोनेंट डिवाइस स्थिति पढ़ने की अनुमति
+com.vivo.notification.permission.BADGE,vivo द्वारा ऐप बैज संशोधित करने की अनुमति
+com.vivo.notification.permission.BADGE_ICON,vivo द्वारा ऐप बैज आइकन संशोधित करना
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Xiaomi पुश आंतरिक एक्सेस अनुमति
+com.xiaomi.permission.AUTH_THIRDPAY,Xiaomi तृतीय-पक्ष भुगतान प्रमाणीकरण अनुमति
+com.youku.passport.SHARE_ACCOUNT,Youku खाता साझा करने की एक्सेस अनुमति
+com.yunos.cloudapp.permission.SERVER_RECEIVER,Yunos क्लाउड ऐप सर्वर-साइड ब्रॉडकास्ट प्राप्ति अनुमति
+com.yunos.datacenter.permission.READ,Yunos डेटा सेंटर डेटा पढ़ने की अनुमति
+com.yunos.datacenter.permission.SYSTEM,Yunos डेटा सेंटर सिस्टम-स्तरीय एक्सेस अनुमति
+com.yunos.datacenter.permission.WRITE,Yunos डेटा सेंटर डेटा लिखने की अनुमति
+com.yunos.tv.permission.homeshell.provider,Yunos TV लॉन्चर शेल कंटेंट प्रोवाइडर एक्सेस अनुमति
+com.yunos.tv.permission.InterDeviceCommunicatorService,Yunos TV क्रॉस-डिवाइस संचार सेवा अनुमति
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,Yunos TV वीडियो मल्टी-स्क्रीन स्टार्टअप सेवा अनुमति
+com.yunos.tvtaobao.yunosuuid.getuuid,YunOS Taobao TV डिवाइस UUID पहचानकर्ता प्राप्त करने की अनुमति
+disabled_android.permission.READ_PHONE_STATE,अक्षम चिह्नित READ_PHONE_STATE फ़ोन स्थिति पढ़ने की अनुमति; मूल सिस्टम अनुमति नहीं; APK पार्सिंग चिह्न हेतु
+droidlogic.permission.SYSTEM_CONTROL,Amlogic DroidLogic चिप प्लेटफ़ॉर्म सिस्टम नियंत्रण अनुमति
+home.solo.launcher.free.permission.READ_SETTINGS,Solo लॉन्चर लॉन्चर कॉन्फ़िगरेशन पढ़ने की अनुमति
+oicq.wlogin_sdk.permission.WloginProvider.READ,QQ लॉगिन SDK खाता डेटा पढ़ने की अनुमति
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,QQ लॉगिन SDK खाता डेटा लिखने की अनुमति
+org.adw.launcher.permission.READ_SETTINGS,ADW लॉन्चर लॉन्चर कॉन्फ़िगरेशन पढ़ने की अनुमति
+org.adw.launcher.permission.WRITE_SETTINGS,ADW लॉन्चर लॉन्चर कॉन्फ़िगरेशन संशोधित करने की अनुमति
+org.adwfreak.launcher.permission.READ_SETTINGS,ADW Freak लॉन्चर लॉन्चर कॉन्फ़िगरेशन पढ़ने की अनुमति
+org.adwfreak.launcher.permission.WRITE_SETTINGS,ADW Freak लॉन्चर लॉन्चर कॉन्फ़िगरेशन संशोधित करने की अनुमति

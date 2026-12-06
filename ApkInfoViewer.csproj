@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ApkInfoViewer</RootNamespace>
+    <AssemblyName>ApkInfoViewer</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <LangVersion>8.0</LangVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>ApkInfoViewer.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.IO.Compression.ZipFile, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.Compression.ZipFile.4.3.0\lib\net46\System.IO.Compression.ZipFile.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\AabParser.cs" />
+    <Compile Include="Classes\AndroidVersionParser.cs" />
+    <Compile Include="Classes\ApkPackerChecker.cs" />
+    <Compile Include="Classes\ApksParser.cs" />
+    <Compile Include="DoubleBufferedListView.Designer.cs">
+      <DependentUpon>DoubleBufferedListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\AbiVersionCheck.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\AnimDecoder.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\AnimEncoder.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\AnimFrame.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\AssemblyInfo.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\Constants.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\Decode.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\DecodeInlines.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\Demux.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\Encode.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\EncodeInlines.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\Extra.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\LoadLibrary.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\Mux.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\Extern\MuxTypes.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\NativeLibraryLoading.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\SimpleDecoder.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\SimpleEncoder.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\WebPDecoder.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\WebPEncoder.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\WebPEncoderConfig.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\WebPInfo.cs" />
+    <Compile Include="external\libwebp-net\src\Imazen.WebP\WebPLimits.cs" />
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Objects\ApkInfo.cs" />
+    <Compile Include="Objects\ApplicationAssociation.cs" />
+    <Compile Include="Objects\AppVersionClass.cs" />
+    <Compile Include="Objects\JsonReader.cs" />
+    <Compile Include="Objects\NetDownString.cs" />
+    <Compile Include="Objects\ResourceFileMap.cs" />
+    <Compile Include="Objects\XmltreeParser.cs" />
+    <Compile Include="Classes\ZipAFile.cs" />
+    <Compile Include="OptApkForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OptApkForm.Designer.cs">
+      <DependentUpon>OptApkForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ConfigPathForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ConfigPathForm.Designer.cs">
+      <DependentUpon>ConfigPathForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SignApkForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SignApkForm.Designer.cs">
+      <DependentUpon>SignApkForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CreateKeyForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CreateKeyForm.Designer.cs">
+      <DependentUpon>CreateKeyForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BatchRenameForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BatchRenameForm.Designer.cs">
+      <DependentUpon>BatchRenameForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DoubleBufferedListView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="AaptHelper.cs" />
+    <Compile Include="ConfigHelper.cs" />
+    <Compile Include="PermissionDB.cs" />
+    <Compile Include="I18N.cs" />
+    <Compile Include="Classes\XApkParser.cs" />
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ConfigPathForm.resx">
+      <DependentUpon>ConfigPathForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptApkForm.resx">
+      <DependentUpon>OptApkForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignApkForm.resx">
+      <DependentUpon>SignApkForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CreateKeyForm.resx">
+      <DependentUpon>CreateKeyForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BatchRenameForm.resx">
+      <DependentUpon>BatchRenameForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include=".editorconfig" />
+    <None Include="app.config" />
+    <None Include="LICENSE">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="packages.config" />
+    <None Include="languages.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <None Include="ChangeLog.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="README.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="README_zh-CN.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.ar.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.de.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.en.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.es.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.fr.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.hi.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.id.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.it.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.ja.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.ko.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.nl.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.pl.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.pt.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.ru.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.sv.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.th.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.tr.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.uk.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.vi.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\permissions.zh-Hant.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="icon.ico" />
+    <Content Include="icons\apk.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\apiver.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

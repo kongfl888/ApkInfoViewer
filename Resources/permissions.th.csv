@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,อ่านข้อมูลประวัติการดาวน์โหลดทั้งหมด; สิทธิ์ลายเซ็นระบบ
+android.permission.ACCESS_BACKGROUND_LOCATION,อนุญาตให้แอปเข้าถึงตำแหน่งอย่างต่อเนื่องเบื้องหลัง; สิทธิ์ขณะรัน Android 10+
+android.permission.ACCESS_CACHE_FILESYSTEM,เข้าถึงระบบไฟล์แคช; สิทธิ์ลายเซ็นระบบ
+android.permission.ACCESS_CHECKIN_PROPERTIES,สิทธิ์อ่านหรือเขียนตารางคุณสมบัติฐานข้อมูล check-in
+android.permission.ACCESS_COARSE_LOCATION,อนุญาตให้แอปเข้าถึงตำแหน่งแบบหยาบผ่าน WiFi หรือสถานีฐานเคลื่อนที่
+android.permission.ACCESS_DOWNLOAD_MANAGER,เข้าถึงตัวจัดการดาวน์โหลดของระบบ
+android.permission.ACCESS_FINE_LOCATION,อนุญาตให้แอปเข้าถึงตำแหน่งแบบแม่นยำผ่าน GPS
+android.permission.ACCESS_GPS,เข้าถึงโมดูลระบุตำแหน่ง GPS; API เก่าเลิกใช้แล้ว
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,อนุญาตให้แอปเข้าถึงคำสั่งผู้ให้บริการตำแหน่งเพิ่มเติม
+android.permission.ACCESS_MEDIA_LOCATION,อนุญาตให้อ่านข้อมูลตำแหน่งทางภูมิศาสตร์ที่ฝังอยู่ในรูปภาพ; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,อนุญาตให้แอปสร้างตำแหน่งจำลองสำหรับการทดสอบ
+android.permission.ACCESS_MTK_MMHW,สิทธิ์เข้าถึงฮาร์ดแวร์มัลติมีเดียของ MediaTek
+android.permission.ACCESS_NETWORK_STATE,อนุญาตให้แอปเข้าถึงสถานะข้อมูลเครือข่าย
+android.permission.ACCESS_NOTIFICATION_POLICY,เข้าถึงการตั้งค่านโยบายโหมดห้ามรบกวนของการแจ้งเตือน
+android.permission.ACCESS_SUPERUSER,รับสิทธิ์เข้าถึงผู้ใช้ระดับสูงสุด root
+android.permission.ACCESS_SURFACE_FLINGER,การสนับสนุนการแสดงผลกราฟิกระดับล่าง ใช้สำหรับเกม; ตัวอย่างกล้อง; การจับภาพหน้าจอระดับล่าง; ใช้ได้เฉพาะแอปที่มีลายเซ็นระบบ
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,เข้าถึงผู้ให้เนื้อหาของนาฬิกาสภาพอากาศ
+android.permission.ACCESS_WIFI_STATE,อนุญาตให้แอปเข้าถึงข้อมูลสถานะเครือข่าย WiFi
+android.permission.ACCOUNT_MANAGER,รับข้อมูลการยืนยันบัญชี ส่วนใหญ่เป็นข้อมูลบัญชี GMail; ใช้ได้เฉพาะโปรเซสระดับระบบ
+android.permission.ACTIVITY_RECOGNITION,อนุญาตให้รับรู้กิจกรรมทางร่างกายของผู้ใช้ เช่น การนับก้าว; สิทธิ์ขณะรัน Android 10+
+android.permission.ALARM_LOCK,ล็อกนาฬิกาปลุก; คงให้บริการนาฬิกาปลุกทำงานอยู่; เลิกใช้แล้ว
+android.permission.ANSWER_PHONE_CALLS,อนุญาตให้แอปรับสายเรียกเข้า; สิทธิ์ขณะรัน Android 8.0+
+android.permission.AUTHENTICATE_ACCOUNTS,อนุญาตให้โปรแกรมเข้าถึงข้อมูลที่เกี่ยวข้องกับการจัดการบัญชีผ่านวิธียืนยันบัญชี
+android.permission.BATTERY_STATS,รับข้อมูลสถิติการใช้พลังงานแบตเตอรี่; ใช้ได้เฉพาะแอปที่มีลายเซ็นระบบ
+android.permission.BIND_ACCESSIBILITY_SERVICE,สิทธิ์บริการช่วยการเข้าถึง; สามารถจำลองการแตะ; อ่านเนื้อหาบนหน้าจอ; สิทธิ์พิเศษความเสี่ยงสูง
+android.permission.BIND_APPWIDGET,อนุญาตให้โปรแกรมแจ้งบริการ appWidget เข้าถึงฐานข้อมูลวิดเจ็ต; ใช้เฉพาะระบบ
+android.permission.BIND_DEVICE_ADMIN,ขอ receiver ผู้ดูแลระบบของระบบ; ใช้เฉพาะระบบ
+android.permission.BIND_INPUT_METHOD,ขอบริการ InputMethodService ของวิธีป้อนข้อมูล; ใช้เฉพาะระบบ
+android.permission.BIND_NFC_SERVICE,ผูกบริการจำลองบัตร NFC; ใช้ได้เฉพาะระบบ
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,รับฟังและอ่านเนื้อหาการแจ้งเตือนของระบบ; สิทธิ์พิเศษ
+android.permission.BIND_PRINT_SERVICE,ผูกบริการพิมพ์; ใช้ได้เฉพาะระบบ
+android.permission.BIND_QUICK_SETTINGS_TILE,ผูกบริการไทล์การตั้งค่าด่วน; ใช้ได้เฉพาะระบบ
+android.permission.BIND_REMOTEVIEWS,ขอผ่านบริการ RemoteViewsService; ใช้เฉพาะระบบ
+android.permission.BIND_SCREENING_SERVICE,ผูกบริการคัดกรองและบล็อกสายเรียกเข้า; ใช้ได้เฉพาะระบบ
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,ผูกบริการเชื่อมต่อการโทรคมนาคม; ใช้ได้เฉพาะระบบ
+android.permission.BIND_VOICE_INTERACTION,ผูกบริการการโต้ตอบด้วยเสียง; ใช้ได้เฉพาะระบบ
+android.permission.BIND_WALLPAPER,ขอผ่านบริการวอลเปเปอร์ WallpaperService; ใช้เฉพาะระบบ
+android.permission.BLUETOOTH,อนุญาตให้แอปเชื่อมต่ออุปกรณ์บลูทูธที่จับคู่แล้ว
+android.permission.BLUETOOTH_ADMIN,อนุญาตให้แอปค้นหาและจับคู่อุปกรณ์บลูทูธ
+android.permission.BLUETOOTH_ADVERTISE,เปิดการโฆษณาบลูทูธให้ถูกค้นพบจากภายนอก; Android 12+
+android.permission.BLUETOOTH_CONNECT,เชื่อมต่อบลูทูธกับอุปกรณ์ที่จับคู่แล้ว; Android 12+
+android.permission.BLUETOOTH_SCAN,สิทธิ์สแกนอุปกรณ์บลูทูธ; Android 12+ แทนที่ BLUETOOTH_ADMIN เดิม
+android.permission.BODY_SENSORS,อนุญาตให้เข้าถึงข้อมูลเซ็นเซอร์ร่างกาย เช่น อัตราการเต้นหัวใจ; ออกซิเจนในเลือด
+android.permission.boot_tvshop_service,เริ่มบริการ TV Shopping เมื่อบูตเครื่อง; สิทธิ์ที่กำหนดเอง
+android.permission.BRICK,สามารถปิดการใช้งานโทรศัพท์ได้; สิทธิ์ความเสี่ยงสูง; ทำให้อุปกรณ์กลายเป็นอิฐ; ใช้ได้เฉพาะลายเซ็นระบบ
+android.permission.BROADCAST_PACKAGE_REMOVED,กระจายสัญญาณเมื่อแอปถูกลบ
+android.permission.BROADCAST_SMS,กระจายสัญญาณเมื่อได้รับ SMS
+android.permission.BROADCAST_STICKY,อนุญาตให้แอปส่งบรอดแคสต์แบบติดคงที่
+android.permission.BROADCAST_WAP_PUSH,กระจายสัญญาณเมื่อบริการ WAP PUSH ได้รับข้อความ
+android.permission.CALL_PHONE,อนุญาตให้แอปเริ่มการโทรออกโดยไม่ต้องผ่านหน้าจอผู้ใช้สำหรับการโทร
+android.permission.CALL_PRIVILEGED,อนุญาตให้โปรแกรมโทรออกโดยแทนที่หน้าจอโทรออกของระบบ; สิทธิ์ลายเซ็นระบบ
+android.permission.CAMERA,อนุญาตให้แอปเข้าถึงกล้องเพื่อถ่ายภาพ
+android.permission.CELL_PHONE_MASTER_EX,สิทธิ์ส่วนขยายของ Cell Phone Master
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,เปลี่ยนสถานะการเปิดใช้งานคอมโพเนนต์ของแอป; สิทธิ์ลายเซ็นระบบ
+android.permission.CHANGE_CONFIGURATION,อนุญาตให้แอปปัจจุบันเปลี่ยนการตั้งค่าระบบ เช่น โหมดระบุตำแหน่ง
+android.permission.CHANGE_NETWORK_STATE,อนุญาตให้แอปเปลี่ยนสถานะการเชื่อมต่อเครือข่าย
+android.permission.CHANGE_WIFI_MULTICAST_STATE,เปลี่ยนสถานะมัลติแคสต์ของ WiFi
+android.permission.CHANGE_WIFI_STATE,อนุญาตให้แอปเปลี่ยนสถานะการเชื่อมต่อ WiFi
+android.permission.CLEAR_APP_CACHE,ล้างแคชของแอป
+android.permission.CLEAR_APP_USER_DATA,ล้างข้อมูลผู้ใช้ของแอป
+android.permission.CONNECTIVITY_INTERNAL,เข้าถึงอินเทอร์เฟซภายในระดับล่างของการเชื่อมต่อเครือข่าย; สิทธิ์ลายเซ็นระบบ
+android.permission.CONTROL_LOCATION_UPDATES,อนุญาตให้แก้ไขสถานะการอัปเดตข้อมูลตำแหน่งของเครือข่ายเคลื่อนที่
+android.permission.CWJ_GROUP,อนุญาตให้กลุ่มบัญชี CWJ เข้าถึงข้อมูลระดับล่าง
+android.permission.DELETE_CACHE_FILES,อนุญาตให้แอปลบไฟล์แคช
+android.permission.DELETE_PACKAGES,อนุญาตให้แอปลบแอปพลิเคชัน
+android.permission.DEVICE_POWER,เข้าถึงการจัดการพลังงานระดับล่าง; สิทธิ์ลายเซ็นระบบ
+android.permission.DIAGNOSTIC,อนุญาตให้โปรแกรมอ่านและเขียนทรัพยากรการวินิจฉัย
+android.permission.DISABLE_KEYGUARD,อนุญาตให้แอปปิดการใช้งานตัวล็อกคีย์บอร์ด
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,ดาวน์โหลดไฟล์เบื้องหลังโดยไม่แสดงการแจ้งเตือน; สิทธิ์ลายเซ็นระบบ
+android.permission.DUMP,รับข้อมูลดีบัก dump ของระบบ; สิทธิ์ลายเซ็นระบบ
+android.permission.EXPAND_STATUS_BAR,อนุญาตให้โปรแกรมขยายหรือย่อแถบสถานะ
+android.permission.FACTORY_TEST,อนุญาตให้รันโหมดทดสอบจากโรงงาน; สิทธิ์ลายเซ็นระบบ
+android.permission.FILTER_EVENTS,กรองเหตุการณ์อินพุตของระบบ; สิทธิ์ลายเซ็นระบบ
+android.permission.FLASHLIGHT,อนุญาตให้แอปเข้าถึงไฟแฟลช
+android.permission.FORCE_BACK,บังคับเรียกปุ่มย้อนกลับ ไม่ว่า Activity จะอยู่ชั้นบนสุดหรือไม่
+android.permission.FORCE_STOP_PACKAGES,บังคับหยุดแพ็กเกจแอปอื่น; สิทธิ์ลายเซ็นระบบ
+android.permission.FORCESTOPPACKAGES,บังคับหยุดแพ็กเกจแอป; สิทธิ์ลายเซ็นระบบ; นามแฝง FORCE_STOP_PACKAGES
+android.permission.FOREGROUND_SERVICE,อนุญาตให้แอปเริ่มบริการเบื้องหน้า
+android.permission.FOREGROUND_SERVICE_CAMERA,บริการเบื้องหน้าประเภทกล้อง; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,บริการเบื้องหน้าประเภทตำแหน่ง; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,บริการเบื้องหน้าประเภทเล่นสื่อ; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,บริการเบื้องหน้าประเภทไมโครโฟน; Android 12+
+android.permission.GET_ACCOUNTS,อนุญาตให้แอปเข้าถึงรายการบัญชี
+android.permission.GET_PACKAGE_SIZE,รับขนาดพื้นที่จัดเก็บที่แอปใช้
+android.permission.GET_TASKS,อนุญาตให้แอปรับข้อมูลงานที่กำลังทำงานปัจจุบันหรือล่าสุด; เลิกใช้แล้ว
+android.permission.GLOBAL_SEARCH,อนุญาตให้โปรแกรมใช้ฟังก์ชันค้นหาทั้งระบบ
+android.permission.HARDWARE_TEST,เข้าถึงอุปกรณ์เสริมฮาร์ดแวร์ สำหรับทดสอบฮาร์ดแวร์
+android.permission.INJECT_EVENTS,ฉีดเหตุการณ์อินพุตระดับล่าง เช่น การกดปุ่ม; แทร็กบอล; สิทธิ์ลายเซ็นระบบ
+android.permission.INSTALL_LOCATION_PROVIDER,ติดตั้งผู้ให้บริการตำแหน่ง; สิทธิ์ลายเซ็นระบบ
+android.permission.INSTALL_PACKAGES,อนุญาตให้แอปติดตั้งแอปพลิเคชัน
+android.permission.INTERACT_ACROSS_USERS,โต้ตอบข้ามพื้นที่ผู้ใช้; สิทธิ์ระบบแบบจำกัด
+android.permission.INTERACT_ACROSS_USERS_FULL,สิทธิ์โต้ตอบข้ามผู้ใช้แบบเต็ม; สิทธิ์ลายเซ็นระบบ
+android.permission.INTERNAL_SYSTEM_WINDOW,เปิดหน้าต่างระบบภายใน; ไม่เปิดให้แอปบุคคลที่สาม
+android.permission.INTERNET,อนุญาตให้แอปเข้าถึงการเชื่อมต่อเครือข่าย
+android.permission.KILL_BACKGROUND_PROCESSES,อนุญาตให้แอปสิ้นสุดโปรเซสเบื้องหลัง
+android.permission.MANAGE_ACCOUNTS,อนุญาตให้แอปจัดการรายการบัญชี
+android.permission.MANAGE_APP_TOKENS,จัดการการสร้าง; การทำลาย; ลำดับชั้นแกน Z ของหน้าต่าง; ใช้เฉพาะระบบ
+android.permission.MANAGE_DOCUMENTS,เข้าถึงผู้ให้เอกสาร; จัดการไฟล์เอกสาร
+android.permission.MANAGE_EXTERNAL_STORAGE,จัดการสิทธิ์เข้าถึงไฟล์ทั้งหมด; สิทธิ์พิเศษ Android 11+
+android.permission.MANAGE_MEDIA,จัดการไฟล์สื่อ; Android 12+
+android.permission.MANAGE_USERS,จัดการโหมดผู้ใช้หลายคน; สิทธิ์ลายเซ็นระบบ
+android.permission.MASTER_CLEAR,ดำเนินการฟอร์แมตแบบซอฟต์; ลบข้อมูลการตั้งค่าระบบ; สิทธิ์ลายเซ็นระบบ
+android.permission.MIPUSH_RECEIVE,สิทธิ์รับของ SDK ฝั่ง Client ของบริการพุช Xiaomi
+android.permission.MODIFY_AUDIO_SETTINGS,แก้ไขข้อมูลการตั้งค่าเสียงของระบบ
+android.permission.MODIFY_NETWORK_ACCOUNTING,แก้ไขข้อมูลการบันทึกบัญชีทราฟฟิกเครือข่าย; สิทธิ์ลายเซ็นระบบ
+android.permission.MODIFY_PHONE_STATE,แก้ไขสถานะโทรศัพท์ เช่น โหมดเครื่องบิน; สิทธิ์ลายเซ็นระบบ
+android.permission.MOUNT_FORMAT_FILESYSTEMS,ฟอร์แมตระบบไฟล์แบบถอดได้ เช่น ฟอร์แมตการ์ด SD
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,อนุญาตให้แอปเมานต์และอันเมานต์ระบบไฟล์ภายนอก
+android.permission.MTWEAK_FORUM,อนุญาตให้ใช้สิทธิ์ชุมชน mTweak
+android.permission.MTWEAK_USER,อนุญาตให้ผู้ใช้ mTweak เข้าถึงสิทธิ์ระบบขั้นสูง
+android.permission.NEARBY_WIFI_DEVICES,สแกนอุปกรณ์ WiFi ใกล้เคียง; Android 13+; ไม่ต้องใช้สิทธิ์ตำแหน่ง
+android.permission.NFC,อนุญาตให้แอปดำเนินการสื่อสารระยะใกล้ NFC
+android.permission.PACKAGE_USAGE_STATS,อนุญาตให้อ่านสถิติการใช้งานแอป; บันทึกการทำงานเบื้องหน้า; สิทธิ์พิเศษ
+android.permission.PERSISTENT_ACTIVITY,สร้าง Activity ที่คงอยู่ถาวร; API นี้ถูกทำเครื่องหมายว่าเลิกใช้แล้ว
+android.permission.POST_NOTIFICATIONS,อนุญาตให้แอปส่งการแจ้งเตือน; สิทธิ์ขณะรัน Android 13+
+android.permission.PROCESS_OUTGOING_CALLS,เฝ้าดู; แก้ไข หรือสกัดกั้นสายโทรออก
+android.permission.QUERY_ALL_PACKAGES,อนุญาตให้สอบถามชื่อแพ็กเกจของแอปที่ติดตั้งทั้งหมดบนอุปกรณ์; Android 11+
+android.permission.READ_APP_BADGE,อ่านข้อมูลแบดจ์ของแอป
+android.permission.READ_BASIC_PHONE_STATE,อ่านข้อมูลสถานะโทรศัพท์พื้นฐาน; สิทธิ์สถานะโทรศัพท์แบบเบา
+android.permission.READ_CALENDAR,อนุญาตให้แอปอ่านข้อมูลปฏิทินของผู้ใช้
+android.permission.READ_CALL_LOG,อนุญาตให้แอปอ่านประวัติการโทร
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,อ่านเนื้อหาคลิปบอร์ดเบื้องหลัง; ระบบเวอร์ชันสูงมีข้อจำกัด
+android.permission.READ_CONTACTS,อนุญาตให้แอปอ่านข้อมูลรายชื่อผู้ติดต่อของผู้ใช้
+android.permission.READ_EXTERNAL_STORAGE,อนุญาตให้แอปอ่านที่จัดเก็บภายนอก
+android.permission.READ_FRAME_BUFFER,อ่านบัฟเฟอร์เฟรมสำหรับจับภาพหน้าจอระดับล่าง; สิทธิ์ลายเซ็นระบบ
+android.permission.READ_INPUT_STATE,อ่านสถานะอินพุตการกดปุ่ม; ใช้เฉพาะระบบ
+android.permission.READ_LOGS,อ่านบันทึก log ระดับล่างของระบบ; สิทธิ์ลายเซ็นระบบ
+android.permission.READ_MEDIA_AUDIO,อนุญาตให้เข้าถึงไฟล์สื่อเสียง; สิทธิ์ขณะรัน Android 13+
+android.permission.READ_MEDIA_IMAGES,อนุญาตให้เข้าถึงไฟล์สื่อรูปภาพและภาพถ่าย; สิทธิ์ขณะรัน Android 13+
+android.permission.READ_MEDIA_VIDEO,อนุญาตให้เข้าถึงไฟล์สื่อวิดีโอ; สิทธิ์ขณะรัน Android 13+
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,เข้าถึงรูปภาพและวิดีโอที่ผู้ใช้เลือกเพียงบางส่วน; สิทธิ์ตัวเลือกรูปภาพ Android 14+
+android.permission.READ_NETWORK_USAGE_HISTORY,อ่านประวัติการใช้ทราฟฟิกเครือข่าย; สิทธิ์ลายเซ็นระบบ
+android.permission.READ_OWNER_DATA,อ่านข้อมูลบัญชีเจ้าของอุปกรณ์; สิทธิ์ลายเซ็นระบบ
+android.permission.READ_PHONE_NUMBERS,อนุญาตให้อ่านหมายเลขโทรศัพท์ของเครื่อง; สิทธิ์ขณะรัน Android 11+
+android.permission.READ_PHONE_STATE,อนุญาตให้แอปเข้าถึงสถานะโทรศัพท์
+android.permission.READ_PROFILE,อนุญาตให้แอปอ่านข้อมูลโปรไฟล์ส่วนตัวของผู้ใช้
+android.permission.READ_SECURE_SETTINGS,อ่านรายการตั้งค่าความปลอดภัยของระบบ; สิทธิ์ลายเซ็นระบบ
+android.permission.READ_SETTINGS,อ่านการตั้งค่าระบบทั่วไป; เลิกใช้แล้ว
+android.permission.READ_SMS,อนุญาตให้แอปอ่านเนื้อหา SMS
+android.permission.READ_SYNC_SETTINGS,อ่านการตั้งค่าการซิงค์ออนไลน์ของ Google
+android.permission.READ_SYNC_STATS,อ่านสถิติสถานะการซิงค์ออนไลน์ของ Google
+android.permission.REAL_GET_TASKS,รับข้อมูลงานที่ทำงานจริงทั้งหมด; สิทธิ์ลายเซ็นระบบ
+android.permission.REBOOT,อนุญาตให้โปรแกรมรีสตาร์ทอุปกรณ์; สิทธิ์ลายเซ็นระบบ
+android.permission.RECEIVE_BOOT_COMPLETED,อนุญาตให้แอปรับบรอดแคสต์เมื่อการบูตระบบเสร็จสิ้น
+android.permission.RECEIVE_MMS,อนุญาตให้แอปรับ MMS ข้อความมัลติมีเดีย
+android.permission.RECEIVE_SMS,อนุญาตให้แอปรับ SMS
+android.permission.RECEIVE_USER_PRESENT,รับบรอดแคสต์เมื่อผู้ใช้ปลดล็อกหน้าจอ
+android.permission.RECEIVE_WAP_PUSH,รับข้อความพุช WAP PUSH
+android.permission.RECORD_AUDIO,อนุญาตให้แอปบันทึกเสียง
+android.permission.REORDER_TASKS,จัดเรียงลำดับแกน Z ของงานในระบบใหม่
+android.permission.REQUEST_DELETE_PACKAGES,ขอถอนการติดตั้งแพ็กเกจแอป
+android.permission.REQUEST_INSTALL_PACKAGES,อนุญาตให้แอปขอสิทธิ์ติดตั้งแพ็กเกจ
+android.permission.RESTART_PACKAGES,อนุญาตให้แอปรีสตาร์ทแอปพลิเคชันอื่น; เลิกใช้แล้ว
+android.permission.RUN_INSTRUMENTATION,รันคอมโพเนนต์ทดสอบ Instrumentation; สิทธิ์ลายเซ็นระบบ
+android.permission.SCHEDULE_EXACT_ALARM,แอปใช้นาฬิกาปลุกแบบแม่นยำ; ต้องได้รับการอนุญาตจากผู้ใช้
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,รับอินเทนต์บรอดแคสต์เมื่อดาวน์โหลดเสร็จ
+android.permission.SEND_RESPOND_VIA_MESSAGE,อนุญาตให้ตอบกลับสายเรียกเข้าผ่าน SMS ขณะมีสายเข้า
+android.permission.SEND_SMS,อนุญาตให้แอปส่ง SMS
+android.permission.SET_ACTIVITY_WATCHER,ตั้งค่าตัวเฝ้าดู Activity; มักใช้ในการทดสอบ monkey
+android.permission.SET_ALWAYS_FINISH,ตั้งค่าว่าโปรแกรมจะออกโดยตรงเมื่ออยู่เบื้องหลังหรือไม่
+android.permission.SET_ANIMATION_SCALE,ตั้งค่าอัตราส่วนสเกลแอนิเมชันทั่วระบบ
+android.permission.SET_DEBUG_APP,ทำเครื่องหมายแอปสำหรับดีบัก; มักใช้ในการพัฒนาและดีบัก
+android.permission.SET_ORIENTATION,บังคับตั้งแนวหน้าจอ; แอปบุคคลที่สามทั่วไปใช้ไม่ได้
+android.permission.SET_PREFERRED_APPLICATIONS,ตั้งค่าพารามิเตอร์แอปเริ่มต้น; API นี้หมดอายุแล้ว
+android.permission.SET_PROCESS_LIMIT,ตั้งค่าจำนวนโปรเซสสูงสุดของระบบ
+android.permission.SET_TIME,แก้ไขเวลาระบบ; สิทธิ์ลายเซ็นระบบ
+android.permission.SET_TIME_ZONE,แก้ไขเขตเวลาของระบบ
+android.permission.SET_WALLPAPER,อนุญาตให้แอปตั้งค่าวอลเปเปอร์
+android.permission.SET_WALLPAPER_HINTS,ตั้งค่าพารามิเตอร์คำแนะนำการแสดงวอลเปเปอร์
+android.permission.SIGNAL_PERSISTENT_PROCESSES,ส่งสัญญาณระบบไปยังโปรเซสที่ทำงานถาวร
+android.permission.STATUS_BAR,ควบคุมการเปิด; ปิด; ปิดใช้งานแถบสถานะ; สิทธิ์ลายเซ็นระบบ
+android.permission.SUBSCRIBED_FEEDS_READ,เข้าถึงฐานข้อมูลข้อมูลการสมัครรับ
+android.permission.SUBSCRIBED_FEEDS_WRITE,เขียนหรือแก้ไขฐานข้อมูลข้อมูลการสมัครรับ
+android.permission.SYSTEM_ALERT_WINDOW,อนุญาตให้แอปแสดงหน้าต่างระบบ
+android.permission.SYSTEM_OVERLAY_WINDOW,สิทธิ์แสดงหน้าต่างลอยระดับระบบ; สิทธิ์ลายเซ็นระบบ
+android.permission.UPDATE_APP_OPS_STATS,อัปเดตข้อมูลสถิติการดำเนินการของแอป; สิทธิ์ลายเซ็นระบบ
+android.permission.UPDATE_DEVICE_STATS,อัปเดตข้อมูลสถิติสถานะอุปกรณ์
+android.permission.USE_BIOMETRIC,เรียกใช้ฮาร์ดแวร์ไบโอเมตริก; รองรับลายนิ้วมือ; การจดจำใบหน้า
+android.permission.USE_CREDENTIALS,อนุญาตให้แอปขอโทเคนการยืนยัน
+android.permission.USE_EXACT_ALARM,ใช้นาฬิกาปลุกแบบแม่นยำ; ไม่ต้องมีป็อปอัปยืนยันจากผู้ใช้; Target SDK 31+
+android.permission.USE_FINGERPRINT,ใช้ฮาร์ดแวร์ลายนิ้วมือ; เลิกใช้แล้ว; แนะนำให้ใช้ USE_BIOMETRIC
+android.permission.USE_SIP,อนุญาตให้โปรแกรมใช้บริการวิดีโอคอล SIP
+android.permission.VIBRATE,อนุญาตให้แอปเข้าถึงตัวสั่น vibrator
+android.permission.WAKE_LOCK,อนุญาตให้แอปใช้ WakeLocks ของ PowerManager เพื่อคงโปรเซสให้ทำงานขณะสลีป
+android.permission.WRITE_APN_SETTINGS,เขียนการตั้งค่าจุดเชื่อมต่อ GPRS APN; สิทธิ์ลายเซ็นระบบ
+android.permission.WRITE_CALENDAR,อนุญาตให้แอปเขียนข้อมูลปฏิทิน
+android.permission.WRITE_CALL_LOG,อนุญาตให้แอปเขียนประวัติการโทร
+android.permission.WRITE_CONTACTS,อนุญาตให้แอปเขียนข้อมูลรายชื่อผู้ติดต่อของผู้ใช้
+android.permission.WRITE_EXTERNAL_STORAGE,อนุญาตให้แอปเขียนที่จัดเก็บภายนอก
+android.permission.WRITE_GSERVICES,เขียนข้อมูลการตั้งค่าบริการ Google Map
+android.permission.WRITE_MEDIA_STORAGE,แก้ไขข้อมูลคลังจัดเก็บสื่อ; สิทธิ์ลายเซ็นระบบ
+android.permission.WRITE_OWNER_DATA,เขียนข้อมูลบัญชีเจ้าของอุปกรณ์; สิทธิ์ลายเซ็นระบบ
+android.permission.WRITE_SECURE_SETTINGS,อนุญาตให้แอปอ่านหรือเขียนการตั้งค่าระบบที่ปลอดภัย
+android.permission.WRITE_SETTINGS,อนุญาตให้แอปอ่านหรือเขียนการตั้งค่าระบบ
+android.permission.WRITE_SMS,อนุญาตให้แอปเขียน SMS
+android.permission.WRITE_SYNC_SETTINGS,อนุญาตให้แก้ไขการตั้งค่าการซิงค์ออนไลน์ของ Google
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,สิทธิ์จัดการบริการ HeartService ของอุปกรณ์ ZTE; สิทธิ์ที่กำหนดเองของผู้ผลิต ZTE
+cn.nubia.launcher.permission.READ_SETTINGS,เดสก์ท็อป Nubia อ่านการตั้งค่าเดสก์ท็อป
+cn.nubia.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป Nubia แก้ไขการตั้งค่าเดสก์ท็อป
+com.actionlauncher.playstore.permission.READ_SETTINGS,สิทธิ์อ่านการตั้งค่าของเดสก์ท็อป ActionLauncher
+com.aliyun.permission.PCM_ACCESS,สิทธิ์เข้าถึงโมดูล PCM ของ Alibaba Cloud
+com.aliyun.permission.TYID_MGR_SERVICE,สิทธิ์เข้าถึงบริการจัดการ TYID ของ Alibaba Cloud
+com.aliyun.permission.TYID_SERVICE,สิทธิ์เข้าถึงบริการ TYID ของ Alibaba Cloud
+com.anddoes.launcher.permission.READ_SETTINGS,สิทธิ์อ่านการตั้งค่าเดสก์ท็อปของเดสก์ท็อป AndDoes
+com.anddoes.launcher.permission.UPDATE_COUNT,เดสก์ท็อป AndDoes อัปเดตจำนวนแบดจ์
+com.anddoes.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป AndDoes แก้ไขการตั้งค่าเดสก์ท็อป
+com.android.alarm.permission.SET_ALARM,ตั้งการเตือนนาฬิกาปลุก
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,อ่านรายการโปรดและประวัติของเบราว์เซอร์
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,เขียนประวัติหรือรายการโปรดของเบราว์เซอร์
+com.android.launcher.permission.INSTALL_SHORTCUT,สร้างทางลัดแอปบนเดสก์ท็อป
+com.android.launcher.permission.READ_SETTINGS,เดสก์ท็อปของระบบอ่านการตั้งค่าคอนฟิกเดสก์ท็อป
+com.android.launcher.permission.UNINSTALL_SHORTCUT,ลบทางลัดที่สร้างไว้บนเดสก์ท็อป
+com.android.launcher.permission.WRITE_SETTINGS,เดสก์ท็อปของระบบแก้ไขการตั้งค่าคอนฟิกเดสก์ท็อป
+com.android.launcher2.permission.READ_SETTINGS,เดสก์ท็อป Launcher2 อ่านการตั้งค่าคอนฟิก
+com.android.launcher2.permission.WRITE_SETTINGS,เดสก์ท็อป Launcher2 แก้ไขการตั้งค่าคอนฟิก
+com.android.launcher3.permission.READ_SETTINGS,เดสก์ท็อป Launcher3 อ่านการตั้งค่าคอนฟิก
+com.android.launcher3.permission.WRITE_SETTINGS,เดสก์ท็อป Launcher3 แก้ไขการตั้งค่าคอนฟิก
+com.android.permission.GET_INSTALLED_APPS,รับข้อมูลรายการแอปที่ติดตั้งแล้ว
+com.android.providers.tv.permission.READ_EPG_DATA,อ่านข้อมูลคู่มือรายการโทรทัศน์ EPG
+com.android.providers.tv.permission.WRITE_EPG_DATA,เขียนข้อมูลคู่มือรายการโทรทัศน์ EPG
+com.android.vending.BILLING,อนุญาตให้แอปใช้บริการเรียกเก็บเงินของ Google Play
+com.android.vending.CHECK_LICENSE,สิทธิ์ตรวจสอบใบอนุญาตแอปของ Google Play
+com.android.voicemail.permission.ADD_VOICEMAIL,อนุญาตให้แอปเพิ่มข้อความเสียงไปยังระบบ
+com.audiocn.karaoke.micmanager.provider,สิทธิ์เข้าถึงผู้ให้เนื้อหาบริการจัดการไมโครโฟนของ Changba
+com.bbk.launcher2.permission.READ_SETTINGS,เดสก์ท็อปเก่าของ BBK vivo อ่านการตั้งค่าเดสก์ท็อป
+com.bbk.launcher2.permission.WRITE_SETTINGS,เดสก์ท็อปเก่าของ BBK vivo แก้ไขการตั้งค่าเดสก์ท็อป
+com.chaozh.iReader.permission.C2D_MESSAGE,สิทธิ์ข้อความพุช C2D ของ iReader Zhangyue
+com.chinamobile.middleware.auth.contentprovider.READ,สิทธิ์อ่านข้อมูลการยืนยันตัวตนของมิดเดิลแวร์ China Mobile
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,สิทธิ์เข้าถึงบริการจัดการบัญชีของ CIBN Internet TV
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,สิทธิ์อ่านการตั้งค่าของเดสก์ท็อป CyanogenMod Trebuchet
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,สิทธิ์ป้องกันตัวรับบรอดแคสต์แบบไดนามิกที่ไม่ส่งออกของ ddm.iptools
+com.fede.launcher.permission.READ_SETTINGS,เดสก์ท็อป Fede อ่านการตั้งค่าเดสก์ท็อป
+com.fede.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป Fede แก้ไขการตั้งค่าเดสก์ท็อป
+com.gau.go.launcherex.permission.READ_SETTINGS,เดสก์ท็อป GO EX อ่านการตั้งค่าเดสก์ท็อป
+com.gau.go.launcherex.permission.WRITE_SETTINGS,เดสก์ท็อป GO EX แก้ไขการตั้งค่าเดสก์ท็อป
+com.google.android.c2dm.permission.RECEIVE,สิทธิ์รับข้อความพุชคลาวด์ C2DM ของ Google
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Google Play ผูกบริการติดตามแหล่งที่มาของการติดตั้ง
+com.google.android.gms.permission.AD_ID,รับตัวระบุโฆษณา; Android 13+
+com.google.android.gms.permission.CAR_FUEL,รับข้อมูลเชื้อเพลิงของยานพาหนะ
+com.google.android.gms.permission.CAR_SPEED,รับข้อมูลความเร็วของยานพาหนะ
+com.google.android.launcher.permission.READ_SETTINGS,สิทธิ์อ่านการตั้งค่าของเดสก์ท็อปมาตรฐาน Google
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,สิทธิ์ส่งข้อความพุชของ OPPO HeyTap
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,สิทธิ์อ่านข้อมูลการแจ้งเตือนพุชของ Honor
+com.htc.launcher.permission.READ_SETTINGS,เดสก์ท็อป HTC อ่านการตั้งค่าเดสก์ท็อป
+com.htc.launcher.permission.UPDATE_SHORTCUT,เดสก์ท็อป HTC อัปเดตทางลัด
+com.htc.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป HTC แก้ไขการตั้งค่าเดสก์ท็อป
+com.huawei.android.launcher.permission.CHANGE_BADGE,สิทธิ์แก้ไขแบดจ์แอปของเดสก์ท็อป Huawei
+com.huawei.android.launcher.permission.READ_SETTINGS,เดสก์ท็อป Huawei อ่านการตั้งค่าเดสก์ท็อป
+com.huawei.android.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป Huawei แก้ไขการตั้งค่าเดสก์ท็อป
+com.huawei.appmarket.provider.readPermission,สิทธิ์อ่านของผู้ให้เนื้อหาของ Huawei AppGallery
+com.huawei.hwid.permission.ACCESS,สิทธิ์เข้าถึงบริการบัญชี HMS ของ Huawei
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,สิทธิ์เข้าถึงการโต้ตอบทางธุรกิจของตัวแทน AI KTCP
+com.ktcp.launcher.PREF_PROVIDER,สิทธิ์เข้าถึงผู้ให้เนื้อหาการตั้งค่าเดสก์ท็อป KTCP
+com.ktcp.svideo.provider,สิทธิ์เข้าถึงผู้ให้เนื้อหาวิดีโอสั้น KTCP
+com.ktcp.svideo.WebView,สิทธิ์เข้าถึงคอมโพเนนต์ WebView วิดีโอสั้น KTCP
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,สิทธิ์เข้าถึงผู้ให้เนื้อหาพื้นที่ส่วนตัว LBE
+com.lbe.security.permission.LBESEC_PROVIDER,สิทธิ์เข้าถึงผู้ให้เนื้อหาความปลอดภัยของ LBE Security Master
+com.lenovo.launcher.permission.READ_SETTINGS,เดสก์ท็อป Lenovo อ่านการตั้งค่าเดสก์ท็อป
+com.lenovo.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป Lenovo แก้ไขการตั้งค่าเดสก์ท็อป
+com.majeur.launcher.permission.UPDATE_BADGE,เดสก์ท็อป Majeur อัปเดตแบดจ์
+com.meizu.safe.permission.OPERATE_PUSH,สิทธิ์พุชของ Meizu
+com.mitv.permission.QUERY_DEVICE_INFO,สิทธิ์สอบถามข้อมูลอุปกรณ์ของ Xiaomi TV
+com.mitv.tvhome.permission.MANAGE_MEDIA,สิทธิ์จัดการทรัพยากรสื่อของเดสก์ท็อป Xiaomi TV
+com.mstar.android.permissionn.ACCESS_TV_DATA,สิทธิ์อ่านข้อมูลโทรทัศน์ของแพลตฟอร์มชิป Mstar Morningstar
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,สิทธิ์ป้องกันตัวรับบรอดแคสต์แบบไดนามิกที่ไม่ส่งออกของ tvbox0.osdX
+com.nd.android.launcher.permission.READ_SETTINGS,เดสก์ท็อป ND อ่านการตั้งค่าเดสก์ท็อป
+com.nd.android.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป ND แก้ไขการตั้งค่าเดสก์ท็อป
+com.oppo.launcher.permission.READ_SETTINGS,เดสก์ท็อป OPPO อ่านการตั้งค่าเดสก์ท็อป
+com.oppo.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป OPPO แก้ไขการตั้งค่าเดสก์ท็อป
+com.qihoo.browser.permission.CLOUD_SERVICE,สิทธิ์เข้าถึงบริการคลาวด์ของเบราว์เซอร์ 360
+com.qihoo360.home.permission.READ_SETTINGS,เดสก์ท็อปมือถือ 360 อ่านการตั้งค่าเดสก์ท็อป
+com.qihoo360.home.permission.WRITE_SETTINGS,เดสก์ท็อปมือถือ 360 แก้ไขการตั้งค่าเดสก์ท็อป
+com.qihoo360.launcher.permission.READ_SETTINGS,เดสก์ท็อป 360 อ่านการตั้งค่าคอนฟิกเดสก์ท็อป
+com.qihoo360.launcher.permission.WRITE_SETTINGS,เดสก์ท็อป 360 แก้ไขการตั้งค่าคอนฟิกเดสก์ท็อป
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,สิทธิ์อ่านข้อมูลแคชภายนอกของ QQ
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,สิทธิ์เขียนข้อมูลแคชภายนอกของ QQ
+com.qq.AppService.permission.out.IPC_SERVICE,สิทธิ์สื่อสาร IPC ข้ามโปรเซสภายนอกของ QQ AppService
+com.qq.superuser.READ_PERMISSION,สิทธิ์อ่านของผู้ใช้ระดับสูงสุด QQ
+com.sec.android.app.twlauncher.READ_SETTINGS,เดสก์ท็อป Samsung TouchWiz อ่านการตั้งค่าเดสก์ท็อป
+com.sec.android.app.twlauncher.WRITE_SETTINGS,เดสก์ท็อป Samsung TouchWiz แก้ไขการตั้งค่าเดสก์ท็อป
+com.sec.android.provider.badge.permission.READ,Samsung อ่านข้อมูลแบดจ์แอป
+com.sec.android.provider.badge.permission.WRITE,Samsung แก้ไขข้อมูลแบดจ์แอป
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,สิทธิ์อ่านข้อมูลรุ่นการผลิตของอุปกรณ์โทรทัศน์ Sony
+com.sonyericsson.home.permission.BROADCAST_BADGE,บรอดแคสต์อัปเดตแบดจ์ของ Sony Ericsson
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Sony Mobile เขียนข้อมูลแบดจ์
+com.stv.permission.SETTING_ADAPTER,สิทธิ์เข้าถึงอะแดปเตอร์การตั้งค่าของกล่องรับสัญญาณ STV
+com.taobao.statistic.permission.DEVICE_STATE,สิทธิ์อ่านสถานะอุปกรณ์ของโมดูลสถิติ Taobao
+com.tencent.android.qqdownloader.component_security,สิทธิ์ความปลอดภัยของคอมโพเนนต์ Yingyongbao
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,สิทธิ์ประมวลผลข้อความพุชของ Yingyongbao
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,สิทธิ์เข้าถึงผู้ให้เนื้อหาพุชของ Yingyongbao
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,สิทธิ์บรอดแคสต์การวินิจฉัย TDOS ของ Yingyongbao
+com.tencent.android.qqdownloader.permission.TMF_SHARK,สิทธิ์เก็บข้อมูลสถิติ TMF ของ Yingyongbao
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,สิทธิ์รับข้อความพุช XG ของ Yingyongbao
+com.tencent.android.qqdownloader.theme.permission,สิทธิ์เข้าถึงที่เกี่ยวข้องกับธีมของ Yingyongbao
+com.tencent.android.qqdownloader.vfs.broadcast,สิทธิ์บรอดแคสต์ระบบไฟล์เสมือนของ Yingyongbao
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,สิทธิ์บรอดแคสต์เหตุการณ์ของ Yingyongbao Assistant
+com.tencent.permission.VIRUS_SCAN,สิทธิ์สแกนไวรัสของ Tencent Security
+com.tencent.qqmusictv.playerservice,สิทธิ์เข้าถึงบริการเล่นของ QQ Music TV
+com.ut.permission.DEVICE_STATE,สิทธิ์อ่านสถานะอุปกรณ์ของคอมโพเนนต์ UT
+com.vivo.notification.permission.BADGE,สิทธิ์แก้ไขแบดจ์แอปของ vivo
+com.vivo.notification.permission.BADGE_ICON,vivo แก้ไขไอคอนแบดจ์แอป
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,สิทธิ์เข้าถึงภายในของบริการพุช Xiaomi
+com.xiaomi.permission.AUTH_THIRDPAY,สิทธิ์ยืนยันตัวตนการชำระเงินของบุคคลที่สามของ Xiaomi
+com.youku.passport.SHARE_ACCOUNT,สิทธิ์เข้าถึงการแชร์บัญชี Youku
+com.yunos.cloudapp.permission.SERVER_RECEIVER,สิทธิ์รับบรอดแคสต์ฝั่งเซิร์ฟเวอร์ของแอปคลาวด์ Yunos
+com.yunos.datacenter.permission.READ,สิทธิ์อ่านข้อมูลของศูนย์ข้อมูล Yunos
+com.yunos.datacenter.permission.SYSTEM,สิทธิ์เข้าถึงระดับระบบของศูนย์ข้อมูล Yunos
+com.yunos.datacenter.permission.WRITE,สิทธิ์เขียนข้อมูลของศูนย์ข้อมูล Yunos
+com.yunos.tv.permission.homeshell.provider,สิทธิ์เข้าถึงผู้ให้เนื้อหาของเชลล์เดสก์ท็อปโทรทัศน์ Yunos
+com.yunos.tv.permission.InterDeviceCommunicatorService,สิทธิ์บริการสื่อสารข้ามอุปกรณ์ของโทรทัศน์ Yunos
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,สิทธิ์บริการเริ่มต้นของระบบหลายหน้าจอภาพยนตร์และโทรทัศน์ Yunos
+com.yunos.tvtaobao.yunosuuid.getuuid,สิทธิ์รับตัวระบุ UUID ของอุปกรณ์ของ YunOS Taobao TV
+disabled_android.permission.READ_PHONE_STATE,สิทธิ์อ่านสถานะโทรศัพท์ READ_PHONE_STATE ที่ถูกทำเครื่องหมายว่าปิดใช้งาน; ไม่ใช่สิทธิ์ดั้งเดิมของระบบ; ใช้สำหรับทำเครื่องหมายตอนแยกวิเคราะห์ APK
+droidlogic.permission.SYSTEM_CONTROL,สิทธิ์ควบคุมระบบของแพลตฟอร์มชิป Amlogic DroidLogic
+home.solo.launcher.free.permission.READ_SETTINGS,สิทธิ์อ่านการตั้งค่าของเดสก์ท็อป Solo
+oicq.wlogin_sdk.permission.WloginProvider.READ,สิทธิ์อ่านข้อมูลบัญชีของ QQ Login SDK
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,สิทธิ์เขียนข้อมูลบัญชีของ QQ Login SDK
+org.adw.launcher.permission.READ_SETTINGS,สิทธิ์อ่านการตั้งค่าของเดสก์ท็อป ADW
+org.adw.launcher.permission.WRITE_SETTINGS,สิทธิ์แก้ไขการตั้งค่าของเดสก์ท็อป ADW
+org.adwfreak.launcher.permission.READ_SETTINGS,สิทธิ์อ่านการตั้งค่าของเดสก์ท็อป ADW Freak
+org.adwfreak.launcher.permission.WRITE_SETTINGS,สิทธิ์แก้ไขการตั้งค่าของเดสก์ท็อป ADW Freak

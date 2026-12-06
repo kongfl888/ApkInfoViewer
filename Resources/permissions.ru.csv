@@ -1,0 +1,321 @@
+android.permission.ACCESS_ALL_DOWNLOADS,Чтение данных всех записей о загрузках; разрешение уровня системной подписи
+android.permission.ACCESS_BACKGROUND_LOCATION,Позволяет приложению постоянно получать данные о местоположении в фоновом режиме; разрешение времени выполнения Android 10+
+android.permission.ACCESS_CACHE_FILESYSTEM,Доступ к файловой системе кэша; разрешение уровня системной подписи
+android.permission.ACCESS_CHECKIN_PROPERTIES,Разрешение на чтение или запись в таблицу свойств базы данных регистрации check-in
+android.permission.ACCESS_COARSE_LOCATION,Позволяет приложению получать приблизительное местоположение через Wi-Fi или базовые станции сотовой связи
+android.permission.ACCESS_DOWNLOAD_MANAGER,Доступ к системному менеджеру загрузок
+android.permission.ACCESS_FINE_LOCATION,Позволяет приложению получать точное местоположение через GPS
+android.permission.ACCESS_GPS,Доступ к модулю GPS-позиционирования; старый API устарел
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,Позволяет приложению получать доступ к дополнительным командам поставщика местоположения
+android.permission.ACCESS_MEDIA_LOCATION,Позволяет читать встроенную в фотографии геолокационную информацию; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,Позволяет приложению создавать имитируемое местоположение для тестирования
+android.permission.ACCESS_MTK_MMHW,Разрешение на доступ к мультимедийному оборудованию MediaTek
+android.permission.ACCESS_NETWORK_STATE,Позволяет приложению получать состояние сетевой информации
+android.permission.ACCESS_NOTIFICATION_POLICY,Доступ к настройкам политики режима «Не беспокоить» для уведомлений
+android.permission.ACCESS_SUPERUSER,Получение доступа суперпользователя root
+android.permission.ACCESS_SURFACE_FLINGER,Поддержка низкоуровневого графического вывода; используется в играх; предпросмотре камеры и низкоуровневых снимках экрана; доступно только приложениям с системной подписью
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,Доступ к поставщику содержимого погодных часов
+android.permission.ACCESS_WIFI_STATE,Позволяет приложению получать доступ к информации о состоянии сети Wi-Fi
+android.permission.ACCOUNT_MANAGER,Получение данных аутентификации учётных записей; в основном данных учётной записи GMail; доступно только системным процессам
+android.permission.ACTIVITY_RECOGNITION,Позволяет распознавать физическую активность пользователя; данные шагомера и другие данные о движении; разрешение времени выполнения Android 10+
+android.permission.ALARM_LOCK,Блокировка будильника; поддерживает работу службы будильника; устарело
+android.permission.ANSWER_PHONE_CALLS,Позволяет приложению отвечать на входящие вызовы; разрешение времени выполнения Android 8.0+
+android.permission.AUTHENTICATE_ACCOUNTS,Позволяет приложению получать доступ к данным управления учётными записями через аутентификацию учётной записи
+android.permission.BATTERY_STATS,Получение статистики заряда батареи; доступно только приложениям с системной подписью
+android.permission.BIND_ACCESSIBILITY_SERVICE,Разрешение службы специальных возможностей; позволяет имитировать нажатия и читать содержимое экрана; особое разрешение повышенной опасности
+android.permission.BIND_APPWIDGET,Позволяет приложению разрешить службе appWidget доступ к базе данных виджетов; используется только системой
+android.permission.BIND_DEVICE_ADMIN,Запрос приёмника (receiver) администратора устройства; используется только системой
+android.permission.BIND_INPUT_METHOD,Запрос службы метода ввода InputMethodService; используется только системой
+android.permission.BIND_NFC_SERVICE,Привязка службы эмуляции NFC-карт; доступно только системе
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,Прослушивание и чтение содержимого системных уведомлений; особое разрешение
+android.permission.BIND_PRINT_SERVICE,Привязка службы печати; доступно только системе
+android.permission.BIND_QUICK_SETTINGS_TILE,Привязка службы плитки быстрых настроек; доступно только системе
+android.permission.BIND_REMOTEVIEWS,Запрос через службу RemoteViewsService; используется только системой
+android.permission.BIND_SCREENING_SERVICE,Привязка службы фильтрации входящих вызовов; доступно только системе
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,Привязка службы телеком-соединений; доступно только системе
+android.permission.BIND_VOICE_INTERACTION,Привязка службы голосового взаимодействия; доступно только системе
+android.permission.BIND_WALLPAPER,Запрос через службу обоев WallpaperService; используется только системой
+android.permission.BLUETOOTH,Позволяет приложению подключаться к сопряжённым устройствам Bluetooth
+android.permission.BLUETOOTH_ADMIN,Позволяет приложению обнаруживать и сопрягать устройства Bluetooth
+android.permission.BLUETOOTH_ADVERTISE,Включение широковещательного оповещения Bluetooth для обнаружения другими устройствами; Android 12+
+android.permission.BLUETOOTH_CONNECT,Подключение по Bluetooth к сопряжённым устройствам; Android 12+
+android.permission.BLUETOOTH_SCAN,Разрешение на сканирование устройств Bluetooth; в Android 12+ заменяет устаревшее BLUETOOTH_ADMIN
+android.permission.BODY_SENSORS,Позволяет получать доступ к данным датчиков тела (пульс; уровень кислорода в крови и т. д.)
+android.permission.boot_tvshop_service,Запуск службы TV-покупок при загрузке; пользовательское разрешение
+android.permission.BRICK,Возможность отключить телефон; разрешение повышенной опасности; может превратить устройство в «кирпич»; доступно только с системной подписью
+android.permission.BROADCAST_PACKAGE_REMOVED,Широковещательное оповещение при удалении приложения
+android.permission.BROADCAST_SMS,Широковещательное оповещение при получении SMS
+android.permission.BROADCAST_STICKY,Позволяет приложению отправлять закреплённые (sticky) широковещательные сообщения
+android.permission.BROADCAST_WAP_PUSH,Широковещательное оповещение при получении сообщения службой WAP PUSH
+android.permission.CALL_PHONE,Позволяет приложению инициировать телефонный звонок без использования интерфейса набора номера
+android.permission.CALL_PRIVILEGED,Позволяет приложению совершать звонки; заменяя интерфейс системного набора номера; разрешение уровня системной подписи
+android.permission.CAMERA,Позволяет приложению получать доступ к камере для съёмки фотографий
+android.permission.CELL_PHONE_MASTER_EX,Расширенное разрешение «мастера оптимизации телефона»
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,Изменение состояния включения компонентов приложения; разрешение уровня системной подписи
+android.permission.CHANGE_CONFIGURATION,Позволяет текущему приложению изменять системные настройки; например режим геолокации
+android.permission.CHANGE_NETWORK_STATE,Позволяет приложению изменять состояние сетевого подключения
+android.permission.CHANGE_WIFI_MULTICAST_STATE,Изменение состояния многоадресной рассылки Wi-Fi
+android.permission.CHANGE_WIFI_STATE,Позволяет приложению изменять состояние подключения Wi-Fi
+android.permission.CLEAR_APP_CACHE,Очистка кэша приложения
+android.permission.CLEAR_APP_USER_DATA,Очистка пользовательских данных приложения
+android.permission.CONNECTIVITY_INTERNAL,Доступ к внутренним низкоуровневым интерфейсам сетевого подключения; разрешение уровня системной подписи
+android.permission.CONTROL_LOCATION_UPDATES,Позволяет изменять состояние обновления данных позиционирования в мобильной сети
+android.permission.CWJ_GROUP,Позволяет группе учётных записей CWJ получать доступ к низкоуровневой информации
+android.permission.DELETE_CACHE_FILES,Позволяет приложению удалять файлы кэша
+android.permission.DELETE_PACKAGES,Позволяет приложению удалять приложения
+android.permission.DEVICE_POWER,Доступ к низкоуровневому управлению питанием; разрешение уровня системной подписи
+android.permission.DIAGNOSTIC,Позволяет приложению читать и записывать диагностические ресурсы
+android.permission.DISABLE_KEYGUARD,Позволяет приложению отключать блокировку клавиатуры
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,Загрузка файлов в фоновом режиме без отображения уведомлений; разрешение уровня системной подписи
+android.permission.DUMP,Получение системной отладочной информации dump; разрешение уровня системной подписи
+android.permission.EXPAND_STATUS_BAR,Позволяет приложению разворачивать или сворачивать строку состояния
+android.permission.FACTORY_TEST,Позволяет запускать режим заводского тестирования; разрешение уровня системной подписи
+android.permission.FILTER_EVENTS,Фильтрация системных событий ввода; разрешение уровня системной подписи
+android.permission.FLASHLIGHT,Позволяет приложению получать доступ к вспышке
+android.permission.FORCE_BACK,Принудительная имитация нажатия кнопки «Назад»; независимо от того; находится ли Activity на верхнем уровне
+android.permission.FORCE_STOP_PACKAGES,Принудительная остановка пакетов других приложений; разрешение уровня системной подписи
+android.permission.FORCESTOPPACKAGES,Принудительная остановка пакетов приложений; разрешение уровня системной подписи (псевдоним FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,Позволяет приложению запускать службы переднего плана
+android.permission.FOREGROUND_SERVICE_CAMERA,Служба переднего плана типа «камера»; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,Служба переднего плана типа «местоположение»; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Служба переднего плана типа «воспроизведение мультимедиа»; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,Служба переднего плана типа «микрофон»; Android 12+
+android.permission.GET_ACCOUNTS,Позволяет приложению получать доступ к списку учётных записей
+android.permission.GET_PACKAGE_SIZE,Получение размера занимаемого приложением хранилища
+android.permission.GET_TASKS,Позволяет приложению получать информацию о текущих или недавно запущенных задачах (устарело)
+android.permission.GLOBAL_SEARCH,Позволяет приложению использовать функцию глобального поиска
+android.permission.HARDWARE_TEST,Доступ к аппаратным вспомогательным устройствам для тестирования оборудования
+android.permission.INJECT_EVENTS,Внедрение низкоуровневых событий ввода; таких как нажатия клавиш и трекбол; разрешение уровня системной подписи
+android.permission.INSTALL_LOCATION_PROVIDER,Установка поставщика местоположения; разрешение уровня системной подписи
+android.permission.INSTALL_PACKAGES,Позволяет приложению устанавливать приложения
+android.permission.INTERACT_ACROSS_USERS,Взаимодействие между пространствами пользователей; ограниченное системное разрешение
+android.permission.INTERACT_ACROSS_USERS_FULL,Полное разрешение на взаимодействие между пользователями; разрешение уровня системной подписи
+android.permission.INTERNAL_SYSTEM_WINDOW,Открытие внутренних системных окон; недоступно сторонним приложениям
+android.permission.INTERNET,Позволяет приложению получать доступ к сетевому подключению
+android.permission.KILL_BACKGROUND_PROCESSES,Позволяет приложению завершать фоновые процессы
+android.permission.MANAGE_ACCOUNTS,Позволяет приложению управлять списком учётных записей
+android.permission.MANAGE_APP_TOKENS,Управление созданием и уничтожением окон и их порядком по оси Z; используется только системой
+android.permission.MANAGE_DOCUMENTS,Доступ к поставщику документов; управление файлами документов
+android.permission.MANAGE_EXTERNAL_STORAGE,Управление доступом ко всем файлам; особое разрешение Android 11+
+android.permission.MANAGE_MEDIA,Управление файлами мультимедиа; Android 12+
+android.permission.MANAGE_USERS,Управление режимом нескольких пользователей; разрешение уровня системной подписи
+android.permission.MASTER_CLEAR,Выполнение мягкого форматирования и удаление данных системной конфигурации; разрешение уровня системной подписи
+android.permission.MIPUSH_RECEIVE,Разрешение на приём для клиентского SDK службы push-уведомлений Xiaomi
+android.permission.MODIFY_AUDIO_SETTINGS,Изменение настроек системного звука
+android.permission.MODIFY_NETWORK_ACCOUNTING,Изменение данных учёта сетевого трафика; разрешение уровня системной подписи
+android.permission.MODIFY_PHONE_STATE,Изменение состояния телефона; например режима полёта; разрешение уровня системной подписи
+android.permission.MOUNT_FORMAT_FILESYSTEMS,Форматирование съёмных файловых систем; например форматирование SD-карты
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,Позволяет приложению монтировать и размонтировать внешние файловые системы
+android.permission.MTWEAK_FORUM,Разрешение на доступ к сообществу mTweak
+android.permission.MTWEAK_USER,Позволяет пользователям mTweak получать доступ к расширенным системным разрешениям
+android.permission.NEARBY_WIFI_DEVICES,Сканирование близлежащих устройств Wi-Fi; Android 13+; без необходимости разрешения на местоположение
+android.permission.NFC,Позволяет приложению выполнять операции ближней связи NFC
+android.permission.PACKAGE_USAGE_STATS,Позволяет читать статистику использования приложений и записи о работе на переднем плане; особое разрешение
+android.permission.PERSISTENT_ACTIVITY,Создание постоянно резидентной Activity; данный API помечен как устаревший
+android.permission.POST_NOTIFICATIONS,Позволяет приложению отправлять уведомления; разрешение времени выполнения Android 13+
+android.permission.PROCESS_OUTGOING_CALLS,Наблюдение за исходящими вызовами; их изменение или перехват
+android.permission.QUERY_ALL_PACKAGES,Позволяет запрашивать имена пакетов всех установленных на устройстве приложений; Android 11+
+android.permission.READ_APP_BADGE,Чтение информации о значке (счётчике) приложения
+android.permission.READ_BASIC_PHONE_STATE,Чтение базовой информации о состоянии телефона; облегчённое разрешение на состояние телефона
+android.permission.READ_CALENDAR,Позволяет приложению читать данные календаря пользователя
+android.permission.READ_CALL_LOG,Позволяет приложению читать журнал вызовов
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,Чтение содержимого буфера обмена в фоновом режиме; в новых версиях системы действуют ограничения
+android.permission.READ_CONTACTS,Позволяет приложению читать данные контактов пользователя
+android.permission.READ_EXTERNAL_STORAGE,Позволяет приложению читать внешнее хранилище
+android.permission.READ_FRAME_BUFFER,Чтение буфера кадров для низкоуровневых снимков экрана; разрешение уровня системной подписи
+android.permission.READ_INPUT_STATE,Чтение состояния ввода клавиш; используется только системой
+android.permission.READ_LOGS,Чтение низкоуровневых системных журналов; разрешение уровня системной подписи
+android.permission.READ_MEDIA_AUDIO,Позволяет получать доступ к аудиофайлам мультимедиа; разрешение времени выполнения Android 13+
+android.permission.READ_MEDIA_IMAGES,Позволяет получать доступ к файлам изображений и фотографий; разрешение времени выполнения Android 13+
+android.permission.READ_MEDIA_VIDEO,Позволяет получать доступ к видеофайлам мультимедиа; разрешение времени выполнения Android 13+
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,Доступ к части выбранных пользователем изображений и видео; разрешение средства выбора фотографий Android 14+
+android.permission.READ_NETWORK_USAGE_HISTORY,Чтение истории использования сетевого трафика; разрешение уровня системной подписи
+android.permission.READ_OWNER_DATA,Чтение данных учётной записи владельца устройства; разрешение уровня системной подписи
+android.permission.READ_PHONE_NUMBERS,Позволяет читать собственный номер телефона; разрешение времени выполнения Android 11+
+android.permission.READ_PHONE_STATE,Позволяет приложению получать доступ к состоянию телефона
+android.permission.READ_PROFILE,Позволяет приложению читать данные профиля пользователя
+android.permission.READ_SECURE_SETTINGS,Чтение параметров безопасности системы; разрешение уровня системной подписи
+android.permission.READ_SETTINGS,Чтение обычных системных настроек; устарело
+android.permission.READ_SMS,Позволяет приложению читать содержимое SMS
+android.permission.READ_SYNC_SETTINGS,Чтение настроек онлайн-синхронизации Google
+android.permission.READ_SYNC_STATS,Чтение статистики состояния онлайн-синхронизации Google
+android.permission.REAL_GET_TASKS,Получение информации обо всех реально выполняемых задачах; разрешение уровня системной подписи
+android.permission.REBOOT,Позволяет приложению перезагружать устройство; разрешение уровня системной подписи
+android.permission.RECEIVE_BOOT_COMPLETED,Позволяет приложению получать широковещательное сообщение о завершении загрузки системы
+android.permission.RECEIVE_MMS,Позволяет приложению принимать мультимедийные сообщения MMS
+android.permission.RECEIVE_SMS,Позволяет приложению принимать SMS
+android.permission.RECEIVE_USER_PRESENT,Приём широковещательного сообщения о разблокировке экрана пользователем
+android.permission.RECEIVE_WAP_PUSH,Приём push-сообщений WAP PUSH
+android.permission.RECORD_AUDIO,Позволяет приложению записывать звук
+android.permission.REORDER_TASKS,Изменение порядка системных задач по оси Z
+android.permission.REQUEST_DELETE_PACKAGES,Запрос на удаление пакета приложения
+android.permission.REQUEST_INSTALL_PACKAGES,Позволяет приложению запрашивать разрешение на установку пакетов
+android.permission.RESTART_PACKAGES,Позволяет приложению перезапускать другие приложения (устарело)
+android.permission.RUN_INSTRUMENTATION,Запуск тестовых компонентов Instrumentation; разрешение уровня системной подписи
+android.permission.SCHEDULE_EXACT_ALARM,Использование приложением точных будильников; требуется авторизация пользователя
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,Приём широковещательного намерения (Intent) о завершении загрузки
+android.permission.SEND_RESPOND_VIA_MESSAGE,Позволяет отвечать на входящий вызов с помощью SMS
+android.permission.SEND_SMS,Позволяет приложению отправлять SMS
+android.permission.SET_ACTIVITY_WATCHER,Установка наблюдателя Activity; чаще всего используется для monkey-тестирования
+android.permission.SET_ALWAYS_FINISH,Настройка того; завершается ли приложение сразу при переходе в фон
+android.permission.SET_ANIMATION_SCALE,Настройка глобального масштаба анимации
+android.permission.SET_DEBUG_APP,Пометка приложения как отлаживаемого; чаще всего используется при разработке и отладке
+android.permission.SET_ORIENTATION,Принудительная установка ориентации экрана; недоступно обычным сторонним приложениям
+android.permission.SET_PREFERRED_APPLICATIONS,Установка параметров приложения по умолчанию; данный API больше не действует
+android.permission.SET_PROCESS_LIMIT,Установка ограничения на максимальное число системных процессов
+android.permission.SET_TIME,Изменение системного времени; разрешение уровня системной подписи
+android.permission.SET_TIME_ZONE,Изменение системного часового пояса
+android.permission.SET_WALLPAPER,Позволяет приложению устанавливать обои
+android.permission.SET_WALLPAPER_HINTS,Установка рекомендуемых параметров отображения обоев
+android.permission.SIGNAL_PERSISTENT_PROCESSES,Отправка системных сигналов постоянным процессам
+android.permission.STATUS_BAR,Управление открытием; закрытием и отключением строки состояния; разрешение уровня системной подписи
+android.permission.SUBSCRIBED_FEEDS_READ,Доступ к базе данных информации о подписках
+android.permission.SUBSCRIBED_FEEDS_WRITE,Запись или изменение базы данных информации о подписках
+android.permission.SYSTEM_ALERT_WINDOW,Позволяет приложению отображать системные окна
+android.permission.SYSTEM_OVERLAY_WINDOW,Разрешение на отображение системных плавающих окон; разрешение уровня системной подписи
+android.permission.UPDATE_APP_OPS_STATS,Обновление статистики операций приложений; разрешение уровня системной подписи
+android.permission.UPDATE_DEVICE_STATS,Обновление статистики состояния устройства
+android.permission.USE_BIOMETRIC,Вызов биометрического оборудования; поддержка распознавания отпечатков пальцев и лица
+android.permission.USE_CREDENTIALS,Позволяет приложению запрашивать токен аутентификации
+android.permission.USE_EXACT_ALARM,Использование точных будильников без подтверждения во всплывающем окне; целевой SDK 31+
+android.permission.USE_FINGERPRINT,Использование оборудования для снятия отпечатков пальцев (устарело; рекомендуется USE_BIOMETRIC)
+android.permission.USE_SIP,Позволяет приложению использовать службу видеозвонков SIP
+android.permission.VIBRATE,Позволяет приложению получать доступ к вибромотору
+android.permission.WAKE_LOCK,Позволяет приложению использовать WakeLocks из PowerManager для поддержания работы процесса в режиме сна
+android.permission.WRITE_APN_SETTINGS,Запись настроек точки доступа GPRS (APN); разрешение уровня системной подписи
+android.permission.WRITE_CALENDAR,Позволяет приложению записывать данные календаря
+android.permission.WRITE_CALL_LOG,Позволяет приложению записывать журнал вызовов
+android.permission.WRITE_CONTACTS,Позволяет приложению записывать данные контактов пользователя
+android.permission.WRITE_EXTERNAL_STORAGE,Позволяет приложению записывать во внешнее хранилище
+android.permission.WRITE_GSERVICES,Запись данных конфигурации службы Google Maps
+android.permission.WRITE_MEDIA_STORAGE,Изменение данных хранилища мультимедиа; разрешение уровня системной подписи
+android.permission.WRITE_OWNER_DATA,Запись данных учётной записи владельца устройства; разрешение уровня системной подписи
+android.permission.WRITE_SECURE_SETTINGS,Позволяет приложению читать или записывать защищённые системные настройки
+android.permission.WRITE_SETTINGS,Позволяет приложению читать или записывать системные настройки
+android.permission.WRITE_SMS,Позволяет приложению создавать SMS
+android.permission.WRITE_SYNC_SETTINGS,Позволяет изменять настройки онлайн-синхронизации Google
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,Разрешение на управление службой HeartService устройств ZTE; пользовательское разрешение производителя ZTE
+cn.nubia.launcher.permission.READ_SETTINGS,Чтение конфигурации рабочего стола лаунчера Nubia
+cn.nubia.launcher.permission.WRITE_SETTINGS,Изменение конфигурации рабочего стола лаунчера Nubia
+com.actionlauncher.playstore.permission.READ_SETTINGS,Разрешение на чтение конфигурации лаунчера Action Launcher
+com.aliyun.permission.PCM_ACCESS,Разрешение на доступ к модулю PCM Alibaba Cloud
+com.aliyun.permission.TYID_MGR_SERVICE,Разрешение на доступ к службе управления TYID Alibaba Cloud
+com.aliyun.permission.TYID_SERVICE,Разрешение на доступ к службе TYID Alibaba Cloud
+com.anddoes.launcher.permission.READ_SETTINGS,Разрешение на чтение конфигурации лаунчера AndDoes
+com.anddoes.launcher.permission.UPDATE_COUNT,Обновление счётчика значка лаунчера AndDoes
+com.anddoes.launcher.permission.WRITE_SETTINGS,Изменение конфигурации лаунчера AndDoes
+com.android.alarm.permission.SET_ALARM,Установка напоминания будильника
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,Чтение закладок и истории браузера
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,Запись истории или закладок браузера
+com.android.launcher.permission.INSTALL_SHORTCUT,Создание ярлыка приложения на рабочем столе
+com.android.launcher.permission.READ_SETTINGS,Чтение настроек конфигурации системным лаунчером
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Удаление созданного ярлыка с рабочего стола
+com.android.launcher.permission.WRITE_SETTINGS,Изменение настроек конфигурации системным лаунчером
+com.android.launcher2.permission.READ_SETTINGS,Чтение настроек конфигурации лаунчера Launcher2
+com.android.launcher2.permission.WRITE_SETTINGS,Изменение настроек конфигурации лаунчера Launcher2
+com.android.launcher3.permission.READ_SETTINGS,Чтение настроек конфигурации лаунчера Launcher3
+com.android.launcher3.permission.WRITE_SETTINGS,Изменение настроек конфигурации лаунчера Launcher3
+com.android.permission.GET_INSTALLED_APPS,Получение информации о списке установленных приложений
+com.android.providers.tv.permission.READ_EPG_DATA,Чтение данных телепрограммы EPG
+com.android.providers.tv.permission.WRITE_EPG_DATA,Запись данных телепрограммы EPG
+com.android.vending.BILLING,Позволяет приложению использовать службу платежей Google Play
+com.android.vending.CHECK_LICENSE,Разрешение на проверку лицензии приложения Google Play
+com.android.voicemail.permission.ADD_VOICEMAIL,Позволяет приложению добавлять голосовую почту в систему
+com.audiocn.karaoke.micmanager.provider,Разрешение на доступ к поставщику содержимого службы управления микрофоном Changba
+com.bbk.launcher2.permission.READ_SETTINGS,Чтение конфигурации старого лаунчера BBK vivo
+com.bbk.launcher2.permission.WRITE_SETTINGS,Изменение конфигурации старого лаунчера BBK vivo
+com.chaozh.iReader.permission.C2D_MESSAGE,Разрешение на push-сообщения C2D приложения iReader
+com.chinamobile.middleware.auth.contentprovider.READ,Разрешение на чтение данных аутентификации промежуточного ПО China Mobile
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,Разрешение на доступ к службе управления учётными записями интернет-телевидения CIBN
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,Разрешение на чтение конфигурации лаунчера Trebuchet CyanogenMod
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Защитное разрешение динамического неэкспортируемого широковещательного приёмника ddm.iptools
+com.fede.launcher.permission.READ_SETTINGS,Чтение конфигурации лаунчера Fede
+com.fede.launcher.permission.WRITE_SETTINGS,Изменение конфигурации лаунчера Fede
+com.gau.go.launcherex.permission.READ_SETTINGS,Чтение конфигурации лаунчера GO Launcher EX
+com.gau.go.launcherex.permission.WRITE_SETTINGS,Изменение конфигурации лаунчера GO Launcher EX
+com.google.android.c2dm.permission.RECEIVE,Разрешение на приём сообщений облачных push-уведомлений Google C2DM
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Привязка службы отслеживания источника установки магазина Google
+com.google.android.gms.permission.AD_ID,Получение рекламного идентификатора; Android 13+
+com.google.android.gms.permission.CAR_FUEL,Получение информации о топливе автомобиля
+com.google.android.gms.permission.CAR_SPEED,Получение информации о скорости автомобиля
+com.google.android.launcher.permission.READ_SETTINGS,Разрешение на чтение конфигурации штатного лаунчера Google
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,Разрешение на отправку сообщений push-службы HeyTap OPPO
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Разрешение на чтение информации об уведомлениях push-службы Honor
+com.htc.launcher.permission.READ_SETTINGS,Чтение конфигурации лаунчера HTC
+com.htc.launcher.permission.UPDATE_SHORTCUT,Обновление ярлыков лаунчера HTC
+com.htc.launcher.permission.WRITE_SETTINGS,Изменение конфигурации лаунчера HTC
+com.huawei.android.launcher.permission.CHANGE_BADGE,Разрешение на изменение значка приложения лаунчером Huawei
+com.huawei.android.launcher.permission.READ_SETTINGS,Чтение конфигурации рабочего стола лаунчера Huawei
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Изменение конфигурации рабочего стола лаунчера Huawei
+com.huawei.appmarket.provider.readPermission,Разрешение на чтение поставщика содержимого магазина приложений Huawei
+com.huawei.hwid.permission.ACCESS,Разрешение на доступ к службе учётных записей Huawei HMS
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,Разрешение на доступ к деловому взаимодействию AI-агента KTCP
+com.ktcp.launcher.PREF_PROVIDER,Разрешение на доступ к поставщику содержимого конфигурации лаунчера KTCP
+com.ktcp.svideo.provider,Разрешение на доступ к поставщику содержимого коротких видео KTCP
+com.ktcp.svideo.WebView,Разрешение на доступ к компоненту WebView коротких видео KTCP
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,Разрешение на доступ к поставщику содержимого приватного пространства LBE
+com.lbe.security.permission.LBESEC_PROVIDER,Разрешение на доступ к поставщику содержимого безопасности LBE Security Master
+com.lenovo.launcher.permission.READ_SETTINGS,Чтение конфигурации лаунчера Lenovo
+com.lenovo.launcher.permission.WRITE_SETTINGS,Изменение конфигурации лаунчера Lenovo
+com.majeur.launcher.permission.UPDATE_BADGE,Обновление значка лаунчера Majeur
+com.meizu.safe.permission.OPERATE_PUSH,Разрешение на push-уведомления Meizu
+com.mitv.permission.QUERY_DEVICE_INFO,Разрешение на запрос информации об устройстве телевизора Xiaomi
+com.mitv.tvhome.permission.MANAGE_MEDIA,Разрешение на управление медиаресурсами лаунчером телевизора Xiaomi
+com.mstar.android.permissionn.ACCESS_TV_DATA,Разрешение на чтение данных телевизора на платформе чипов MStar
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Защитное разрешение динамического неэкспортируемого широковещательного приёмника tvbox0.osdX
+com.nd.android.launcher.permission.READ_SETTINGS,Чтение конфигурации лаунчера ND
+com.nd.android.launcher.permission.WRITE_SETTINGS,Изменение конфигурации лаунчера ND
+com.oppo.launcher.permission.READ_SETTINGS,Чтение конфигурации лаунчера OPPO
+com.oppo.launcher.permission.WRITE_SETTINGS,Изменение конфигурации лаунчера OPPO
+com.qihoo.browser.permission.CLOUD_SERVICE,Разрешение на доступ к облачной службе браузера 360
+com.qihoo360.home.permission.READ_SETTINGS,Чтение конфигурации лаунчера телефона 360
+com.qihoo360.home.permission.WRITE_SETTINGS,Изменение конфигурации лаунчера телефона 360
+com.qihoo360.launcher.permission.READ_SETTINGS,Чтение настроек конфигурации лаунчера 360
+com.qihoo360.launcher.permission.WRITE_SETTINGS,Изменение настроек конфигурации лаунчера 360
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,Разрешение QQ на внешнее чтение данных кэша
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,Разрешение QQ на внешнюю запись данных кэша
+com.qq.AppService.permission.out.IPC_SERVICE,Разрешение QQ AppService на межпроцессное взаимодействие IPC с внешними компонентами
+com.qq.superuser.READ_PERMISSION,Разрешение QQ на чтение для суперпользователя
+com.sec.android.app.twlauncher.READ_SETTINGS,Чтение конфигурации лаунчера Samsung TouchWiz
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Изменение конфигурации лаунчера Samsung TouchWiz
+com.sec.android.provider.badge.permission.READ,Чтение данных значка приложения Samsung
+com.sec.android.provider.badge.permission.WRITE,Изменение данных значка приложения Samsung
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Разрешение на чтение информации о варианте модели устройства телевизора Sony
+com.sonyericsson.home.permission.BROADCAST_BADGE,Широковещательное сообщение обновления значка Sony Ericsson
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Запись данных значка телефона Sony
+com.stv.permission.SETTING_ADAPTER,Разрешение на доступ к адаптеру настроек телевизионной приставки STV
+com.taobao.statistic.permission.DEVICE_STATE,Разрешение на чтение состояния устройства модулем статистики Taobao
+com.tencent.android.qqdownloader.component_security,Разрешение безопасности компонентов Yingyongbao
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Разрешение на обработку push-сообщений Yingyongbao
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Разрешение на доступ к поставщику содержимого push-уведомлений Yingyongbao
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Разрешение на диагностическое широковещательное сообщение TDOS Yingyongbao
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Разрешение на сбор статистики TMF Yingyongbao
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Разрешение на приём сообщений push-службы Xinge Yingyongbao
+com.tencent.android.qqdownloader.theme.permission,Разрешение на доступ к темам Yingyongbao
+com.tencent.android.qqdownloader.vfs.broadcast,Разрешение на широковещательное сообщение виртуальной файловой системы Yingyongbao
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Разрешение на широковещательное сообщение о событиях помощника Yingyongbao
+com.tencent.permission.VIRUS_SCAN,Разрешение на сканирование вирусов Tencent Security
+com.tencent.qqmusictv.playerservice,Разрешение на доступ к службе воспроизведения QQ Music для ТВ
+com.ut.permission.DEVICE_STATE,Разрешение на чтение состояния устройства компонентом UT
+com.vivo.notification.permission.BADGE,Разрешение vivo на изменение значка приложения
+com.vivo.notification.permission.BADGE_ICON,Изменение значка (иконки) приложения vivo
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Разрешение на внутренний доступ к push-службе Xiaomi
+com.xiaomi.permission.AUTH_THIRDPAY,Разрешение на аутентификацию сторонних платежей Xiaomi
+com.youku.passport.SHARE_ACCOUNT,Разрешение на доступ к общему использованию учётной записи Youku
+com.yunos.cloudapp.permission.SERVER_RECEIVER,Разрешение на приём широковещательных сообщений серверной частью облачного приложения YunOS
+com.yunos.datacenter.permission.READ,Разрешение на чтение данных центра обработки данных YunOS
+com.yunos.datacenter.permission.SYSTEM,Разрешение системного уровня на доступ к центру обработки данных YunOS
+com.yunos.datacenter.permission.WRITE,Разрешение на запись данных в центр обработки данных YunOS
+com.yunos.tv.permission.homeshell.provider,Разрешение на доступ к поставщику содержимого оболочки ТВ-лаунчера YunOS
+com.yunos.tv.permission.InterDeviceCommunicatorService,Разрешение на службу связи между устройствами YunOS TV
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,Разрешение на службу запуска мультиэкранного воспроизведения видео YunOS TV
+com.yunos.tvtaobao.yunosuuid.getuuid,Разрешение YunOS Taobao TV на получение идентификатора UUID устройства
+disabled_android.permission.READ_PHONE_STATE,Отметка отключённого разрешения READ_PHONE_STATE на чтение состояния телефона; не является встроенным системным разрешением; используется для пометки при разборе APK
+droidlogic.permission.SYSTEM_CONTROL,Разрешение на системное управление на платформе чипов Amlogic DroidLogic
+home.solo.launcher.free.permission.READ_SETTINGS,Разрешение на чтение конфигурации лаунчера Solo
+oicq.wlogin_sdk.permission.WloginProvider.READ,Разрешение SDK входа QQ на чтение данных учётной записи
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,Разрешение SDK входа QQ на запись данных учётной записи
+org.adw.launcher.permission.READ_SETTINGS,Разрешение на чтение конфигурации лаунчера ADW
+org.adw.launcher.permission.WRITE_SETTINGS,Разрешение на изменение конфигурации лаунчера ADW
+org.adwfreak.launcher.permission.READ_SETTINGS,Разрешение на чтение конфигурации лаунчера ADW Freak
+org.adwfreak.launcher.permission.WRITE_SETTINGS,Разрешение на изменение конфигурации лаунчера ADW Freak

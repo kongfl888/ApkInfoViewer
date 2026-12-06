@@ -1,0 +1,336 @@
+android.permission.ACCESS_ALL_DOWNLOADS,Read all download history data; system signature permission
+android.permission.ACCESS_BACKGROUND_LOCATION,Allows the app to access location continuously in the background; Android 10+ runtime permission
+android.permission.ACCESS_CACHE_FILESYSTEM,Access the cache filesystem; system signature permission
+android.permission.ACCESS_CHECKIN_PROPERTIES,Read or write the property table of the check-in database
+android.permission.ACCESS_COARSE_LOCATION,Allows the app to get approximate location via Wi-Fi or mobile network cells
+android.permission.ACCESS_DOWNLOAD_MANAGER,Access the system download manager
+android.permission.ACCESS_FINE_LOCATION,Allows the app to get precise location via GPS
+android.permission.ACCESS_GPS,Access the GPS positioning module; deprecated in old APIs
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS,Allows the app to access additional location provider commands
+android.permission.ACCESS_MEDIA_LOCATION,Allows reading the geolocation embedded in photos; Android 10+
+android.permission.ACCESS_MOCK_LOCATION,Allows the app to create mock locations for testing
+android.permission.ACCESS_MTK_MMHW,MediaTek multimedia hardware access permission
+android.permission.ACCESS_NETWORK_STATE,Allows the app to retrieve network information state
+android.permission.ACCESS_NOTIFICATION_POLICY,Access the Do Not Disturb notification policy settings
+android.permission.ACCESS_SUPERUSER,Obtain root superuser access
+android.permission.ACCESS_SURFACE_FLINGER,Low-level graphics display support for games, camera preview, and low-level screenshots; available only to system-signed apps
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER,Access the weather clock content provider
+android.permission.ACCESS_WIFI_STATE,Allows the app to access Wi-Fi network state information
+android.permission.ACCOUNT_MANAGER,Access account authentication information, mainly Gmail accounts; available only to system-level processes
+android.permission.ACTIVITY_RECOGNITION,Allows recognizing the user's physical activity, step counting, and other motion data; Android 10+ runtime permission
+android.permission.ALARM_LOCK,Alarm lock; keeps the alarm service running; deprecated
+android.permission.ANSWER_PHONE_CALLS,Allows the app to answer incoming calls; Android 8.0+ runtime permission
+android.permission.AUTHENTICATE_ACCOUNTS,Allows a program to access account management information through account authentication
+android.permission.BATTERY_STATS,Retrieve battery statistics; available only to system-signed apps
+android.permission.BIND_ACCESSIBILITY_SERVICE,Accessibility service permission; can simulate taps and read screen content; high-risk special permission
+android.permission.BIND_APPWIDGET,Allows a program to tell the appWidget service to access the widget database; system use only
+android.permission.BIND_DEVICE_ADMIN,Request the device admin receiver; system use only
+android.permission.BIND_INPUT_METHOD,Request the InputMethodService (input method); system use only
+android.permission.BIND_NFC_SERVICE,Bind the NFC card emulation service; system use only
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,Listen to and read system notification content; special permission
+android.permission.BIND_PRINT_SERVICE,Bind the print service; system use only
+android.permission.BIND_QUICK_SETTINGS_TILE,Bind the quick settings tile service; system use only
+android.permission.BIND_REMOTEVIEWS,Request through the RemoteViewsService; system use only
+android.permission.BIND_SCREENING_SERVICE,Bind the call screening and filtering service; system use only
+android.permission.BIND_TELECOM_CONNECTION_SERVICE,Bind the telecom connection service; system use only
+android.permission.BIND_VOICE_INTERACTION,Bind the voice interaction service; system use only
+android.permission.BIND_WALLPAPER,Request through the WallpaperService; system use only
+android.permission.BLUETOOTH,Allows the app to connect to paired Bluetooth devices
+android.permission.BLUETOOTH_ADMIN,Allows the app to discover and pair Bluetooth devices
+android.permission.BLUETOOTH_ADVERTISE,Enable Bluetooth advertising so the device can be discovered; Android 12+
+android.permission.BLUETOOTH_CONNECT,Connect to paired Bluetooth devices; Android 12+
+android.permission.BLUETOOTH_SCAN,Scan for Bluetooth devices; replaces the old BLUETOOTH_ADMIN on Android 12+
+android.permission.BODY_SENSORS,Allows access to body sensor data (heart rate, blood oxygen, etc.)
+android.permission.boot_tvshop_service,Start the TV shopping service on boot; custom permission
+android.permission.BRICK,Can disable the phone; high-risk permission that can brick the device; system-signed only
+android.permission.BROADCAST_PACKAGE_REMOVED,Send a broadcast when an app is removed
+android.permission.BROADCAST_SMS,Send a broadcast when an SMS is received
+android.permission.BROADCAST_STICKY,Allows the app to send sticky broadcasts
+android.permission.BROADCAST_WAP_PUSH,Send a broadcast when the WAP PUSH service receives a message
+android.permission.CALL_PHONE,Allows the app to initiate a phone call without going through the dialer UI
+android.permission.CALL_PRIVILEGED,Allows a program to place calls, replacing the system dialer UI; system signature permission
+android.permission.CAMERA,Allows the app to access the camera to take photos
+android.permission.CELL_PHONE_MASTER_EX,Extended permission for the Cell Phone Master optimization tool
+android.permission.CHANGE_COMPONENT_ENABLED_STATE,Change the enabled state of app components; system signature permission
+android.permission.CHANGE_CONFIGURATION,Allows the app to change system configuration such as the location mode
+android.permission.CHANGE_NETWORK_STATE,Allows the app to change the network connectivity state
+android.permission.CHANGE_WIFI_MULTICAST_STATE,Change the Wi-Fi multicast state
+android.permission.CHANGE_WIFI_STATE,Allows the app to change the Wi-Fi connectivity state
+android.permission.CLEAR_APP_CACHE,Clear app cache
+android.permission.CLEAR_APP_USER_DATA,Clear the app's user data
+android.permission.CONNECTIVITY_INTERNAL,Access internal low-level network connectivity interfaces; system signature permission
+android.permission.CONTROL_LOCATION_UPDATES,Allows modifying the update state of mobile network location information
+android.permission.CWJ_GROUP,Allows the CWJ account group to access low-level information
+android.permission.DELETE_CACHE_FILES,Allows the app to delete cache files
+android.permission.DELETE_PACKAGES,Allows the app to delete apps
+android.permission.DEVICE_POWER,Access low-level power management; system signature permission
+android.permission.DIAGNOSTIC,Allows a program to read and write diagnostic resources
+android.permission.DISABLE_KEYGUARD,Allows the app to disable the keyguard
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION,Download files in the background without showing a notification; system signature permission
+android.permission.DUMP,Obtain system dump debug information; system signature permission
+android.permission.EXPAND_STATUS_BAR,Allows a program to expand or collapse the status bar
+android.permission.FACTORY_TEST,Allows running in factory test mode; system signature permission
+android.permission.FILTER_EVENTS,Filter system input events; system signature permission
+android.permission.FLASHLIGHT,Allows the app to access the flashlight
+android.permission.FORCE_BACK,Force a back key press regardless of whether the activity is on top
+android.permission.FORCE_STOP_PACKAGES,Force-stop other app packages; system signature permission
+android.permission.FORCESTOPPACKAGES,Force-stop app packages; system signature permission (alias of FORCE_STOP_PACKAGES)
+android.permission.FOREGROUND_SERVICE,Allows the app to start a foreground service
+android.permission.FOREGROUND_SERVICE_CAMERA,Camera-type foreground service; Android 12+
+android.permission.FOREGROUND_SERVICE_LOCATION,Location-type foreground service; Android 12+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Media playback foreground service; Android 12+
+android.permission.FOREGROUND_SERVICE_MICROPHONE,Microphone-type foreground service; Android 12+
+android.permission.FOREGROUND_SERVICE_SPECIAL_USE,Foreground service for special use，Android13+
+android.permission.GET_ACCOUNTS,Allows the app to access the account list
+android.permission.GET_PACKAGE_SIZE,Get the storage size used by an app
+android.permission.GET_TASKS,Allows the app to get information about current or recent tasks (deprecated)
+android.permission.GLOBAL_SEARCH,Allows a program to use the global search feature
+android.permission.HARDWARE_TEST,Access hardware peripherals for hardware testing
+android.permission.INJECT_EVENTS,Inject low-level input events such as key presses and trackball motion; system signature permission
+android.permission.INSTALL_LOCATION_PROVIDER,Install a location provider; system signature permission
+android.permission.INSTALL_PACKAGES,Allows the app to install apps
+android.permission.INTERACT_ACROSS_USERS,Interact across user spaces; restricted system permission
+android.permission.INTERACT_ACROSS_USERS_FULL,Full cross-user interaction permission; system signature permission
+android.permission.INTERNAL_SYSTEM_WINDOW,Open internal system windows; not available to third-party apps
+android.permission.INTERNET,Allows the app to access network connections
+android.permission.KILL_BACKGROUND_PROCESSES,Allows the app to kill background processes
+android.permission.MANAGE_ACCOUNTS,Allows the app to manage the account list
+android.permission.MANAGE_APP_TOKENS,Manage window creation, destruction, and Z-order; system use only
+android.permission.MANAGE_DOCUMENTS,Access the documents provider and manage document files
+android.permission.MANAGE_EXTERNAL_STORAGE,Manage all-file access; Android 11+ special permission
+android.permission.MANAGE_MEDIA,Manage media files; Android 12+
+android.permission.MANAGE_USERS,Manage multi-user mode; system signature permission
+android.permission.MASTER_CLEAR,Perform a soft format and erase system configuration information; system signature permission
+android.permission.MIPUSH_RECEIVE,Receive permission for the Xiaomi Push client SDK
+android.permission.MODIFY_AUDIO_SETTINGS,Modify system sound settings
+android.permission.MODIFY_NETWORK_ACCOUNTING,Modify network traffic accounting information; system signature permission
+android.permission.MODIFY_PHONE_STATE,Modify the phone state such as airplane mode; system signature permission
+android.permission.MOUNT_FORMAT_FILESYSTEMS,Format removable filesystems, such as formatting an SD card
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS,Allows the app to mount and unmount external filesystems
+android.permission.MTWEAK_FORUM,Allows use of the mTweak community
+android.permission.MTWEAK_USER,Allows mTweak users to access advanced system permissions
+android.permission.NEARBY_WIFI_DEVICES,Scan nearby Wi-Fi devices; Android 13+; no location permission required
+android.permission.NFC,Allows the app to perform NFC proximity communication
+android.permission.PACKAGE_USAGE_STATS,Allows reading app usage statistics and foreground run records; special permission
+android.permission.PERSISTENT_ACTIVITY,Create a permanently resident Activity; this API is marked deprecated
+android.permission.POST_NOTIFICATIONS,Allows the app to send notifications; Android 13+ runtime permission
+android.permission.PROCESS_OUTGOING_CALLS,Monitor, modify, or intercept outgoing calls
+android.permission.QUERY_ALL_PACKAGES,Allows querying the package names of all installed apps on the device; Android 11+
+android.permission.READ_APP_BADGE,Read app badge information
+android.permission.READ_BASIC_PHONE_STATE,Read basic phone state information; lightweight phone state permission
+android.permission.READ_CALENDAR,Allows the app to read the user's calendar data
+android.permission.READ_CALL_LOG,Allows the app to read the call log
+android.permission.READ_CLIPBOARD_IN_BACKGROUND,Read clipboard content in the background; restricted on newer system versions
+android.permission.READ_CONTACTS,Allows the app to read the user's contact data
+android.permission.READ_EXTERNAL_STORAGE,Allows the app to read external storage
+android.permission.READ_FRAME_BUFFER,Read the frame buffer for low-level screen capture; system signature permission
+android.permission.READ_INPUT_STATE,Read key input state; system use only
+android.permission.READ_LOGS,Read low-level system logs; system signature permission
+android.permission.READ_MEDIA_AUDIO,Allows access to audio media files; Android 13+ runtime permission
+android.permission.READ_MEDIA_IMAGES,Allows access to image and photo media files; Android 13+ runtime permission
+android.permission.READ_MEDIA_VIDEO,Allows access to video media files; Android 13+ runtime permission
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,Access the images and videos the user has partially selected; Android 14+ photo picker permission
+android.permission.READ_NETWORK_USAGE_HISTORY,Read network traffic usage history; system signature permission
+android.permission.READ_OWNER_DATA,Read the device owner account data; system signature permission
+android.permission.READ_PHONE_NUMBERS,Allows reading the device phone number; Android 11+ runtime permission
+android.permission.READ_PHONE_STATE,Allows the app to access the phone state
+android.permission.READ_PROFILE,Allows the app to read the user's personal profile data
+android.permission.READ_SECURE_SETTINGS,Read system secure settings; system signature permission
+android.permission.READ_SETTINGS,Read normal system settings; deprecated
+android.permission.READ_SMS,Allows the app to read SMS content
+android.permission.READ_SYNC_SETTINGS,Read Google online sync settings
+android.permission.READ_SYNC_STATS,Read Google online sync status statistics
+android.permission.REAL_GET_TASKS,Get information about all real running tasks; system signature permission
+android.permission.REBOOT,Allows a program to reboot the device; system signature permission
+android.permission.RECEIVE_BOOT_COMPLETED,Allows the app to receive the boot completed broadcast
+android.permission.RECEIVE_MMS,Allows the app to receive MMS messages
+android.permission.RECEIVE_SMS,Allows the app to receive SMS messages
+android.permission.RECEIVE_USER_PRESENT,Receive the user unlock (present) broadcast
+android.permission.RECEIVE_WAP_PUSH,Receive WAP PUSH messages
+android.permission.RECORD_AUDIO,Allows the app to record audio
+android.permission.REORDER_TASKS,Reorder the Z-order of system tasks
+android.permission.REQUEST_DELETE_PACKAGES,Request the uninstall of app packages
+android.permission.REQUEST_INSTALL_PACKAGES,Allows the app to request the install packages permission
+android.permission.RESTART_PACKAGES,Allows the app to restart other apps (deprecated)
+android.permission.RUN_INSTRUMENTATION,Run Instrumentation test components; system signature permission
+android.permission.SCHEDULE_EXACT_ALARM,Use exact alarms; requires user authorization
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS,Receive download completed broadcast intents
+android.permission.SEND_RESPOND_VIA_MESSAGE,Allow replying to an incoming call via SMS
+android.permission.SEND_SMS,Allows the app to send SMS messages
+android.permission.SET_ACTIVITY_WATCHER,Set the activity watcher; mostly used for monkey testing
+android.permission.SET_ALWAYS_FINISH,Set whether a program exits directly when in the background
+android.permission.SET_ANIMATION_SCALE,Set the global animation scale
+android.permission.SET_DEBUG_APP,Mark an app for debugging; mostly used for development debugging
+android.permission.SET_ORIENTATION,Force the screen orientation; unavailable to ordinary third-party apps
+android.permission.SET_PREFERRED_APPLICATIONS,Set default application parameters; this API is no longer valid
+android.permission.SET_PROCESS_LIMIT,Set the maximum system process limit
+android.permission.SET_TIME,Modify the system time; system signature permission
+android.permission.SET_TIME_ZONE,Modify the system time zone
+android.permission.SET_WALLPAPER,Allows the app to set the wallpaper
+android.permission.SET_WALLPAPER_HINTS,Set wallpaper display hint parameters
+android.permission.SIGNAL_PERSISTENT_PROCESSES,Send system signals to persistent processes
+android.permission.STATUS_BAR,Control opening, closing, and disabling of the status bar; system signature permission
+android.permission.SUBSCRIBED_FEEDS_READ,Access the subscribed feeds database
+android.permission.SUBSCRIBED_FEEDS_WRITE,Write to or modify the subscribed feeds database
+android.permission.SYSTEM_ALERT_WINDOW,Allows the app to display system windows
+android.permission.SYSTEM_OVERLAY_WINDOW,System-level overlay window display permission; system signature permission
+android.permission.UPDATE_APP_OPS_STATS,Update app ops statistics; system signature permission
+android.permission.UPDATE_DEVICE_STATS,Update device state statistics
+android.permission.USE_BIOMETRIC,Use biometric hardware, supporting fingerprint and face recognition
+android.permission.USE_CREDENTIALS,Allows the app to request an authentication token
+android.permission.USE_EXACT_ALARM,Use exact alarms without a user confirmation dialog; target SDK 31+
+android.permission.USE_FINGERPRINT,Use fingerprint hardware (deprecated; USE_BIOMETRIC recommended)
+android.permission.USE_SIP,Allows a program to use SIP video call services
+android.permission.VIBRATE,Allows the app to access the vibrator
+android.permission.WAKE_LOCK,Allows the app to use PowerManager WakeLocks to keep the process running while the device sleeps
+android.permission.WRITE_APN_SETTINGS,Write GPRS access point (APN) settings; system signature permission
+android.permission.WRITE_CALENDAR,Allows the app to write calendar data
+android.permission.WRITE_CALL_LOG,Allows the app to write the call log
+android.permission.WRITE_CONTACTS,Allows the app to write the user's contact data
+android.permission.WRITE_EXTERNAL_STORAGE,Allows the app to write to external storage
+android.permission.WRITE_GSERVICES,Write Google Map service configuration data
+android.permission.WRITE_MEDIA_STORAGE,Modify the media storage database; system signature permission
+android.permission.WRITE_OWNER_DATA,Write the device owner account data; system signature permission
+android.permission.WRITE_SECURE_SETTINGS,Allows the app to read or write secure system settings
+android.permission.WRITE_SETTINGS,Allows the app to read or write system settings
+android.permission.WRITE_SMS,Allows the app to compose SMS messages
+android.permission.WRITE_SYNC_SETTINGS,Allows modifying Google online sync settings
+android.permission.ZTE_HEARTYSERVICE_MANAGEMENT,ZTE HeartService management permission; ZTE vendor custom permission
+cn.nubia.launcher.permission.READ_SETTINGS,Nubia launcher read desktop configuration
+cn.nubia.launcher.permission.WRITE_SETTINGS,Nubia launcher modify desktop configuration
+com.actionlauncher.playstore.permission.READ_SETTINGS,Action Launcher read configuration permission
+com.aliyun.permission.PCM_ACCESS,Alibaba Cloud PCM module access permission
+com.aliyun.permission.TYID_MGR_SERVICE,Alibaba Cloud TYID management service access permission
+com.aliyun.permission.TYID_SERVICE,Alibaba Cloud TYID service access permission
+com.anddoes.launcher.permission.READ_SETTINGS,AndDoes launcher read desktop configuration permission
+com.anddoes.launcher.permission.UPDATE_COUNT,AndDoes launcher update badge count
+com.anddoes.launcher.permission.WRITE_SETTINGS,AndDoes launcher modify desktop configuration
+com.android.alarm.permission.SET_ALARM,Set alarm reminders
+com.android.browser.permission.READ_HISTORY_BOOKMARKS,Read browser bookmarks and history
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS,Write browser history or bookmarks
+com.android.launcher.permission.INSTALL_SHORTCUT,Create app shortcuts on the home screen
+com.android.launcher.permission.READ_SETTINGS,System launcher read desktop configuration settings
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Remove shortcuts already created on the home screen
+com.android.launcher.permission.WRITE_SETTINGS,System launcher modify desktop configuration settings
+com.android.launcher2.permission.READ_SETTINGS,Launcher2 read configuration settings
+com.android.launcher2.permission.WRITE_SETTINGS,Launcher2 modify configuration settings
+com.android.launcher3.permission.READ_SETTINGS,Launcher3 read configuration settings
+com.android.launcher3.permission.WRITE_SETTINGS,Launcher3 modify configuration settings
+com.android.permission.GET_INSTALLED_APPS,Get information about installed apps
+com.android.providers.tv.permission.READ_EPG_DATA,Read TV EPG program guide data
+com.android.providers.tv.permission.WRITE_EPG_DATA,Write TV EPG program guide data
+com.android.vending.BILLING,Allows the app to use Google Play billing services
+com.android.vending.CHECK_LICENSE,Google Play app license verification permission
+com.android.voicemail.permission.ADD_VOICEMAIL,Allows the app to add voicemail to the system
+com.audiocn.karaoke.micmanager.provider,Changba microphone management service content provider access permission
+com.bbk.launcher2.permission.READ_SETTINGS,BBK vivo legacy launcher read configuration
+com.bbk.launcher2.permission.WRITE_SETTINGS,BBK vivo legacy launcher modify configuration
+com.chaozh.iReader.permission.C2D_MESSAGE,iReader C2D push message permission
+com.chinamobile.middleware.auth.contentprovider.READ,China Mobile middleware authentication data read permission
+com.cibn.tv.permission.ACCOUNT_MGR_SERVICE,CIBN internet TV account management service access permission
+com.cyanogenmod.trebuchet.permission.READ_SETTINGS,CyanogenMod Trebuchet launcher read configuration permission
+com.ddm.iptools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,ddm.iptools dynamic non-exported broadcast receiver protection permission
+com.fede.launcher.permission.READ_SETTINGS,Fede launcher read desktop configuration
+com.fede.launcher.permission.WRITE_SETTINGS,Fede launcher modify desktop configuration
+com.gau.go.launcherex.permission.READ_SETTINGS,GO Launcher EX read desktop configuration
+com.gau.go.launcherex.permission.WRITE_SETTINGS,GO Launcher EX modify desktop configuration
+com.google.android.c2dm.permission.RECEIVE,Google C2DM cloud push receive message permission
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,Google Play bind install referrer tracking service
+com.google.android.gms.permission.AD_ID,Get the advertising ID; Android 13+
+com.google.android.gms.permission.CAR_FUEL,Get vehicle fuel information
+com.google.android.gms.permission.CAR_SPEED,Get vehicle speed information
+com.google.android.launcher.permission.READ_SETTINGS,Google stock launcher read configuration permission
+com.heytap.mcs.permission.SEND_PUSH_MESSAGE,OPPO HeyTap push send message permission
+com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO,Honor Push read notification information permission
+com.htc.launcher.permission.READ_SETTINGS,HTC launcher read configuration
+com.htc.launcher.permission.UPDATE_SHORTCUT,HTC launcher update shortcuts
+com.htc.launcher.permission.WRITE_SETTINGS,HTC launcher modify desktop configuration
+com.huawei.android.launcher.permission.CHANGE_BADGE,Huawei launcher change app badge permission
+com.huawei.android.launcher.permission.READ_SETTINGS,Huawei launcher read desktop configuration
+com.huawei.android.launcher.permission.WRITE_SETTINGS,Huawei launcher modify desktop configuration
+com.huawei.appmarket.provider.readPermission,Huawei AppGallery content provider read permission
+com.huawei.hwid.permission.ACCESS,Huawei HMS account service access permission
+com.ktcp.aiagent.permission.BUSINESS_INTERACTION,KTCP AI agent business interaction access permission
+com.ktcp.launcher.PREF_PROVIDER,KTCP launcher configuration content provider access permission
+com.ktcp.svideo.provider,KTCP short video content provider access permission
+com.ktcp.svideo.WebView,KTCP short video WebView component access permission
+com.lbe.privatespace.permission.PRIVATESPACE_PROVIDER,LBE Private Space content provider access permission
+com.lbe.security.permission.LBESEC_PROVIDER,LBE Security Master security content provider access permission
+com.lenovo.launcher.permission.READ_SETTINGS,Lenovo launcher read desktop configuration
+com.lenovo.launcher.permission.WRITE_SETTINGS,Lenovo launcher modify desktop configuration
+com.majeur.launcher.permission.UPDATE_BADGE,Majeur launcher update badge
+com.meizu.safe.permission.OPERATE_PUSH,Meizu push permission
+com.mitv.permission.QUERY_DEVICE_INFO,Xiaomi TV query device information permission
+com.mitv.tvhome.permission.MANAGE_MEDIA,Xiaomi TV home manage media resources permission
+com.mstar.android.permissionn.ACCESS_TV_DATA,MStar chipset platform read TV data permission
+com.mygithub0.tvbox0.osdX.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,tvbox0.osdX dynamic non-exported broadcast receiver protection permission
+com.nd.android.launcher.permission.READ_SETTINGS,ND launcher read desktop configuration
+com.nd.android.launcher.permission.WRITE_SETTINGS,ND launcher modify desktop configuration
+com.oppo.launcher.permission.READ_SETTINGS,OPPO launcher read desktop configuration
+com.oppo.launcher.permission.WRITE_SETTINGS,OPPO launcher modify desktop configuration
+com.qihoo.browser.permission.CLOUD_SERVICE,360 Browser cloud service access permission
+com.qihoo360.home.permission.READ_SETTINGS,360 phone home read desktop configuration
+com.qihoo360.home.permission.WRITE_SETTINGS,360 phone home modify desktop configuration
+com.qihoo360.launcher.permission.READ_SETTINGS,360 launcher read desktop configuration settings
+com.qihoo360.launcher.permission.WRITE_SETTINGS,360 launcher modify desktop configuration settings
+com.qq.AppService.permission.out.CACHE_READ_PERMISSION,QQ read external cache data permission
+com.qq.AppService.permission.out.CACHE_WRITE_PERMISSION,QQ write external cache data permission
+com.qq.AppService.permission.out.IPC_SERVICE,QQ AppService cross-process IPC external communication permission
+com.qq.superuser.READ_PERMISSION,QQ superuser read permission
+com.sec.android.app.twlauncher.READ_SETTINGS,Samsung TouchWiz launcher read desktop configuration
+com.sec.android.app.twlauncher.WRITE_SETTINGS,Samsung TouchWiz launcher modify desktop configuration
+com.sec.android.provider.badge.permission.READ,Samsung read app badge data
+com.sec.android.provider.badge.permission.WRITE,Samsung modify app badge data
+com.sony.dtv.permission.READ_MODEL_VARIATION_INFO_NORMAL,Sony TV read device model variation information permission
+com.sonyericsson.home.permission.BROADCAST_BADGE,Sony Ericsson badge update broadcast
+com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,Sony Mobile write badge data
+com.stv.permission.SETTING_ADAPTER,STV set-top box settings adapter access permission
+com.taobao.statistic.permission.DEVICE_STATE,Taobao statistics module read device state permission
+com.tencent.android.qqdownloader.component_security,Yingyongbao component security permission
+com.tencent.android.qqdownloader.permission.PROCESS_PUSH_MSG,Yingyongbao process push message permission
+com.tencent.android.qqdownloader.permission.PUSH_PROVIDER,Yingyongbao push content provider access permission
+com.tencent.android.qqdownloader.permission.TDOS_DIAGNOSE_BROADCAST,Yingyongbao TDOS diagnosis broadcast permission
+com.tencent.android.qqdownloader.permission.TMF_SHARK,Yingyongbao TMF statistics collection permission
+com.tencent.android.qqdownloader.permission.XGPUSH_RECEIVE,Yingyongbao XG Push receive message permission
+com.tencent.android.qqdownloader.theme.permission,Yingyongbao theme-related access permission
+com.tencent.android.qqdownloader.vfs.broadcast,Yingyongbao virtual filesystem broadcast permission
+com.tencent.assistant.permission.YYB_EVENT_PERMISSION,Yingyongbao Assistant event broadcast permission
+com.tencent.permission.VIRUS_SCAN,Tencent Security virus scan permission
+com.tencent.qqmusictv.playerservice,QQ Music TV version playback service access permission
+com.ut.permission.DEVICE_STATE,UT component read device state permission
+com.vivo.notification.permission.BADGE,vivo modify app badge permission
+com.vivo.notification.permission.BADGE_ICON,vivo modify app badge icon
+com.xiaomi.permission.ACCESS_PUSH_SERVICE,Xiaomi Push internal access permission
+com.xiaomi.permission.AUTH_THIRDPAY,Xiaomi third-party payment authentication permission
+com.youku.passport.SHARE_ACCOUNT,Youku account sharing access permission
+com.yunos.cloudapp.permission.SERVER_RECEIVER,YunOS cloud app server broadcast receive permission
+com.yunos.datacenter.permission.READ,YunOS data center read data permission
+com.yunos.datacenter.permission.SYSTEM,YunOS data center system-level access permission
+com.yunos.datacenter.permission.WRITE,YunOS data center write data permission
+com.yunos.tv.permission.homeshell.provider,YunOS TV home shell content provider access permission
+com.yunos.tv.permission.InterDeviceCommunicatorService,YunOS TV cross-device communication service permission
+com.yunos.tv.permission.yingshi.multiscreen.StartupService,YunOS TV video multi-screen startup service permission
+com.yunos.tvtaobao.yunosuuid.getuuid,YunOS Taobao TV get device UUID identifier permission
+disabled_android.permission.READ_PHONE_STATE,Marker for the disabled READ_PHONE_STATE (read phone state) permission; not a native system permission; used as an APK parsing marker
+droidlogic.permission.SYSTEM_CONTROL,Amlogic DroidLogic chipset platform system control permission
+home.solo.launcher.free.permission.READ_SETTINGS,Solo launcher read desktop configuration permission
+oicq.wlogin_sdk.permission.WloginProvider.READ,QQ Login SDK read account data permission
+oicq.wlogin_sdk.permission.WloginProvider.WRITE,QQ Login SDK write account data permission
+org.adw.launcher.permission.READ_SETTINGS,ADW launcher read desktop configuration permission
+org.adw.launcher.permission.WRITE_SETTINGS,ADW launcher modify desktop configuration permission
+org.adwfreak.launcher.permission.READ_SETTINGS,ADW Freak launcher read desktop configuration permission
+org.adwfreak.launcher.permission.WRITE_SETTINGS,ADW Freak launcher modify desktop configuration permission
+android.permission.ACCESS_ADSERVICES_ATTRIBUTION,Access adservices attribution
+android.permission.ACCESS_ADSERVICES_AD_ID,Access adservices ad id
+com.google.android.providers.gsf.permission.READ_GSERVICES,Read Gservices
+com.spotify.music.permission.C2D_MESSAGE,C2D message
+com.sony.snei.np.android.account.provider.permission.DUID_READ_PROVIDER,Read Sony DUID
+com.samsung.WATCH_APP_TYPE.Companion,Samsung watch companion app
+com.spotify.music.permission.SECURED_BROADCAST,Spotify secured broadcast
+android.permission.ACCESS_LOCAL_NETWORK,Access local network
+android.permission.DETECT_SCREEN_CAPTURE,Detect screen capture
+android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE,Foreground service connected device
+android.permission.FOREGROUND_SERVICE_DATA_SYNC,Foreground service data sync
+com.samsung.android.samsungaccount.permission.ACCOUNT_MANAGER,Samsung account manager
+com.google.android.apps.meetings.permission.MEET_LIVE_SHARING,Google Meet live sharing
+androidx.car.app.MEDIA_TEMPLATES,Android Auto media templates
