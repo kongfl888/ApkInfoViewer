@@ -2,7 +2,14 @@
 
 For non Chinese users, please refer to [README.md](README.md)
 
-开源项目发布于：[ApkInfoViewer](https://github.com/kongfl888/ApkInfoViewer)
+## 简介
+
+这是一个开源项目，开源协议采用GPLv3，创建时间为：2026-11-15（来自GitHub的服务器数据），开源于：[ApkInfoViewer](https://github.com/kongfl888/ApkInfoViewer)。
+
+主要用途是为了在 Windows 系统下能可视化查看安卓安装包的内部信息。
+支持关联安卓安装包，使用者只需要双击安装包就能查看信息，可在 Windows 资源管理器下自定义文件图标显示，当前支持的格式有apk/aab/apks/xapk。
+
+程序文件很小，必需的组件也不多。这也是我想要的。
 
 ## 功能说明
 
@@ -86,7 +93,7 @@ LanguageCode 在 `languages.xml` 中指定，比如：
 
 之后会得到新的 `languages.xml`，请核实新文件无误后再提交。
 
-默认是简体中文界面。
+*默认是简体中文界面。*
 
 ## 签名
 
@@ -97,6 +104,24 @@ LanguageCode 在 `languages.xml` 中指定，比如：
 但签名主要还是靠签名程序自己的判断，所以你会发现你的 Arm64 APK 可能不签 V1。
 
 签名前会自动对 APK 进行对齐。
+
+## 文件关联
+
+首选 `icons` 文件夹下的 `.ico` 图标，次选本应用程序的图标。
+
+自定义文件图标，你需要把对应的文件类型的 ico 文件放入到 `icons` 文件夹，然后启动软件，在菜单里找到“关联扩展名”，点击它就可实现文件关联。
+
+我个人推荐使用“管理员的方式”来执行文件关联。
+
+取消关联清使用“取消关联”。
+
+## 重命名文件
+
+你需要先设定规则。
+
+你可以通过应用程序提供的替换变量来实现自定义重命名。比如 “{app}_{ver}_{verCode}-GooglePlay”。
+
+新文件名重名时会自动添加序号到文件名末尾。
 
 ## 编译方法
 
@@ -112,6 +137,11 @@ LanguageCode 在 `languages.xml` 中指定，比如：
 cd ApkInfoViewer
 msbuild ApkInfoViewer.csproj /p:Configuration=Release
 ```
+
+## 开源协议
+
+GNU GENERAL PUBLIC LICENSE Version 3
+
 ## 下载
 
 请移步至：[Releases](https://github.com/kongfl888/ApkInfoViewer/releases)

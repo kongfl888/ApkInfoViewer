@@ -2,7 +2,17 @@
 
 中文用户请查看：[中文文档](README_zh-CN.md)。
 
-This is an open-source project created by the [ApkInfoViewer team](https://github.com/kongfl888/ApkInfoViewer).
+## Introduction
+
+This is an open-source project, licensed under GPLv3, created on November 15, 2026 (server data from GitHub), and open sourced from [ApkInfoViewer team](https://github.com/kongfl888/ApkInfoViewer).
+
+The main purpose is to visualize the internal information of Android installation packages on the Windows system.
+
+Support file association with Android installation packages,users only need to double-click the installation package to view information, and can customize the file icon display in Windows Explorer.
+
+The currently supported formats are apk/aab/apks/xapk.
+
+The program file is very small and there are not many necessary components. This is also what this project wants.
 
 ## Function Description
 
@@ -98,6 +108,25 @@ It supports V1, V2, V3, V4.
 But the signature mainly depends on the judgment of the signing program itself, so you may find that your Arm64 APK may not be signed with V1.
 
 Automatically align APK before signing.
+
+## File association
+
+When associating files, first use the `.ico` icon in the `icons` folder as the icon for file association.If not available, the icon for this application will be selected.
+
+To customize the icon of a file, you need to put the corresponding ICO file of the file type into the `icons` folder, such as `apk.ico`.
+
+Then start the software, find "Associate File Extensions" in the menu, and click on it to achieve file association.
+
+I personally recommend using the 'administrator's way' to perform file association.
+
+Cancel association by using "Disassociate File Extensions".
+
+## Rename file
+You need to set rules first. You can achieve custom renaming through the replacement variables provided by the application.
+
+For example "{app}_{ver}_{verCode}-GooglePlay".
+
+When a new file name has a duplicate name, a sequence number will be automatically added to the end of the file name.
 
 ## Compilation
 
